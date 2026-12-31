@@ -524,7 +524,7 @@
     <string name="halo_dock_size_large">Үлкен</string>
     <string name="halo_dock_inputs">Көздер түймесі</string>
     <string name="halo_dock_inputs_hint">Қолданбалар тізімінің төмендегі көздер түймесін және кеңесті жасырады.</string>
-    <string name="halo_grid_frost_clear">Тұсқағаз бұлдырлаусыз</string>
+    <string name="halo_grid_frost_clear">Мөлдір тұсқағаз</string>
     <string name="halo_grid_frost_clear_hint">Қолданбалар тізімінде тұсқағазды бұлдырлаусыз, түпнұсқа күйінде көрсетеді.</string>
     <string name="halo_dock_animation">Док анимациясы</string>
     <string name="halo_dock_animation_none">Анимациясыз</string>

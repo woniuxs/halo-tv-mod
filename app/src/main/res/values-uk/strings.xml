@@ -524,7 +524,7 @@
     <string name="halo_dock_size_large">Великий</string>
     <string name="halo_dock_inputs">Кнопка джерел</string>
     <string name="halo_dock_inputs_hint">Приховує кнопку джерел і підказку внизу списку програм.</string>
-    <string name="halo_grid_frost_clear">Шпалери без матового ефекту</string>
+    <string name="halo_grid_frost_clear">Прозорі шпалери</string>
     <string name="halo_grid_frost_clear_hint">У списку програм показувати оригінальні шпалери без матового ефекту.</string>
     <string name="halo_dock_animation">Анімація дока</string>
     <string name="halo_dock_animation_none">Без анімації</string>

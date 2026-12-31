@@ -313,7 +313,7 @@ object Wallpapers {
         if (prefs.contains("online_video_enabled") || prefs.contains("online_video_confirmed")) {
             prefs.edit { remove("online_video_enabled"); remove("online_video_confirmed"); remove("before_online_video") }
         }
-        blurStill = prefs.getBoolean("blur_still", false)
+        blurStill = false
         chosenScreensaver = when (val key = prefs.getString("screensaver", null)) {
             null -> firstScreensaver()
             // "wallpaper" was a fourth kind in test builds of 1.38, for what following now is.

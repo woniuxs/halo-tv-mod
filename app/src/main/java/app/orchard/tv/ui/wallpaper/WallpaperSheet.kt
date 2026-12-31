@@ -1609,12 +1609,6 @@ private fun WallpaperRows(
         WallpaperSourceCard(stringResource(R.string.halo_online_wallpaper_entry),
             onlineArt, Modifier.weight(1f), online, selected = onlineActive) { bingLibrary = true }
     }
-    Spacer(Modifier.height(14.dp))
-    val blurControl = remember { FocusRequester() }
-    MotionSwitch(R.string.still_blur, Wallpapers.blurStill, blurControl,
-        Modifier.fillMaxWidth().focusProperties { sidebar?.let { left = it } }) {
-        Wallpapers.chooseStillBlur(!Wallpapers.blurStill)
-    }
     if (showDialogs && bingLibrary) BingLibrary {
         bingLibrary = false
         scope.launch { withFrameNanos { }; runCatching { online.requestFocus() } }

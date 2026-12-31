@@ -529,8 +529,8 @@ Aerial 原项目及其名称、代码和许可归原作者及各自权利人所�
     <string name="halo_dock_size_large">大</string>
     <string name="halo_dock_inputs">信号源按钮</string>
     <string name="halo_dock_inputs_hint">关闭后，应用列表底部的信号源按钮和操作提示将隐藏。</string>
-    <string name="halo_grid_frost_clear">磨砂壁纸全透明</string>
-    <string name="halo_grid_frost_clear_hint">开启后，下拉应用列表时壁纸不再磨砂，直接显示原壁纸。</string>
+    <string name="halo_grid_frost_clear">壁纸全透明</string>
+    <string name="halo_grid_frost_clear_hint">开启后，下拉应用列表时直接显示原壁纸，不再磨砂。</string>
     <string name="halo_dock_animation">底板动效</string>
     <string name="halo_dock_animation_none">关闭</string>
     <string name="halo_dock_animation_wave">驼峰</string>

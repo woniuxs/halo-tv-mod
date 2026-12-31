@@ -754,6 +754,8 @@ private fun SettingsPage(
 
                 VistaShortcutSetting(note)
                 MetricChoices(note)
+                Choices(R.string.halo_grid_frost_clear, stringResource(R.string.halo_grid_frost_clear_hint), note, ON_OFF,
+                    AerialSettings.gridFrostClear, AerialSettings::chooseGridFrostClear)
             }
             1 -> {
                 if (page == 0) {
@@ -1612,11 +1614,6 @@ private fun WallpaperRows(
     MotionSwitch(R.string.still_blur, Wallpapers.blurStill, blurControl,
         Modifier.fillMaxWidth().focusProperties { sidebar?.let { left = it } }) {
         Wallpapers.chooseStillBlur(!Wallpapers.blurStill)
-    }
-    val frostClearControl = remember { FocusRequester() }
-    MotionSwitch(R.string.halo_grid_frost_clear, AerialSettings.gridFrostClear, frostClearControl,
-        Modifier.fillMaxWidth().focusProperties { sidebar?.let { left = it } }) {
-        AerialSettings.chooseGridFrostClear(!AerialSettings.gridFrostClear)
     }
     if (showDialogs && bingLibrary) BingLibrary {
         bingLibrary = false

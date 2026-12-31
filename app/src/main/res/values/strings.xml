@@ -528,6 +528,7 @@
     <string name="halo_dock_inputs">Inputs button</string>
     <string name="halo_dock_inputs_hint">Hide the inputs button and the manage hint at the bottom of the app list.</string>
     <string name="halo_grid_frost_clear">Clear frosted wallpaper</string>
+    <string name="halo_grid_frost_clear_hint">Show the original wallpaper instead of the frosted one in the app list.</string>
     <string name="halo_dock_animation">Dock animation</string>
     <string name="halo_dock_animation_none">No animation</string>
     <string name="halo_dock_animation_wave">Focus wave</string>

@@ -525,6 +525,7 @@
     <string name="halo_dock_inputs">Кнопка источников</string>
     <string name="halo_dock_inputs_hint">Скрывает кнопку источников и подсказку внизу списка приложений.</string>
     <string name="halo_grid_frost_clear">Обои без матового эффекта</string>
+    <string name="halo_grid_frost_clear_hint">В списке приложений показывать исходные обои без матового эффекта.</string>
     <string name="halo_dock_animation">Анимация дока</string>
     <string name="halo_dock_animation_none">Без анимации</string>
     <string name="halo_dock_animation_wave">Волна фокуса</string>

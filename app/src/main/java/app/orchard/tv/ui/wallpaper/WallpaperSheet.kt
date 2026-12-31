@@ -756,6 +756,8 @@ private fun SettingsPage(
                 MetricChoices(note)
                 Choices(R.string.halo_grid_frost_clear, stringResource(R.string.halo_grid_frost_clear_hint), note, ON_OFF,
                     AerialSettings.gridFrostClear, AerialSettings::chooseGridFrostClear)
+                Choices(R.string.halo_dock_inputs, stringResource(R.string.halo_dock_inputs_hint), note, ON_OFF,
+                    AerialSettings.showDockInputs, AerialSettings::chooseShowDockInputs)
             }
             1 -> {
                 if (page == 0) {
@@ -785,9 +787,6 @@ private fun SettingsPage(
                 Choices(R.string.st_names, stringResource(R.string.st_names_hint), note,
                     listOf(0 to R.string.st_names_focused, 1 to R.string.st_names_all, 2 to R.string.st_names_title),
                     AerialSettings.appNameStyle, AerialSettings::chooseAppNameStyle)
-
-                Choices(R.string.halo_dock_inputs, stringResource(R.string.halo_dock_inputs_hint), note, ON_OFF,
-                    AerialSettings.showDockInputs, AerialSettings::chooseShowDockInputs)
 
                 } else {
                 ValueRow(stringResource(R.string.v5_pin), "", remoteFirstFocus, shortcut = R.string.v5_pin,

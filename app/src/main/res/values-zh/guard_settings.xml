@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_access">开启无障碍守护</string>
+    <string name="guide_recover">自动恢复守护</string>
+    <string name="guide_overlay">允许在其他应用上层显示</string>
+    <string name="guide_background">后台运行</string>
+    <string name="guide_consent">权限由您按需选择，可在电视系统设置中查看。原厂桌面始终保留。</string>
+    <string name="guide_error">HaloTV 无法打开「%1$s」设置</string>
+    <string name="guide_manual">请到电视自带的系统设置中查找「%1$s」，按需设置。</string>
+    <string name="guide_return">返回守护设置</string>
+    <string name="halo_guard_permission_missing_after_wake">HaloTV 已运行，但桌面守护的无障碍权限未开启，当前无法自动恢复。请进入无障碍设置检查。</string>
+    <string name="guide_recover_nogrant">这项系统授权没有独立的遥控器设置入口。需要自动恢复时，可按扫码指南在电脑上确认授权。</string>
+    <string name="guide_recover_enable">开启自动恢复</string>
+    <string name="guide_recover_disable">关闭自动恢复</string>
+    <string name="guide_unbound_help">先回到系统无障碍设置，确认 HaloTV 守护仍已开启，并查看有无系统限制提示。</string>
+    <string name="guide_unknown_help">电视未返回守护状态，可到无障碍设置手动核对。</string>
+    <string name="guide_old_home">按遥控器主页键（Home）。如果出现桌面列表，请选「HaloTV电视桌面」，再选「始终」。也可在电视系统设置里查找「默认桌面」。</string>
+    <string name="guard_guide_device_prompt">电视已安装 HaloTV %1$s（%2$s，包名 %4$s），电视地址为 %3$s。请只帮我配置 HaloTV 的桌面守护权限。不要安装或更新应用、设置默认桌面，也不要停用或卸载原厂桌面。</string>
+    <string name="guard_guide_unknown_ip">未识别</string>
+    <string name="guard_guide_connect_prompt">请只连接这台 %1$s 的电视。先确认电视允许 ADB 调试。如果连接端口未知，请让我查看电视调试页面显示的连接地址。使用无线调试时，先指导我按系统流程完成配对和授权，再用连接端口连接。</string>
+    <string name="guard_guide_full_permissions">请先检查这台电视是否支持 HaloTV 的无障碍守护、守护自动恢复、通知使用权、使用情况访问、悬浮窗、后台运行与电池设置，以及厂商自启动。请只配置实际可用的项目。</string>
+    <string name="guard_guide_lite_permissions">请先检查这台电视是否支持 HaloTV Lite 的无障碍守护、后台运行与电池设置，以及厂商自启动。请只配置实际可用的项目。</string>
+    <string name="guard_guide_confirm_prompt">先列出可授权项目，我确认后再逐项配置，保留其他无障碍服务和系统设置。遇到系统拒绝或需要在电视上确认时，请指导我打开官方设置并保留系统限制。最后检查 HaloTV 守护服务是否已连接，并列出已配置和仍需处理的项目。</string>
+    <string name="guard_guide_summary">HaloTV 已安装。复制这段指令，交给电脑上可以操作 ADB 的 AI 助手。</string>
+    <string name="guard_guide_lite_unsupported">当前 Android 版本不支持 HaloTV Lite 的桌面守护，无需配置守护权限。</string>
+    <string name="guard_guide_fallback_title">守护在线指南</string>
+    <string name="guard_guide_lan_hint">手机和电视连接同一网络后扫码，打开页面即可复制 AI 授权指令。</string>
+    <string name="guard_guide_copy_prompt">复制 AI 授权指令</string>
+    <string name="halo_guard_permission_removed">桌面守护曾连接，当前未登记无障碍授权。请打开电视的无障碍设置检查。</string>
+    <string name="halo_inputs_remote_hint">如果电视没有弹出菜单，请按原厂遥控器的信号源键。</string>
+    <string name="halo_inputs_unavailable_remote">打不开电视的信号源菜单，请按原厂遥控器的信号源键。</string>
+    <string name="halo_picture_unavailable_remote">请用电视遥控器进入图像设置调节亮度。</string>
+    <string name="guide_advanced">高级兼容性设置</string>
+    <string name="guide_instructions">桌面守护指南</string>
+    <string name="home_request">请求设为默认桌面</string>
+    <string name="home_system_list">打开系统桌面列表</string>
+    <string name="home_default_apps">打开默认应用设置</string>
+    <string name="home_actions_hint">选不中时可换个入口，选好后按主页键验证。</string>
+    <string name="home_redirected">主页仍指向其他桌面</string>
+    <string name="home_redirected_hint">系统已记录 HaloTV，主页仍指向其他桌面。按主页键确认后，可尝试开启无障碍守护。</string>
+    <string name="home_unverified">主页去向待确认</string>
+    <string name="home_unverified_hint">系统已记录 HaloTV，暂时无法确认主页去向。请按主页键验证。</string>
+</resources>

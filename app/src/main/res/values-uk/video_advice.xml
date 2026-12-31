@@ -1,0 +1,9 @@
+<resources>
+    <string name="tp_warn">Параметри відео</string>
+    <string name="tp_riskmsg">Для цього відео потрібно більше ресурсів. Якщо воно йде плавно, нічого змінювати не потрібно. У разі ривків спробуйте 1080p.</string>
+    <string name="tp_apply">Використати відео</string>
+    <string name="halo_video_online_unavailable">Онлайн-відео недоступне. Спробуйте пізніше.</string>
+    <string name="halo_video_slow">Відеошпалери завантажуються довше, ніж зазвичай.</string>
+    <string name="halo_video_preview_error">Перегляд недоступний. Спробуйте на головному екрані.</string>
+    <string name="halo_video_missing">Відео не знайдено. Виберіть інше.</string>
+</resources>

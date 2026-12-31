@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_ann_entry">Объявления</string>
+    <string name="halo_ann_later">Напомнить завтра</string>
+    <string name="halo_ann_ack">Понятно</string>
+    <string name="halo_ann_fullscreen">Читать на весь экран</string>
+    <string name="halo_ann_compact">Свернуть</string>
+    <string name="halo_ann_read_hint">↑↓ Листать · → Кнопки · Можно делать снимки экрана</string>
+    <string name="halo_ann_progress">Прочитано: %1$d%%</string>
+    <string name="halo_update_compatible">Установить через систему</string>
+    <string name="halo_update_compatible_hint">Файл загружен, но окно установки не появилось? Повторите через системный установщик без новой загрузки. Подтвердите на ТВ.</string>
+    <string name="holiday_gifts">Подарки</string>
+    <string name="holiday_toggle">Получать поздравления</string>
+    <string name="holiday_heading">Праздничный сюрприз</string>
+    <string name="holiday_intro">Иногда автор присылает видеопоздравления. Без рекламы и маркетинга.</string>
+    <string name="holiday_how">Одно видео загружается заранее. В дни праздника выберите подарок вверху справа на рабочем столе. После трёх полных просмотров или в конце акции видео удаляется. Досрочный выход не считается.</string>
+    <string name="holiday_privacy">Счётчик хранится на ТВ. Личные данные не передаются. Отключение удаляет подарок и кеш и отменяет новые поздравления. Опубликованный код HaloTV доступен на GitHub.</string>
+    <string name="holiday_unavailable">Поздравление недоступно. Повторите позже.</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="clock_material">Стиль тексту</string>
+    <string name="clock_material_glass">Скло</string>
+    <string name="clock_material_frosted">Матове</string>
+    <string name="clock_glass_hint">Крізь цифри з тонким полиском видно шпалери.</string>
+    <string name="clock_frosted_hint">Щільні матові цифри краще видно здалеку.</string>
+    <string name="clock_finish_back">Назад</string>
+    <string name="clock_finish_apply">Гаразд</string>
+    <string name="clock_glass_compact">М’які відблиски зберігають чіткість дрібного тексту.</string>
+    <string name="clock_glass_static">Легкий статичний стиль для плавної навігації.</string>
+</resources>

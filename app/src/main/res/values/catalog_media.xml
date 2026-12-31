@@ -1,0 +1,5 @@
+<resources>
+    <string name="catalog_aerial">Aerial</string>
+    <string name="catalog_video_rotation">My Videos, In Turn</string>
+    <string name="catalog_delete_failed">Could not delete. Try again.</string>
+</resources>

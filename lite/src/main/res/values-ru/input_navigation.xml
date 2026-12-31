@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_inputs_help">Если меню входов не появилось, нажмите кнопку «Источник» или Input на штатном пульте либо выберите HDMI / AV в настройках телевизора.</string>
+    <string name="lite_inputs_native">Меню входов телевизора</string>
+    <string name="lite_inputs_settings">Выбрать в настройках системы</string>
+    <string name="lite_inputs_unavailable">Не удалось открыть меню входов. Нажмите кнопку «Источник» на пульте или выберите «Выбрать в настройках системы».</string>
+</resources>

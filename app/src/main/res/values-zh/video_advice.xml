@@ -1,0 +1,9 @@
+<resources>
+    <string name="tp_warn">视频规格提示</string>
+    <string name="tp_riskmsg">此视频解码负担较高。播放正常即可继续使用，如遇卡顿可尝试 1080p。</string>
+    <string name="tp_apply">使用此视频</string>
+    <string name="halo_video_online_unavailable">在线视频暂未播放，请稍后重试</string>
+    <string name="halo_video_slow">视频壁纸加载较慢，请稍候</string>
+    <string name="halo_video_preview_error">暂时无法预览，仍可在桌面试用</string>
+    <string name="halo_video_missing">找不到视频，请重新选择</string>
+</resources>

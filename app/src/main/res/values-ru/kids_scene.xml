@@ -1,0 +1,19 @@
+<resources>
+    <string name="scene_parent">Для родителей</string>
+    <string name="scene_score">Верно %1$d  ·  Нужно %2$d</string>
+    <string name="scene_single">Один ответ</string>
+    <string name="scene_multi">Несколько ответов</string>
+    <string name="scene_answer">Верный ответ: %1$s</string>
+    <string name="scene_yours">Ваш выбор</string>
+    <string name="scene_right">Верно</string>
+    <string name="scene_win">Молодец!</string>
+    <string name="scene_next">Дальше</string>
+    <string name="scene_result">Результат</string>
+    <string name="scene_continue">Продолжить просмотр</string>
+    <string name="scene_eyes">Дай глазам отдохнуть</string>
+    <string name="scene_relax">Отложи пульт, потянись и посмотри вдаль.</string>
+    <string name="scene_wait">До конца перерыва</string>
+    <string name="scene_soon">Скоро пора дать глазам отдых</string>
+    <string name="scene_pick">Выбери ответ    OK   Выбрать</string>
+    <string name="scene_count">Выбрано %1$d · Ответить</string>
+</resources>

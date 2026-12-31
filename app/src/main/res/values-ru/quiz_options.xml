@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quiz_stage">Возраст или класс</string>
+    <string name="quiz_stage_12">1–2 классы</string>
+    <string name="quiz_stage_34">3–4 классы</string>
+    <string name="quiz_stage_56">5–6 классы</string>
+    <string name="quiz_stage_7">7 класс</string>
+    <string name="quiz_stage_8">8 класс</string>
+    <string name="quiz_stage_9">9 класс</string>
+    <string name="quiz_subject">Тип вопросов</string>
+    <string name="quiz_subject_all">Все</string>
+    <string name="quiz_subject_math">Математика</string>
+    <string name="quiz_subject_english">Английский</string>
+    <string name="quiz_subject_poetry">Поэзия</string>
+    <string name="parent_quiz_hint">Вопросы родителей: отсканируйте QR-код в настройках и откройте семейный раздел на телефоне.</string>
+    <string name="quiz_stage_choose">Выберите возраст или класс</string>
+    <string name="quiz_stage_intro">Первые знания</string>
+    <string name="quiz_stage_preschool">Детский сад</string>
+    <string name="quiz_subject_life">Повседневные знания</string>
+    <string name="quiz_subject_logic">Логика и закономерности</string>
+    <string name="quiz_subject_science">Естественные науки</string>
+    <string name="kids_dock_count">Приложений в Dock</string>
+    <string name="quiz_question_count">Вопросов за раунд</string>
+    <string name="quiz_pass_count">Верных ответов для прохождения</string>
+    <string name="quiz_rules_help_title">Как работает детский режим</string>
+    <string name="quiz_rules_help">Первое задание начинается после начального времени просмотра. Неудачные попытки не уменьшают число продлений. Например, начните с 10 минут просмотра и разрешите 5 продлений по 60 минут после успешных ответов. Просмотр закончится при достижении дневного лимита или времени окончания просмотра.</string>
+    <string name="quiz_reward_available">За этот раунд доступно ещё %1$s просмотра.</string>
+    <string name="quiz_reward_unavailable">Продление недоступно. Попроси родителей проверить настройки.</string>
+    <string name="quiz_reward_daily_cap">Продление сокращено дневным лимитом.</string>
+    <string name="quiz_reward_cutoff">Продление сокращено временем окончания просмотра.</string>
+    <string name="quiz_reward_seconds">%1$d с</string>
+    <string name="quiz_reward_minutes_seconds">%1$d мин %2$d с</string>
+    <string name="quiz_reward_under_second">менее 1 с</string>
+</resources>

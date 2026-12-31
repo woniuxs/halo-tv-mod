@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Retain the legacy launcher bucket and serve its identical 96 px PNG to the phone.
+         Do not open ic_launcher directly for HTTP since API 26+ may return adaptive XML. -->
+    <item type="mipmap" name="ic_launcher">@mipmap/halo_phone</item>
+</resources>

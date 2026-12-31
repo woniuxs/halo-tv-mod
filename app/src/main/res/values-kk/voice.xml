@@ -1,0 +1,18 @@
+<resources>
+    <string name="voice_title">Түлкінің дауысы</string>
+    <string name="voice_brief">Қытайша · Екі кіші деңгей</string>
+    <string name="voice_on">Еске салу және оқу · Қосулы</string>
+    <string name="voice_off">Еске салу және оқу · Өшірулі</string>
+    <string name="voice_busy">Дыбыс бумасы өңделуде…</string>
+    <string name="voice_remove_hint">Буманы жою керек пе? Кірістірілген ескертулер сақталады.</string>
+    <string name="voice_get_hint">Тек «%1$s» тобының кірістірілген сұрақтары оқылады. Балалар режимінде осы жасты таңдаңыз. Жүктеген соң интернетсіз тыңдап, мәзір пернесімен қайталаңыз.</string>
+    <string name="voice_remove">Жою</string>
+    <string name="voice_get">Жүктеу</string>
+    <string name="voice_error">Желі мен бос орынды тексеріңіз.</string>
+    <string name="voice_removed">Бума жойылды</string>
+    <string name="voice_ready">Бума орнатылды. Оқуды қосыңыз.</string>
+    <string name="voice_missing">«Түлкінің дауысы» бөлімінен «%1$s» дауыс пакетін жүктеңіз. Дыбыссыз да жауап беруге болады.</string>
+    <string name="voice_failed">Дыбыс ойнатылмады. «%1$s» пакетін қайта жүктеңіз.</string>
+    <string name="voice_preview">Үлгіні тыңдау</string>
+    <string name="voice_confirm_remove">«%1$s» дауыс бумасын жою керек пе?</string>
+</resources>

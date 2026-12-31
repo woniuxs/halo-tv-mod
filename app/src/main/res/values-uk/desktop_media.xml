@@ -1,0 +1,9 @@
+<resources>
+    <string name="desktop_weight">Товщина шрифту</string>
+    <string name="desktop_bold">Жирний</string>
+    <string name="desktop_light">Полегшений</string>
+    <string name="desktop_extra_large">Дуже великий</string>
+    <string name="saver_sound">Звук заставки</string>
+    <string name="saver_sound_hint">Звук відео, якщо він є. Музика має пріоритет. Гучність телевізора не змінюється.</string>
+    <string name="saver_resume_sound_hint">Шпалери продовжують відтворення з поточної позиції з власними налаштуваннями звуку.</string>
+</resources>

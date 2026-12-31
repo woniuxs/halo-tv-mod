@@ -1,0 +1,5 @@
+<resources>
+    <string name="metric_everywhere">全局显示</string>
+    <string name="metric_scope_note">全局显示需要悬浮窗权限。离开桌面后在右上角显示胶囊，部分应用和电视系统可能会隐藏它。</string>
+    <string name="metric_need_overlay">请在系统设置中允许 HaloTV 显示在其他应用上层。</string>
+</resources>

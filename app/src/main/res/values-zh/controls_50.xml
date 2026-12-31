@@ -1,0 +1,245 @@
+<resources>
+    <string name="v5_edit">编辑控制中心</string>
+    <string name="v5_done">完成</string>
+    <string name="v5_reset">恢复默认</string>
+    <string name="v5_cancel">取消</string>
+    <string name="v5_before">前移</string>
+    <string name="v5_after">后移</string>
+    <string name="v5_hide">隐藏</string>
+    <string name="v5_show">恢复显示</string>
+
+
+
+    <string name="v5_shuffle">切换壁纸</string>
+    <string name="v5_pin">添加信号源到桌面</string>
+    <string name="v5_unpin">移除桌面快捷方式</string>
+    <string name="v5_port">绑定信号源</string>
+
+
+    <string name="v5_failed">无法打开当前音乐应用，请先在应用中播放音乐。</string>
+    <string name="v5_replace">要将当前开机目标改为“%1$s”吗？</string>
+    <string name="v5_replace_yes">确认更换</string>
+    <string name="v5_missing">暂未检测到 · %1$s</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <string name="ce_current">当前入口</string>
+
+    <string name="ce_change">替换为</string>
+
+
+
+    <string name="ce_hint">选择要替换的入口，按「完成」保存。按返回键可回到左侧。</string>
+    <string name="ce_restore">恢复此入口</string>
+
+
+
+
+
+
+
+
+    <string name="cx_appearance">@string/cx_display</string>
+    <string name="cx_sm_appearance">桌面设置</string>
+    <string name="cx_help_appearance">@string/settings_summary_appearance</string>
+    <string name="cx_ink">桌面文字颜色</string>
+    <string name="cx_sm_ink">文字颜色</string>
+    <string name="cx_help_ink">自动选择适合当前壁纸的颜色，也可以固定为白色、深灰或黑色。</string>
+    <string name="cx_settingsvisibility">设置图标显示</string>
+    <string name="cx_sm_settingsvisibility">图标显示</string>
+    <string name="cx_help_settingsvisibility">选择始终显示、自动淡出或隐藏。</string>
+    <string name="cx_shortcuts">桌面快捷栏</string>
+    <string name="cx_sm_shortcuts">快捷栏</string>
+    <string name="cx_help_shortcuts">选择在设置图标旁显示的常用操作。</string>
+    <string name="cx_profile">头像与问候语</string>
+    <string name="cx_sm_profile">头像问候</string>
+    <string name="cx_help_profile">在手机上更换头像或编辑问候语。</string>
+    <string name="cx_avatar">显示头像</string>
+    <string name="cx_help_avatar">单独控制桌面头像的显示。</string>
+    <string name="cx_greeting">显示问候语</string>
+    <string name="cx_sm_greeting">问候语</string>
+    <string name="cx_help_greeting">关闭后，桌面将不再显示问候语。</string>
+    <string name="cx_apps">应用与底栏</string>
+    <string name="cx_sm_apps">应用底栏</string>
+    <string name="cx_help_apps">设置桌面应用和底栏外观。</string>
+    <string name="cx_layout">桌面布局</string>
+    <string name="cx_help_layout">选择单排、第二排预览或双排显示。</string>
+
+
+
+    <string name="cx_columns">每排应用数量</string>
+    <string name="cx_sm_columns">每排数量</string>
+    <string name="cx_help_columns">每排可放 4 至 8 个应用。底板宽度保持不变，高度随图标调整。</string>
+    <string name="cx_plate">底板样式</string>
+    <string name="cx_help_plate">选择底板样式。可用的背景效果取决于当前版本。</string>
+    <string name="cx_wave">底板动效</string>
+    <string name="cx_help_wave">选中底栏应用时出现驼峰，停留 3 秒后收起，选中框和名称显示方式保持不变。</string>
+    <string name="cx_size">图标大小</string>
+    <string name="cx_sm_size">图标大小</string>
+    <string name="cx_help_size">调整图标大小，底栏长度固定，高度随图标变化。</string>
+    <string name="cx_info">@string/settings_category_clock</string>
+    <string name="cx_sm_info">信息栏</string>
+    <string name="cx_help_info">调整时间、日期和天气。</string>
+    <string name="cx_clockposition">时钟位置</string>
+    <string name="cx_help_clockposition">时钟可放在左侧、居中或状态栏。</string>
+    <string name="cx_clock_size">时钟大小</string>
+    <string name="cx_help_clock_size">选择时间、日期及天气在桌面上的显示大小。</string>
+    <string name="cx_weight">信息栏字体粗细</string>
+    <string name="cx_sm_weight">字体粗细</string>
+    <string name="cx_help_weight">调整桌面时间、日期和天气文字的粗细。</string>
+    <string name="cx_hours">时间格式</string>
+    <string name="cx_help_hours">跟随电视系统，或指定 12 小时制、24 小时制。</string>
+    <string name="cx_time">显示时间</string>
+    <string name="cx_help_time">在桌面显示当前时间。</string>
+    <string name="cx_date">显示日期</string>
+    <string name="cx_help_date">在桌面显示日期和星期。</string>
+    <string name="cx_lunar">显示农历</string>
+    <string name="cx_help_lunar">在日期旁显示农历信息。</string>
+    <string name="cx_weather">天气显示</string>
+    <string name="cx_help_weather">选择桌面天气的显示方式。</string>
+    <string name="cx_city">天气城市</string>
+    <string name="cx_help_city">城市不准确时，可使用手机扫码修改。</string>
+    <string name="cx_capacity">内存与存储</string>
+    <string name="cx_sm_capacity">内存信息</string>
+    <string name="cx_help_capacity">简洁模式显示可用内存，详细模式还显示可用存储空间。</string>
+    <string name="cx_speed">实时网速</string>
+    <string name="cx_help_speed">显示当前上传和下载速度。</string>
+    <string name="cx_island">音乐灵动岛</string>
+    <string name="cx_sm_island">灵动岛</string>
+    <string name="cx_help_island">单击打开音乐应用，长按显示播放控制。</string>
+
+
+
+    <string name="cx_source">音乐来源</string>
+    <string name="cx_help_source">自动识别播放器，或只显示选定应用的音乐。</string>
+    <string name="cx_playing">播放信息</string>
+    <string name="cx_help_playing">控制灵动岛是否展示后台音乐。</string>
+    <string name="cx_savertype">屏保类型</string>
+    <string name="cx_help_savertype">选择照片、视频、翻页时钟或桌面续播等可用类型。</string>
+    <string name="cx_delay">屏保等待时间</string>
+    <string name="cx_sm_delay">等待时间</string>
+    <string name="cx_help_delay">桌面无人操作多久后开始屏保。</string>
+    <string name="cx_saver">视频屏保声音</string>
+    <string name="cx_sm_saver">屏保声音</string>
+    <string name="cx_help_saver">选择视频屏保是否播放声音。此选项仅在支持的屏保类型下显示。</string>
+    <string name="cx_savertime">屏保显示时间</string>
+    <string name="cx_sm_savertime">屏保时间</string>
+    <string name="cx_help_savertime">在支持的照片或视频屏保上显示时钟。</string>
+    <string name="cx_back">返回键行为</string>
+    <string name="cx_sm_back">返回键</string>
+    <string name="cx_help_back">设置在桌面第一排按返回键是否启动屏保。</string>
+    <string name="cx_playback">屏保播放范围</string>
+    <string name="cx_sm_playback">播放范围</string>
+    <string name="cx_help_playback">播放全部内容或仅播放已选内容。</string>
+    <string name="cx_interval">屏保切换间隔</string>
+    <string name="cx_sm_interval">切换间隔</string>
+    <string name="cx_help_interval">设置每张照片或支持轮换的内容显示多久。</string>
+    <string name="cx_flip">翻页时钟设置</string>
+    <string name="cx_sm_flip">翻页时钟</string>
+    <string name="cx_help_flip">设置背景、时制、亮度和秒数显示。</string>
+    <string name="cx_remote">遥控与性能</string>
+    <string name="cx_sm_remote">遥控性能</string>
+    <string name="cx_help_remote">管理遥控反馈和运行设置。</string>
+    <string name="cx_focus">选中样式</string>
+    <string name="cx_help_focus">设置遥控器选中应用时的高亮效果。</string>
+    <string name="cx_sounds">按键音效</string>
+    <string name="cx_help_sounds">选择遥控器按键提示音或关闭声音。</string>
+    <string name="cx_effects">性能模式</string>
+    <string name="cx_help_effects">按电视性能选择流畅优先、智能调节或效果优先。</string>
+    <string name="cx_names">应用名称显示</string>
+    <string name="cx_sm_names">应用名称</string>
+    <string name="cx_help_names">只显示选中项、显示全部，或在选中时显示名称气泡。</string>
+    <string name="cx_hidden">隐藏的应用</string>
+    <string name="cx_sm_hidden">隐藏应用</string>
+    <string name="cx_help_hidden">查看已隐藏的应用，也可将它们恢复到桌面。</string>
+    <string name="cx_lock">锁定桌面布局</string>
+    <string name="cx_sm_lock">布局锁定</string>
+    <string name="cx_help_lock">锁定后不能随意移动、隐藏或卸载应用。解锁时仍需按原规则验证。</string>
+    <string name="cx_inputpin">添加信号源</string>
+    <string name="cx_sm_inputpin">添加输入</string>
+    <string name="cx_help_inputpin">选择电视支持的输入源，在桌面创建快捷方式。</string>
+    <string name="cx_parent">家长密码</string>
+    <string name="cx_help_parent">进入家长密码管理，保留现有身份验证。</string>
+    <string name="cx_kids">儿童模式设置</string>
+    <string name="cx_sm_kids">儿童设置</string>
+    <string name="cx_help_kids">设置观看时长、答题规则和可用应用。</string>
+    <string name="cx_elders">长辈模式设置</string>
+    <string name="cx_sm_elders">长辈设置</string>
+    <string name="cx_help_elders">选择长辈模式下可用的应用。</string>
+    <string name="cx_local">本地壁纸</string>
+    <string name="cx_help_local">管理上传到电视的本地壁纸。</string>
+    <string name="cx_online">在线壁纸</string>
+    <string name="cx_help_online">查看在线壁纸和可用分类。</string>
+    <string name="cx_about">关于 HaloTV</string>
+    <string name="cx_sm_about">关于</string>
+    <string name="cx_help_about">查看软件信息、项目说明与使用须知。</string>
+    <string name="cx_diagnostic">桌面诊断</string>
+    <string name="cx_help_diagnostic">查看本地诊断记录设置，按需开启或清除记录。</string>
+    <string name="cx_group_0">桌面</string>
+    <string name="cx_group_1">底栏</string>
+    <string name="cx_group_2">时钟</string>
+    <string name="cx_group_3">状态</string>
+    <string name="cx_group_4">屏保</string>
+    <string name="cx_group_5">操控</string>
+    <string name="cx_group_6">管理</string>
+    <string name="cx_count">%1$d 个候选入口</string>
+    <string name="cx_family">儿童与长辈</string>
+
+    <string name="cx_arrange">应用排列</string>
+    <string name="cx_dock">底栏外观</string>
+    <string name="cx_manage">应用管理</string>
+    <string name="cx_clock_tab">时钟与日期</string>
+    <string name="cx_weather_tab">天气</string>
+    <string name="cx_personal">个人信息</string>
+    <string name="cx_display">桌面设置</string>
+    <string name="cx_remote_tab">遥控器</string>
+    <string name="cx_phone">手机连接</string>
+
+    <string name="cx_version">版本与支持</string>
+    <string name="cx_credits">产品说明</string>
+    <string name="cx_music">播放设置</string>
+
+
+
+
+
+    <string name="cx_saver_notice">部分选项只在对应的屏保类型下可用。</string>
+    <string name="cx_lock_notice">固定入口不能移动、隐藏或替换</string>
+
+    <string name="cx_choose_music">请先开启音乐灵动岛及播放信息。</string>
+    <string name="cx_header">HaloTV 设置</string>
+    <string name="cx_tip">用方向键选择项目，按确定键修改。</string>
+
+
+    <string name="icon_shape">应用图标形状</string>
+    <string name="icon_rectangle">长方形</string>
+    <string name="icon_square">圆角正方形</string>
+    <string name="icon_circle">圆形</string>
+    <string name="icon_shape_hint">更改底栏和应用列表中的图标形状，保留原有的自定义图片。</string>
+    <string name="island_command_refused">当前播放器未接受指令，请打开音乐应用操作。</string>
+    <string name="look_date">公历</string>
+    <string name="look_both">公历与农历</string>
+    <string name="look_dark">深色</string>
+    <string name="look_white">浅色</string>
+    <string name="look_diagnostics">高级与诊断</string>
+    <string name="look_desktop">跟随桌面</string>
+    <string name="look_photos">照片屏保</string>
+    <string name="look_movies">视频屏保</string>
+    <string name="look_source">素材来源</string>
+    <string name="look_smart">智能调节</string>
+    <string name="look_video">智能播放</string>
+    <string name="look_video_hint">连续快速移动焦点时暂停，停稳后自动续播。</string>
+    <string name="look_profile">个人信息</string>
+    <string name="look_system">系统与支持</string>
+    <string name="look_remote">遥控与交互</string>
+</resources>

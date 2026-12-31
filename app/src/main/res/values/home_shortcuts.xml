@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_shortcut_title">Shortcuts</string>
+    <string name="desktop_shortcut_hint">Selected %1$d of %2$d. Selection order sets the order on Home. Select again to remove.</string>
+    <string name="cc_shuffle_wallpaper">Change wallpaper</string>
+    <string name="cc_wallpaper_unavailable">No other wallpaper is available for this type.</string>
+    <string name="cc_wallpaper_switching">Changing wallpaper…</string>
+    <string name="family_startup">Enter at power-on</string>
+    <string name="island_media_previous">Previous</string>
+    <string name="island_media_pause">Pause</string>
+    <string name="island_media_play">Play</string>
+    <string name="island_media_next">Next</string>
+    <string name="island_media_collapse">Close</string>
+    <string name="island_media_controls">Music controls</string>
+    <string name="island_media_hint">Press OK to open the music app. Hold OK for playback controls. Press Back to close.</string>
+    <string name="cc_inputs_overview">Choose which inputs appear in the list and on Home, and which one opens at startup.</string>
+</resources>

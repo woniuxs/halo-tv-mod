@@ -1,0 +1,9 @@
+<resources>
+    <string name="tp_warn">Бейне сипаттары</string>
+    <string name="tp_riskmsg">Бұл бейнені ойнату үшін көбірек ресурс қажет. Бірқалыпты ойнатылса, өзгерту қажет емес. Кідірсе, 1080p пішімін қолданып көріңіз.</string>
+    <string name="tp_apply">Осы бейнені пайдалану</string>
+    <string name="halo_video_online_unavailable">Онлайн бейне қолжетімсіз. Кейін қайталаңыз.</string>
+    <string name="halo_video_slow">Бейнетұсқағаз баяу жүктелуде.</string>
+    <string name="halo_video_preview_error">Алдын ала қарау қолжетімсіз. Басты экранда сынап көріңіз.</string>
+    <string name="halo_video_missing">Бейне табылмады. Басқа бейнені таңдаңыз.</string>
+</resources>

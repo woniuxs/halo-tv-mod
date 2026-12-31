@@ -1,0 +1,10 @@
+<resources>
+    <string name="forecast_retry">Қайталау</string>
+    <string name="forecast_busy">Ауа райы жаңартылуда…</string>
+    <string name="forecast_saved">Қала сақталды. Ауа райы қолжетімсіз.</string>
+    <string name="forecast_timeout">Күту уақыты аяқталды</string>
+    <string name="forecast_network">Желіні тексеріңіз</string>
+    <string name="forecast_tls">Қауіпсіз қосылым қатесі</string>
+    <string name="forecast_service">Ауа райы қызметі қолжетімсіз</string>
+    <string name="forecast_last">Жаңартылды %1$s</string>
+</resources>

@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <queries>
+        <package android:name="app.halotv.launcher" />
+        <package android:name="app.halotv.launcher.lite" />
+    </queries>
+    <application android:label="HaloTV · 无线配对" android:allowBackup="false" android:usesCleartextTraffic="false">
+        <service android:name=".PairingService" android:exported="true" />
+    </application>
+</manifest>

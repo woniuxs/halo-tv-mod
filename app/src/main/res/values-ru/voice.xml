@@ -1,0 +1,18 @@
+<resources>
+    <string name="voice_title">Голос лисёнка</string>
+    <string name="voice_brief">По-китайски · Два младших уровня</string>
+    <string name="voice_on">Подсказки и чтение · Вкл.</string>
+    <string name="voice_off">Подсказки и чтение · Выкл.</string>
+    <string name="voice_busy">Обработка пакета…</string>
+    <string name="voice_remove_hint">Удалить пакет? Встроенные подсказки останутся.</string>
+    <string name="voice_get_hint">Только для встроенных вопросов «%1$s». Выберите этот возраст в детском режиме. После загрузки можно слушать без сети. Нажмите «Меню» для повтора.</string>
+    <string name="voice_remove">Удалить</string>
+    <string name="voice_get">Скачать</string>
+    <string name="voice_error">Проверьте сеть и свободное место.</string>
+    <string name="voice_removed">Пакет удалён</string>
+    <string name="voice_ready">Пакет установлен. Включите чтение.</string>
+    <string name="voice_missing">Загрузите пакет «%1$s» в разделе «Голос лисёнка». Можно отвечать без звука.</string>
+    <string name="voice_failed">Ошибка звука. Загрузите пакет «%1$s» заново.</string>
+    <string name="voice_preview">Прослушать пример</string>
+    <string name="voice_confirm_remove">Удалить голосовой пакет «%1$s»?</string>
+</resources>

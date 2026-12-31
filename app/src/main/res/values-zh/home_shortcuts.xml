@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_shortcut_title">桌面快捷栏</string>
+    <string name="desktop_shortcut_hint">已选 %1$d/%2$d 项。按选中顺序从左到右排列，再按一次可移除。</string>
+    <string name="cc_shuffle_wallpaper">切换壁纸</string>
+    <string name="cc_wallpaper_unavailable">当前类型暂时没有其他可用壁纸。</string>
+    <string name="cc_wallpaper_switching">正在切换壁纸…</string>
+    <string name="family_startup">开机自动进入此模式</string>
+    <string name="island_media_previous">上一首</string>
+    <string name="island_media_pause">暂停</string>
+    <string name="island_media_play">播放</string>
+    <string name="island_media_next">下一首</string>
+    <string name="island_media_collapse">收起</string>
+    <string name="island_media_controls">音乐面板</string>
+    <string name="island_media_hint">选中灵动岛后，单击确定键打开音乐应用，长按确定键展开播放控制。按返回键收起。</string>
+    <string name="cc_inputs_overview">选择常用的电视接口，设置主屏幕入口和开机时打开的信号源。</string>
+</resources>

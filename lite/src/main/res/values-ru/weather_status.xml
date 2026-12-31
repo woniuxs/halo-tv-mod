@@ -1,0 +1,10 @@
+<resources>
+    <string name="forecast_retry">Повторить</string>
+    <string name="forecast_busy">Обновляем погоду…</string>
+    <string name="forecast_saved">Город сохранён. Погода недоступна.</string>
+    <string name="forecast_timeout">Время ожидания истекло</string>
+    <string name="forecast_network">Проверьте сеть</string>
+    <string name="forecast_tls">Ошибка защищённого соединения</string>
+    <string name="forecast_service">Сервис погоды недоступен</string>
+    <string name="forecast_last">Обновлено %1$s</string>
+</resources>

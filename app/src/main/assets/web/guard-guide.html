@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="@@lang@@">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HaloTV · @@title@@</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}
+body{margin:0;background:#0c1829;color:#f5f8ff;font:16px/1.6 system-ui,sans-serif}
+main{max-width:40rem;margin:auto;padding:24px 18px 42px}
+header{padding:4px 2px 12px;border-bottom:1px solid #324863}
+h1{font-size:1.85rem;line-height:1.25;margin:6px 0}
+h2{font-size:1.12rem;margin:0 0 8px}
+p{margin:6px 0}header p{color:#bdcde0}
+section{margin-top:16px;background:#17283e;border-radius:15px;padding:16px}
+textarea,button{font:inherit;border-radius:8px}
+textarea{border:1px solid #52667b;background:#0f1e31;color:#f5f8ff;padding:10px;width:100%;resize:vertical;font-size:.95rem;line-height:1.54}
+button{display:block;width:100%;padding:12px;margin-bottom:5px;border:0;background:#a0e8ff;color:#08273b;font-weight:650}
+button:focus-visible,textarea:focus-visible{outline:3px solid white}
+output{display:block;min-height:1.6em;color:#c0ebfa;margin:0 0 2px}
+</style>
+</head>
+<body data-copied="@@copied@@" data-select="@@select@@">
+<main>
+<header><b>HaloTV @@version@@ · @@edition@@</b><h1>@@title@@</h1><p>Android @@android@@ · IP @@ip@@</p><p>@@summary@@</p></header>
+<section @@guardVisibility@@>
+<h2><label for="prompt">@@promptTitle@@</label></h2>
+<button type="button" id="copy">@@copy@@</button><output role="status" id="copy-status"></output>
+<textarea id="prompt" rows="8" readonly>@@prompt@@</textarea>
+</section>
+<section @@guardVisibility@@><h2>@@remote@@</h2>@@guardStep@@<p>@@manual@@</p></section>
+</main>
+<script>
+(function () {
+  var prompt = document.getElementById('prompt');
+  var status = document.getElementById('copy-status');
+  function done(ok) {
+    status.textContent = document.body.getAttribute(ok ? 'data-copied' : 'data-select');
+  }
+  function fallback() {
+    prompt.focus();
+    prompt.select();
+    prompt.setSelectionRange(0, prompt.value.length);
+    try { done(document.execCommand('copy')); } catch (error) { done(false); }
+  }
+  document.getElementById('copy').addEventListener('click', function () {
+    if (window.isSecureContext && navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(prompt.value).then(function () { done(true); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+})();
+</script>
+</body>
+</html>

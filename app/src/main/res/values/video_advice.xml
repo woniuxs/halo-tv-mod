@@ -1,0 +1,9 @@
+<resources>
+    <string name="tp_warn">Video details</string>
+    <string name="tp_riskmsg">This video may need more decoding power. If it plays smoothly, keep it. If it stutters, try 1080p.</string>
+    <string name="tp_apply">Use this video</string>
+    <string name="halo_video_online_unavailable">Online video unavailable. Try again later.</string>
+    <string name="halo_video_slow">Video wallpaper is taking longer to load.</string>
+    <string name="halo_video_preview_error">Preview unavailable. You can still try it on Home.</string>
+    <string name="halo_video_missing">Video not found. Choose another clip.</string>
+</resources>

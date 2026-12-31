@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_inputs_help">Кірістер мәзірі ашылмаса, теледидардың түпнұсқа пультіндегі Input немесе Source түймесін басыңыз не жүйе параметрлерінен HDMI / AV таңдаңыз.</string>
+    <string name="lite_inputs_native">Теледидар кірістерінің мәзірі</string>
+    <string name="lite_inputs_settings">Жүйе параметрлерінде ауыстыру</string>
+    <string name="lite_inputs_unavailable">Кірістер мәзірі ашылмады. Пульттегі Input не Source түймесін басыңыз немесе «Жүйе параметрлерінде ауыстыру» тармағын таңдаңыз.</string>
+</resources>

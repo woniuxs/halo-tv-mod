@@ -1,0 +1,19 @@
+<resources>
+    <string name="lite_power_service_title">Меню живлення Halo TV Lite</string>
+    <string name="lite_power_service_description">Відкриває лише системне меню живлення. Не читає екран і не перехоплює Home.</string>
+    <string name="lite_power_help">Відкриває меню живлення ТВ. Сон, вимкнення та перезапуск залежать від системи. Деякі ТВ одразу запускають відлік вимкнення. На Android 5.0+ спочатку ввімкніть службу меню живлення.</string>
+    <string name="lite_power_old">Стара система не надає меню живлення застосункам. Використовуйте кнопку живлення пульта.</string>
+    <string name="lite_power_enable_hint">Спочатку ввімкніть службу меню живлення Halo TV Lite та поверніться сюди.</string>
+    <string name="lite_power_enable">Увімкнути службу живлення</string>
+    <string name="lite_online_wallpaper">Онлайн-шпалери</string>
+    <string name="lite_local_wallpaper">Локальні шпалери</string>
+    <string name="lite_category_apps">Застосунки та Dock</string>
+    <string name="lite_online_saver">Зображення з Інтернету</string>
+    <string name="lite_online_saver_hint">Показує збережені зображення з Інтернету. До першого завантаження використовуються вбудовані зображення.</string>
+    <string name="lite_guard_title">Захист головного екрана Halo TV Lite</string>
+    <string name="lite_guard_description">Повертає до Halo TV Lite кнопкою «Додому». Під час запуску може повернутися із системного екрана. Вміст екрана не читається.</string>
+    <string name="lite_shortcuts">Ярлики на робочому столі</string>
+    <string name="lite_shortcuts_hint">Можна вибрати до трьох ярликів. Зніміть один, щоб додати інший.</string>
+    <string name="lite_shuffle_wallpaper">Змінити шпалери</string>
+    <string name="lite_shuffle_unavailable">У цій групі немає інших шпалер.</string>
+</resources>

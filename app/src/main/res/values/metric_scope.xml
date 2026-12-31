@@ -1,0 +1,5 @@
+<resources>
+    <string name="metric_everywhere">All apps</string>
+    <string name="metric_scope_note">A top-right pill over other apps requires overlay permission. Some apps and TVs block overlays.</string>
+    <string name="metric_need_overlay">Allow HaloTV to display over other apps in system settings.</string>
+</resources>

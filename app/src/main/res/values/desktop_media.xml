@@ -1,0 +1,9 @@
+<resources>
+    <string name="desktop_weight">Font weight</string>
+    <string name="desktop_bold">Bold</string>
+    <string name="desktop_light">Lighter</string>
+    <string name="desktop_extra_large">Extra large</string>
+    <string name="saver_sound">Screensaver sound</string>
+    <string name="saver_sound_hint">Play the video soundtrack when available. Music takes priority. TV volume stays unchanged.</string>
+    <string name="saver_resume_sound_hint">Continue the wallpaper from its current position with its own sound setting.</string>
+</resources>

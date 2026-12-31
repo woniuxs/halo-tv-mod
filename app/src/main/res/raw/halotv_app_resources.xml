@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Both editions reference their own resources by ID. Firmware resource lookups use
+     the Android package, so a key like "category" must not retain unrelated translations.
+     Keep any future name-based lookups explicitly before switching to dynamic loading. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:shrinkMode="strict" />

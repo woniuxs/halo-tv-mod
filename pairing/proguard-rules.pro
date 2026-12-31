@@ -1,0 +1,11 @@
+-keep class org.conscrypt.** { *; }
+-keep class io.github.muntashirakon.crypto.spake2.** { *; }
+-keepclasseswithmembernames,includedescriptorclasses class * { native <methods>; }
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.jsse.**
+-dontwarn javax.naming.**
+-dontwarn javax.naming.directory.**
+-dontwarn javax.lang.model.**
+-dontwarn java.lang.instrument.**
+-dontwarn org.openjsse.**
+-dontwarn com.android.org.conscrypt.**

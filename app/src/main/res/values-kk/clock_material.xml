@@ -1,0 +1,11 @@
+<resources>
+    <string name="clock_material">Мәтін стилі</string>
+    <string name="clock_material_glass">Шыны</string>
+    <string name="clock_material_frosted">Күңгірт</string>
+    <string name="clock_glass_hint">Жиегі жарқыраған сандардан тұсқағаз көрінеді.</string>
+    <string name="clock_frosted_hint">Күңгірт сандар алыстан жақсы көрінеді.</string>
+    <string name="clock_finish_back">Артқа</string>
+    <string name="clock_finish_apply">ОК</string>
+    <string name="clock_glass_compact">Ұсақ мәтін анық көрінуі үшін жылтыры азайтылады.</string>
+    <string name="clock_glass_static">Бірқалыпты шарлау үшін жеңіл статикалық көрініс.</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="voice_title">Fox voice</string>
+    <string name="voice_brief">Chinese · Intro and Preschool</string>
+    <string name="voice_on">Spoken prompts and reading · On</string>
+    <string name="voice_off">Spoken prompts and reading · Off</string>
+    <string name="voice_busy">Processing audio pack…</string>
+    <string name="voice_remove_hint">Remove this pack? Built-in prompts will remain available.</string>
+    <string name="voice_get_hint">For built-in %1$s questions only. Select this age group in Kids mode. Download for offline reading. Press Menu to replay.</string>
+    <string name="voice_remove">Remove</string>
+    <string name="voice_get">Download</string>
+    <string name="voice_error">Check your network and storage, then try again.</string>
+    <string name="voice_removed">Audio pack removed</string>
+    <string name="voice_ready">Pack installed. Enable reading to use it.</string>
+    <string name="voice_missing">Download the %1$s voice pack in Fox voice. You can still answer.</string>
+    <string name="voice_failed">Cannot play the %1$s pack. Download it again in Fox voice.</string>
+    <string name="voice_preview">Play sample</string>
+    <string name="voice_confirm_remove">Remove the %1$s voice pack?</string>
+</resources>

@@ -1,0 +1,659 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="st_device_capacity">Дані ОЗП</string>
+    <string name="st_device_capacity_hint">Під погодою можна показати вільну ОЗП і сховище, а в правому верхньому куті — стислий показник ОЗП.</string>
+    <string name="device_capacity_off">Приховати</string>
+    <string name="home_device_capacity">ОЗП вільно %1$s · Сховище вільно %2$s</string>
+    <string name="home_status_ram">ОЗП %1$s</string>
+    <string name="home_status_ram_pending">ОЗП —</string>
+
+    <string name="guard_name">Halo TV Home Guard</string>
+    <string name="guard_description">Залишає Halo TV головним екраном на телевізорах, де його не можна змінити. Не читає вміст екрана.</string>
+    <string name="cc_title">Центр керування</string>
+    <string name="cc_inputs">Джерела</string>
+    <string name="cc_network">Мережа</string>
+    <string name="cc_settings">Налаштування</string>
+    <string name="cc_volume">Гучність</string>
+    <string name="cc_muted">Звук вимкнено</string>
+    <string name="cc_volume_external">На аудіосистемі</string>
+    <string name="cc_home_guarded">Home Guard увімкнено</string>
+    <string name="cc_setup_title">Захист головного екрана</string>
+    <string name="cc_text_color">Колір тексту</string>
+    <string name="cc_phone_scan">Сканувати QR</string>
+
+
+    <string name="cc_setup_guard_where">Спеціальні можливості</string>
+    <string name="cc_setup_home">Вибрати застосунок головного екрана за замовчуванням</string>
+    <string name="cc_setup_revival">Повернення після очікування</string>
+    <string name="cc_setup_revival_where">Доступ до сповіщень</string>
+
+    <string name="cc_all_inputs_hidden">Усі джерела приховано. Їх можна знову показати в налаштуваннях джерел.</string>
+    <string name="cc_native_inputs">Меню джерел телевізора</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_offline">Немає з’єднання</string>
+    <string name="net_vpn">VPN</string>
+    <string name="input_connected">Підключено</string>
+    <string name="input_live_tv">Ефірне ТБ</string>
+    <string name="input_antenna">Антена</string>
+    <string name="input_digital">Цифрове ТБ</string>
+    <string name="input_av">AV</string>
+    <string name="menu_move">Перемістити</string>
+    <string name="menu_to_folder">Перемістити до папки</string>
+    <string name="menu_new_folder">Нова папка</string>
+    <string name="menu_out_of_folder">Прибрати з папки</string>
+    <string name="menu_rename_folder">Перейменувати</string>
+    <string name="menu_custom_folder_name">Ввести власну назву</string>
+    <string name="tile_hide_detail">%1$s залишиться на телевізорі. Поверніть його в розділі прихованих програм.</string>
+    <string name="tile_ungroup_detail">Програми з папки «%1$s» повернуться на головний екран. Дані збережуться.</string>
+    <string name="tile_info_detail">Відомості про %1$s. Доступні дії залежать від телевізора.</string>
+    <string name="tile_remove_detail">Телевізор попросить підтвердити видалення %1$s.</string>
+    <string name="tile_details">Докладніше</string>
+    <string name="tile_continue">Продовжити</string>
+    <string name="tile_replace">Змінити програму автозапуску?</string>
+    <string name="tile_hide">Приховати</string>
+    <string name="menu_ungroup">Видалити папку</string>
+    <string name="folder_default">Папка</string>
+    <string-array name="folder_names">
+        <item>Система</item>
+        <item>Відео</item>
+        <item>Музика</item>
+        <item>Ігри</item>
+        <item>Діти</item>
+        <item>Інструменти</item>
+        <item>Папка</item>
+    </string-array>
+    <string name="menu_hide">Приховати з головного екрана</string>
+    <string name="menu_reset_icon">Повернути значок за замовчуванням</string>
+    <string name="menu_info">Про застосунок</string>
+    <string name="menu_uninstall">Видалити</string>
+    <string name="move_hint">Стрілками переміщуйте · після завершення натисніть OK</string>
+    <string name="move_hint_touch">Стрілками або дотиком виберіть місце · після завершення натисніть OK або торкніться застосунку</string>
+    <string name="hidden_title">Приховані застосунки</string>
+    <string name="hidden_hint">Виберіть застосунок, щоб повернути його на головний екран</string>
+    <string name="hidden_empty">Немає прихованих застосунків</string>
+    <string name="launch_failed">Не вдалося відкрити %1$s</string>
+    <string name="unavailable">Недоступно на цьому телевізорі</string>
+    <string name="cc_brightness">Яскравість</string>
+    <string name="cc_brightness_in_settings">У налаштуваннях</string>
+
+    <string name="wp_weather">Погода</string>
+    <string name="wp_weather_none">Погоди ще немає. Вона завантажиться, коли телевізор підключиться до мережі.</string>
+    <string name="wp_live">Аерозйомка · грає на верхньому ряду головного екрана</string>
+    <string name="wp_daily_note">Фото дня від Bing, щодня нове.</string>
+    <string name="wp_photos_rotate_note">Ваші фото по черзі: наступне щодня або так часто, як оберете нижче.</string>
+
+    <string name="wp_photo_note">Ваше фото. Відскануйте код праворуч, щоб надіслати ще з телефона.</string>
+    <string name="wp_auto_note">Світло береться з обкладинки вибраного застосунку.</string>
+    <string name="wp_screensaver">Заставка</string>
+    <string name="ss_photos">Фото</string>
+    <string name="wp_phone_title">Налаштування з телефона чи комп\'ютера</string>
+    <string name="wp_phone_offline">Не вдалося отримати адресу локальної мережі або запустити сторінку. Перевірте мережу; спробу буде повторено.</string>
+    <string name="ss_delay">Запускати через</string>
+    <string name="ss_minutes">%d хв</string>
+    <string name="ss_never">Ніколи</string>
+    <string name="ss_delay_system">Як у системі</string>
+    <string name="ss_delay_system_off">Як у системі · вимк.</string>
+    <string name="ss_delay_system_minutes">Як у системі · %d хв</string>
+    <string name="ss_back_hint">Порада: натисніть «Назад» у верхньому ряду головного екрана, щоб запустити заставку.</string>
+    <string name="ss_back">Кнопка «Назад»</string>
+    <string name="ss_back_on">Запускає її</string>
+    <string name="ss_back_off">Нічого не робить</string>
+    <string name="ss_back_choice_hint">Що робить «Назад» у верхньому ряду головного екрана. Вимкніть, якщо її натискають випадково; заставка все одно запуститься сама.</string>
+    <string name="st_focus_style">Стиль фокуса</string>
+
+    <string name="st_layout">Розкладка</string>
+    <string name="st_clock">Годинник</string>
+    <string name="st_clock_left">Ліворуч</string>
+
+    <string name="st_clock_hint">Де розташовані годинник, дата та погода.</string>
+    <string name="st_clock_size">Розмір годинника</string>
+
+    <string name="st_clock_large">Великий</string>
+
+    <string name="st_clock_hours">Формат часу</string>
+    <string name="st_clock_hours_system">Як на ТБ</string>
+    <string name="st_clock_hours_24">24 години</string>
+    <string name="st_clock_hours_12">12 годин</string>
+    <string name="st_clock_hours_hint">«Як на ТБ» іде за налаштуванням часу телевізора, а якщо його немає, показує 24 години.</string>
+    <string name="st_names">Назви застосунків</string>
+    <string name="st_names_focused">Вибраний застосунок</string>
+    <string name="st_names_all">Усі застосунки</string>
+    <string name="st_names_hint">Чарівний ефект показує назву над піктограмою в першому ряду, в інших — під нею.</string>
+    <string name="st_names_title">Чарівний ефект</string>
+    <string name="ss_kind">Вигляд</string>
+    <string name="wp_weather_city">Місцезнаходження</string>
+    <string name="st_home_standard">Перегляд другого ряду</string>
+    <string name="st_home_one_row">Один ряд</string>
+    <string name="st_home_double">Два ряди</string>
+    <string name="st_home_layout_hint">Один ряд, частина другого ряду або два повні ряди. Натисніть униз для перегляду інших програм.</string>
+    <string name="st_plate">Верхній ряд</string>
+    <string name="st_plate_hint">Підкладка з матового скла під верхнім рядом, як на Apple TV, або застосунки просто на шпалерах.</string>
+    <string name="st_plate_glass">Скло</string>
+    <string name="st_plate_none">Немає</string>
+    <string name="st_sounds">Звуки</string>
+    <string name="st_sounds_hint">Звук під час переміщення фокуса, вибору та натискання «Назад», як на Apple TV.</string>
+    <string name="st_sounds_tv_hint">Власні звуки клавіш телевізора, як у його меню. Якщо їх вимкнено в налаштуваннях телевізора, звуку не буде: тоді виберіть Чіткий.</string>
+    <string name="st_sounds_tv">Системний звук</string>
+    <string name="sound_mix">Добірка</string>
+    <string name="sound_air">Повітря</string>
+    <string name="sound_wave">Хвиля</string>
+    <string name="sound_pulse">Імпульс</string>
+    <string name="sound_chime">Дзвін</string>
+    <string name="sound_drop">Крапля</string>
+    <string name="sound_bloom">Цвітіння</string>
+    <string name="sound_bounce">Відскок</string>
+    <string name="sound_crystal">Кришталь</string>
+    <string name="sound_silent">Без звуку</string>
+    <string name="st_on">Увімк.</string>
+    <string name="st_off">Вимк.</string>
+    <string name="st_hidden_apps">Приховані застосунки</string>
+    <string name="st_hidden_apps_hint">Тут можна повернути на головний екран приховані застосунки.</string>
+    <string name="st_home_lock">Закріпити екран</string>
+    <string name="st_home_lock_hint">Якщо ввімкнено, утримання OK або кнопка «Меню» на програмі не відкривають меню, і програми не можна випадково перемістити, сховати чи видалити. З батьківським PIN-кодом для вимкнення потрібен PIN.</string>
+    <string name="st_hidden_none">Немає</string>
+    <string name="st_hidden_count">%d</string>
+    <string name="st_focus_high">Високий контраст</string>
+    <string name="st_focus_standard">Стандартний стиль</string>
+    <string name="st_focus_high_hint">Тонка біла лінія з темним краєм помітна на будь-якому тлі.</string>
+    <string name="st_focus_standard_hint">Як на Apple TV з коробки: вибраний застосунок лише трохи підіймається.</string>
+    <string name="st_effects">Ефекти</string>
+    <string name="st_effects_full">Повні</string>
+    <string name="st_effects_lite">Легкі</string>
+    <string name="st_effects_hint">Легкі: прості панелі, вибраний застосунок без відблиску, екран лишається на 60 Гц. Для телевізорів, що пригальмовують.</string>
+    <string name="st_effects_auto_lite_hint">У цього телевізора мало пам\'яті або старий Android, тому «Авто» вибирає легкі.</string>
+    <string name="cc_inputs_settings">Налаштування джерел</string>
+    <string name="cc_inputs_list">Показувати у списку</string>
+    <string name="cc_inputs_list_hint">Зніміть позначку з джерел, яких у телевізора немає або якими ви не користуєтеся. Вони зникнуть зі списку та з головного екрана.</string>
+    <string name="cc_inputs_cec">Перемикати, коли пристрій вмикається</string>
+    <string name="cc_inputs_cec_hint">Коли приставка або консоль вмикається через HDMI-CEC (One Touch Play), телевізор перемикається на її джерело, як це робить його власний головний екран. Не кожен телевізор про це повідомляє; телевізори на Amlogic, як багато моделей Xiaomi, повідомляють, а на телевізорах Whaley це працює, поки відкрито головний екран Aerial.</string>
+    <string name="cc_inputs_pin">Показувати на головному екрані (будь-яка кількість)</string>
+    <string name="cc_inputs_boot">Під час вмикання телевізора (одне)</string>
+    <string name="cc_inputs_boot_none">Нічого, залишатися в Halo TV</string>
+    <string name="cc_inputs_boot_hint">Перемикатися на це джерело під час вмикання телевізора або виходу зі сну. Кнопка «Додому» все одно повертає в Halo TV.</string>
+    <string name="cc_inputs_pin_hint">Закріплені джерела з’являються плитками на початку головного екрана; виберіть одне, щоб одразу перемкнутися. Утримуйте плитку, щоб перемістити або прибрати її.</string>
+    <string name="menu_unpin_source">Прибрати з головного екрана</string>
+    <string name="menu_source_device">Підключений пристрій</string>
+    <string name="menu_source_plain">За замовчуванням</string>
+    <string name="device_apple_tv">Apple TV</string>
+    <string name="device_playstation">PlayStation</string>
+    <string name="device_switch">Nintendo Switch</string>
+    <string name="device_xbox">Xbox</string>
+    <string name="device_console">Ігрова консоль</string>
+    <string name="device_computer">Комп’ютер</string>
+    <string name="device_set_top_box">ТВ-приставка</string>
+    <string name="device_speaker">Саундбар</string>
+    <string name="cc_update_available">Нова версія: %s</string>
+
+
+    <string name="cc_update_notes">Що нового в %s</string>
+
+    <string name="cc_update_downloading">Завантаження… %d%%</string>
+    <string name="cc_update_opened">Інсталятор відкрито: підтвердьте оновлення в ньому. Коли все завершиться, виберіть «Готово», щоб повернутися в Halo TV з усіма збереженими налаштуваннями.</string>
+
+    <string name="cc_update_storage_permission">Для збереження оновлення цьому телевізору потрібен доступ до сховища. Дозвольте доступ до файлів у запиті, потім знову виберіть «Завантажити й встановити».</string>
+    <string name="cc_update_failed_download">Не вдалося завантажити або перевірити оновлення. Перевірте мережу й повторіть спробу або скористайтеся QR-кодом для встановлення вручну.</string>
+    <string name="cc_update_failed_blocked">Цей телевізор не дозволяє застосункам встановлювати інші застосунки. Оновіться командою нижче.</string>
+    <string name="cc_update_failed_signature">Aerial на цьому телевізорі підписаний інакше, ніж офіційний, тому оновити його поверх неможливо.</string>
+    <string name="cc_update_failed_older">Новішої версії на сайті ще немає. Повторіть спробу пізніше.</string>
+    <string name="st_pin">Батьківський PIN-код</string>
+    <string name="st_pin_off">Вимк.</string>
+    <string name="st_pin_on">Увімк.</string>
+    <string name="st_pin_hint">Після встановлення батьківського PIN-коду HaloTV запитує його щоразу, коли відкриває системні налаштування телевізора. Це допомагає запобігти видаленню HaloTV дітьми через налаштування.</string>
+    <string name="pin_enter">Введіть PIN-код</string>
+    <string name="pin_enter_hint">Користуйтеся цифровими клавішами або клавіатурою нижче.</string>
+    <string name="pin_create">Виберіть PIN-код</string>
+    <string name="pin_create_hint">Чотири цифри. Збережіть його в надійному місці: якщо його забуто, скинути його можна лише з комп’ютера через ADB.</string>
+    <string name="pin_confirm">Введіть ще раз</string>
+    <string name="pin_wrong">Неправильний PIN-код. Спробуйте ще раз.</string>
+    <string name="pin_save_failed">Не вдалося зберегти PIN-код. Спробуйте ще раз.</string>
+    <string name="pin_mismatch">PIN-коди не збігаються. Виберіть знову.</string>
+    <string name="pin_kind_hint">Цифри вводяться цифровими клавішами або з клавіатури на екрані. Стрілки — це чотири натискання клавіш зі стрілками, і дитина поруч нічого не побачить.</string>
+    <string name="pin_kind_digits">Чотири цифри</string>
+    <string name="pin_kind_arrows">Чотири стрілки</string>
+    <string name="pin_arrows_hint">Натисніть клавіші зі стрілками чотири рази: вгору, вниз, ліворуч або праворуч.</string>
+    <string name="pin_arrows_create_hint">Натисніть клавіші зі стрілками чотири рази. Збережіть порядок у надійному місці: якщо його забуто, скинути його можна лише з комп’ютера через ADB.</string>
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_partly_cloudy">Мінлива хмарність</string>
+    <string name="weather_cloudy">Хмарно</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_rain">Дощ</string>
+    <string name="weather_snow">Сніг</string>
+    <string name="weather_thunder">Грози</string>
+    <string name="weather_temperature">%1$d°</string>
+    <string name="weather_high_low">Макс.: %1$d°  Мін.: %2$d°</string>
+    <string name="st_columns">Програм у ряду</string>
+    <string name="st_columns_hint">У рядку 4–8 прямокутних або 4–10 квадратних чи круглих значків. Ширина панелі стала.</string>
+
+    <string name="menu_boot_on">Відкривати під час увімкнення ТБ</string>
+    <string name="menu_boot_off">Не відкривати під час увімкнення ТБ</string>
+    <string name="cc_boot">Під час увімкнення ТБ</string>
+    <string name="notice_boot_on">%1$s відкриється під час увімкнення телевізора</string>
+    <string name="notice_boot_switch">%1$s відкриється під час увімкнення телевізора замість %2$s</string>
+    <string name="notice_boot_off">%1$s більше не відкриватиметься під час увімкнення телевізора</string>
+    <string name="tile_stock_home">Головний екран ТБ</string>
+    <string name="tile_xiaowei_call">Xiaowei Call</string>
+    <string name="tile_kids">Дітям</string>
+    <string name="ss_videos_hint">Додайте MP4 або MOV зі сторінки на телефоні. Перегляд без мережі; якщо відео недоступні, показуються фото.</string>
+    <string name="ss_system">Системна</string>
+    <string name="wp_videos_note">Ваші відео, надіслані з телефона: без звуку, одне за одним. Рухаються як аерозйомка і зупиняються на поточному кадрі.</string>
+    <string name="wp_videos_rotate">Мої відео по черзі</string>
+    <string name="wp_video_note">Ваше відео, надіслане з телефона: без звуку, по колу. Рухається як аерозйомка і зупиняється на поточному кадрі.</string>
+    <string name="wp_source_note">Жива картинка цього входу за головним екраном, без звуку; звук є, якщо відкрити сам вхід. Біля застосунків нижче тло стає матовим. Поки картинки немає, видно темне тло.</string>
+    <string name="st_play">Відтворення</string>
+    <string name="st_play_still">У спокої</string>
+    <string name="st_play_always">Завжди</string>
+    <string name="st_play_hint">У спокої: через 10 секунд на верхньому ряду; будь-яка кнопка зупиняє. Завжди: кнопки не зупиняють, тло трохи затемнене; зупиняється, коли ви переходите до застосунків нижче.</string>
+    <string name="ss_show_time">Час</string>
+    <string name="ss_show_time_hint">Час на заставках з аерозйомкою і фото. Час і назва місця час від часу трохи зсуваються, щоб екран не вигорав.</string>
+    <string name="ss_desktop_resume">Продовжити показ шпалер</string>
+    <string name="ss_desktop_resume_lite_hint">Продовжує показ поточних шпалер робочого столу.</string>
+    <string name="ss_flip_clock">Перекидний годинник</string>
+    <string name="home_good_morning">Доброго ранку</string>
+    <string name="home_good_afternoon">Добрий день</string>
+    <string name="home_good_evening">Добрий вечір</string>
+    <string name="home_good_night">На добраніч</string>
+
+    <string name="donate_wechat">Підтримати у WeChat</string>
+    <string name="donate_alipay">Alipay</string>
+    <string name="cc_system_settings">Системні налаштування</string>
+    <string name="cc_halo_settings">Налаштування Halo TV</string>
+    <string name="halo_notice_title">Про HaloTV</string>
+    <string name="halo_notice_body">Halo TV не є твором автора Aerial або офіційним випуском. Проєкт створено на основі відкритого проєкту pengchujin/aerial-tv (https://github.com/pengchujin/aerial-tv), підготовлено та опубліковано Null_. Права на оригінальний проєкт Aerial, його назву, код і ліцензії належать відповідним правовласникам. Проєкт не пов’язаний з автором Aerial, Apple чи виробниками телевізорів та не отримав їхнього схвалення.</string>
+    <string name="home_wallpaper_screensaver">Шпалери й заставка</string>
+    <string name="clock_bar">Панель годинника</string>
+    <string name="clock_center">По центру</string>
+    <string name="clock_status">У рядку стану</string>
+    <string name="clock_bar_size">Розмір годинника</string>
+    <string name="clock_default">Типовий</string>
+    <string name="weather_city_edit">Місто погоди</string>
+    <string name="weather_city_hint">Введіть назву міста</string>
+    <string name="weather_city_failed">Місто не знайдено</string>
+    <string name="clock_text_color">Колір тексту головного екрана</string>
+    <string name="clock_dark_gray">Темно-сірий</string>
+    <string name="plate_liquid">Рідке скло</string>
+    <string name="category_static">Статичні шпалери</string>
+    <string name="category_saver">Заставка</string>
+    <string name="focus_liquid_slide">Прозоре скло</string>
+
+
+    <string name="wallpaper_hold_manage">Утримуйте OK для перегляду або видалення завантажених шпалер</string>
+
+    <string name="home_clean_background">Очистити фон</string>
+    <string name="home_clean_unsupported">Очищення обмежено системою</string>
+    <string name="home_clean_result">Запит на очищення програм (%1$d)</string>
+    <string name="video_play_order">Порядок відтворення</string>
+    <string name="video_play_order_hint">Виберіть звичайний порядок, за назвою файла (1, 2, 10) або випадковий.</string>
+    <string name="video_order_filename">За назвою файла</string>
+    <string name="video_order_default">Типовий порядок</string>
+    <string name="video_order_random">Випадковий порядок</string>
+    <string name="video_sound">Звук відеошпалер</string>
+    <string name="video_sound_hint">Застосовується до завантажених відеошпалер; звук типово вимкнено.</string>
+    <string name="video_muted">Без звуку</string>
+    <string name="video_unmuted">Зі звуком</string>
+    <string name="video_fit">Масштаб відео</string>
+    <string name="video_fit_hint">Заповнення може обрізати відео; при вписуванні можливі чорні смуги.</string>
+    <string name="video_fill">Заповнити</string>
+    <string name="video_contain">Вписати</string>
+    <string name="wallpaper_current">Використовується</string>
+    <string name="wallpaper_apply">Встановити шпалери</string>
+    <string name="wallpaper_delete">Видалити</string>
+    <string name="wallpaper_delete_confirm">Видалити ці завантажені шпалери?</string>
+
+    <string name="settings_category_clock">Час і погода</string>
+
+    <string name="settings_icon_visibility">Значок налаштувань</string>
+    <string name="settings_icon_always">Завжди видимий</string>
+    <string name="settings_icon_fade">Приховувати</string>
+    <string name="settings_icon_fade_hint">Після згасання натисніть вгору або меню; прихований значок залишається доступним.</string>
+    <string name="show_lunar_date">Місячна дата</string>
+    <string name="lunar_date_value">Місячний календар: %1$s</string>
+    <string name="settings_icon_hidden">Приховати</string>
+
+    <string name="cc_update_waiting">Очікування встановлення…</string>
+
+    <string name="kids_kind_kids_hint">Для дітей: ліміт часу, перерви, інші застосунки не відкриваються.</string>
+
+    <string name="kids_kind_elders_hint">Для літніх: великі плитки з назвами й біла рамка фокуса, нічого не зсунути випадково.</string>
+
+    <string name="kids_block">Інші застосунки</string>
+
+    <string name="kids_block_on">Не пускати</string>
+
+    <string name="kids_block_off">Пускати</string>
+
+    <string name="kids_block_hint">Невибраний застосунок, відкритий кнопкою пульта, голосовим помічником чи з іншого застосунку, одразу повертає на головний екран.</string>
+
+    <string name="kids_block_no_guard">На цьому телевізорі не ввімкнено захист головного екрана: на ньому лише вибрані застосунки, але відкриті інакше зупинити не можна.</string>
+
+    <string name="kids_weekday">Будні</string>
+
+    <string name="kids_weekend">Вихідні</string>
+
+    <string name="kids_minutes_hint">Хвилин на день у застосунках і на входах; час на головному екрані не рахується. На сторінці для телефона можна задати будь-яке число.</string>
+
+    <string name="kids_no_limit">Немає</string>
+
+    <string name="kids_latest">До</string>
+
+    <string name="kids_latest_hint">Телевізор недоступний до %s і з цього часу. На сторінці для телефона можна задати будь-який час.</string>
+
+    <string name="kids_break">Перерви</string>
+
+
+    <string name="kids_start_kids">Увімкнути дитячий режим</string>
+
+    <string name="kids_start_elders">Увімкнути режим для літніх</string>
+
+    <string name="family_watch_group">Правила перегляду</string>
+    <string name="family_quiz_group">Налаштування вікторини</string>
+    <string name="family_home_group">Дитячий екран</string>
+    <string name="kids_pick_first">Спершу виберіть хоча б одну програму.</string>
+
+    <string name="kids_loading">Застосунки ще завантажуються.</string>
+
+    <string name="kids_turn_off">Вимкнути режим</string>
+
+    <string name="kids_apps">Застосунки · %d</string>
+
+    <string name="kids_apps_hint">Показуються в порядку вибору. Нові застосунки самі не додаються.</string>
+
+    <string name="kids_sources_note">Якщо вибрано вхід, кнопкою входів на пульті можна перемкнутися й на інші входи телевізора: у них спільний плеєр, і Aerial їх не розрізняє.</string>
+
+    <string name="kids_m">%d хв</string>
+
+    <string name="kids_h">%d год</string>
+
+    <string name="kids_hm">%1$d год %2$d хв</string>
+
+    <string name="kids_lock_day">На сьогодні все</string>
+
+    <string name="kids_lock_day_sub">Сьогодні вже %s телевізора. Продовжимо завтра.</string>
+
+    <string name="kids_lock_late">Час телевізора скінчився</string>
+
+    <string name="kids_lock_late_sub">Телевізор доступний з %1$s до %2$s.</string>
+
+    <string name="kids_lock_break">Час відпочити</string>
+
+    <string name="kids_lock_break_sub">Подивіться вдалину. Можна продовжити за %s.</string>
+
+    <string name="kids_parent">Батьки</string>
+
+    <string name="kids_grant_title">Додати час</string>
+
+    <string name="kids_grant">Ще %d хв</string>
+
+    <string name="kids_grant_day">Сьогодні без ліміту</string>
+
+    <string name="cc_kids_allowed_until">Дозволено до %s</string>
+
+    <string name="cc_kids_no_limit">Сьогодні без ліміту · вже %s</string>
+
+    <string name="cc_kids_left">Сьогодні лишилося %s</string>
+
+    <string name="cc_kids_leave">Вийти з дитячого режиму</string>
+
+    <string name="cc_elders_leave">Вийти з режиму для літніх</string>
+
+    <string name="kids_blocked">«%s» тут недоступний</string>
+
+    <string name="kids_warn">Лишилося %d хв</string>
+
+    <string name="kids_warn_break">Перерва за %d хв</string>
+    <string name="category_sources">Джерела ТБ</string>
+    <string name="halo_kids_custom">Інше значення</string>
+    <string name="halo_kids_configure_first">Спочатку налаштуйте дитячий режим і режим для літніх людей у налаштуваннях Halo TV</string>
+    <string name="halo_kids_invalid_minutes">Введіть кількість хвилин від 1 до 1440</string>
+
+    <string name="halo_cat_apps">Програми та Dock</string>
+    <string name="halo_cat_performance">Продуктивність</string>
+
+
+    <string name="halo_phone_scan">Налаштування за QR-кодом</string>
+    <string name="halo_phone_same_network">Телефон і ТВ в одній мережі</string>
+    <string name="halo_free_notice">Halo TV можна безкоштовно завантажити та використовувати. Якщо ви заплатили іншому джерелу, автор Halo TV не отримував ці кошти. Якщо вам подобається Halo TV, ви можете добровільно підтримати автора на сторінці пожертв. Дякуємо за підтримку!</string>
+
+    <string name="halo_video_decoder_error">Не вдалося декодувати відео. Спробуйте інший формат.</string>
+    <string name="halo_video_damaged_error">Не вдалося прочитати відео. Перевірте файл або завантажте знову.</string>
+    <string name="halo_video_playback_error">Не вдалося запустити відеошпалери. Спробуйте пізніше або змініть відео.</string>
+
+    <string name="bing_library">Bing wallpapers</string>
+    <string name="bing_loading">Loading…</string>
+    <string name="bing_failed">Could not load. Check your network and retry.</string>
+    <string name="bing_retry">Retry</string>
+    <string name="bing_select">Select a wallpaper for HD preview</string>
+    <string name="bing_apply">Установити шпалери</string>
+    <string name="bing_applying">Застосування…</string>
+    <string name="bing_download_failed">Download or save failed. Check network and storage.</string>
+    <string name="bing_all">All</string>
+
+    <string name="wallpaper_local_video">Local video wallpaper</string>
+    <string name="wallpaper_local_photo">Local wallpapers</string>
+    <string name="wallpaper_empty_photo">No local photos. Scan the QR code to upload.</string>
+    <string name="wallpaper_follow_app">Follow app</string>
+    <string name="saver_local_photos">Local photos</string>
+    <string name="saver_local_video">Local videos</string>
+    <string name="saver_online_video">Online video</string>
+
+    <string name="aerial_source_notice">Videos from Apple; thumbnail catalogue references Aerial Views. Rights belong to their respective owners.</string>
+    <string name="bing_source_notice">Wallpapers from Bing, archive by YanGN (https://github.com/ygnstudio/bing_wallpaper_archive). Image rights belong to their respective owners.</string>
+
+    <string name="aerial_creator_unknown">Source: Apple · individual creator not listed</string>
+    <string name="bing_credit_unknown">Creator information not provided by the archive</string>
+
+    <string name="rotation_menu">Зміна шпалер</string>
+    <string name="rotation_off">Off</string>
+    <string name="rotation_daily">Daily</string>
+    <string name="rotation_custom">Custom interval</string>
+    <string name="rotation_custom_value">Custom: %1$d min</string>
+    <string name="rotation_custom_minutes">Custom interval (minutes, 1–10080)</string>
+
+    <string name="rotation_starting">Loading a random wallpaper…</string>
+    <string name="rotation_started">Random rotation started. Return home to view.</string>
+    <string name="rotation_failed">Unable to load wallpaper. Check your network or select the interval again.</string>
+
+    <string name="bing_cache_note">Онлайн-шпалери використовують лише змінний кеш.</string>
+    <string name="halo_power">Живлення</string>
+    <string name="halo_power_guard_off">Захист робочого столу не підключено. Перевірте його налаштування або скористайтеся кнопкою живлення на пульті.</string>
+    <string name="halo_power_unavailable">Не вдалося відкрити меню живлення. Скористайтеся кнопкою живлення на пульті.</string>
+    <string name="halo_power_warning">Доступні дії залежать від телевізора. На деяких моделях одразу починається відлік до вимкнення. За потреби скасуйте його з пульта.</string>
+    <string name="halo_power_continue">Меню живлення ТВ</string>
+    <string name="halo_kids_mode">Kids mode</string>
+    <string name="halo_elders_mode">Elders mode</string>
+    <string name="aerial_source_about">Videos from Apple; thumbnail catalogue references Aerial Views (https://github.com/theothernt/AerialViews). Rights belong to their respective owners.</string>
+    <string name="family_session_action">Після завершення сеансу</string>
+    <string name="family_session_quiz">Відповісти на запитання</string>
+    <string name="family_session_rest">Зробити перерву</string>
+    <string name="family_session_minutes">Сеанс (хвилини)</string>
+    <string name="family_rest_minutes">Перерва (хвилини)</string>
+    <string name="kids_minutes_range">Введіть від 1 до %d хвилин.</string>
+    <string name="weather_detailed_display">Докладно</string>
+    <string name="weather_simple_display">Стисло</string>
+    <string name="weather_simple_temperature">Зараз %1$d°</string>
+    <string name="weather_current_temperature">Зараз %1$d °C</string>
+    <string name="quiz_interval">До першого завдання (хв)</string>
+    <string name="elder_reminder">Rest reminder (minutes)</string>
+    <string name="quiz_reward_max">Після успішних відповідей (хв)</string>
+    <string name="quiz_pass">Завдання пройдено!</string>
+    <string name="quiz_retry">Спробуй ще раз. Потрібно правильних відповідей: %1$d.</string>
+    <string name="quiz_again">Try again</string>
+    <string name="quiz_submit">Submit answer</string>
+    <string name="elder_rest_message">You have been watching for a while. Consider taking a break.</string>
+    <string name="halo_clock_format">Clock format</string>
+    <string name="halo_clock_24">24 hour</string>
+    <string name="halo_clock_12">12 hour</string>
+    <string name="halo_flip_seconds">Показувати секунди</string>
+    <string name="halo_saver_bing">Online wallpapers</string>
+    <string name="halo_saver_bing_loading">Loading Bing wallpaper…</string>
+    <string name="halo_saver_bing_offline">Online wallpaper unavailable. Retrying shortly.</string>
+    <string name="halo_desktop_clock_format">Desktop clock format</string>
+    <string name="rotation_home_return">Change when returning home</string>
+    <string name="halo_update_manage">Оновлення ПЗ</string>
+    <string name="halo_update_phone_confirm">Оновити Halo TV з %1$s до %2$s?</string>
+    <string name="halo_update_phone_install">Підтвердити оновлення</string>
+    <string name="halo_update_phone_back">Назад</string>
+    <string name="halo_update_new">Є оновлення</string>
+    <string name="halo_update_check">Перевірити оновлення</string>
+    <string name="halo_update_checking">Перевірка оновлень…</string>
+    <string name="halo_update_current">Установлено останню версію.</string>
+    <string name="halo_update_check_failed">Не вдалося перевірити оновлення. Повторіть спробу або виберіть локальний APK.</string>
+    <string name="halo_update_online">Оновити через інтернет</string>
+    <string name="halo_update_manual">Оновити вручну</string>
+    <string name="halo_update_shared_qr">Відскануйте QR-код налаштувань і натисніть «Надіслати APK» на телефоні.</string>
+    <string name="halo_update_install_permission">Дозвольте Halo TV встановлювати застосунки в налаштуваннях системи, потім поверніться й підтвердьте знову.</string>
+    <string name="halo_update_discard">Видалити отриманий APK</string>
+    <string name="halo_show_home_time">Час</string>
+    <string name="halo_show_network_speed">Поточна швидкість мережі</string>
+    <string name="halo_network_speed_hint">Показувати швидкість передавання й завантаження на телевізорі.</string>
+    <string name="halo_show_home_date">Дата</string>
+    <string name="halo_update_step_connect">Підключіть телефон і телевізор до однієї мережі.</string>
+    <string name="halo_update_step_install">Після надсилання APK відкрийте Центр керування → Оновлення ПЗ на телевізорі. Виберіть встановлення оновлення з телефона й підтвердьте.</string>
+    <string name="halo_update_phone_received">Встановити оновлення з телефона</string>
+    <string name="halo_update_phone_tv_only">Телефон передає файл. Встановлення почнеться після підтвердження на телевізорі.</string>
+    <string name="halo_update_qr_loading">Підготовка QR-коду…</string>
+    <string name="quiz_title">Вікторина</string>
+    <string name="quiz_position">Питання %1$d з %2$d</string>
+    <string name="quiz_goal">Потрібно правильних відповідей: %1$d.</string>
+    <string name="quiz_score">Правильних відповідей: %1$d з %2$d</string>
+    <string name="quiz_back_to_questions">Повернутися до вікторини</string>
+    <string name="halo_dock_size">Розмір значків</string>
+    <string name="halo_dock_size_hint">Висота панелі змінюється разом із розміром значків. Довжина панелі залишається сталою.</string>
+    <string name="halo_dock_size_small">Малий</string>
+    <string name="halo_dock_size_default">Типовий</string>
+    <string name="halo_dock_size_large">Великий</string>
+    <string name="halo_dock_inputs">Кнопка джерел</string>
+    <string name="halo_dock_inputs_hint">Приховує кнопку джерел і підказку внизу списку програм.</string>
+    <string name="halo_grid_frost_clear">Шпалери без матового ефекту</string>
+    <string name="halo_dock_animation">Анімація дока</string>
+    <string name="halo_dock_animation_none">Без анімації</string>
+    <string name="halo_dock_animation_wave">Хвиля фокуса</string>
+    <string name="quiz_parent_allowance_hint">Батьки можуть додати час перегляду нижче або вийти з дитячого режиму.</string>
+    <string name="aerial_library">Онлайн-відео</string>
+    <string name="aerial_library_choose">Виберіть відео для перегляду</string>
+    <string name="saver_online_unavailable">Онлайн-заставка недоступна. Спробуємо пізніше. Назад — на головний екран.</string>
+    <string name="saver_local_unavailable">Локальне відео недоступне. Перевірте файл. Назад — на головний екран.</string>
+    <string name="halo_installed_build">Установлено на телевізорі: %1$s</string>
+    <string name="halo_guard_repair">Перепідключити захист</string>
+    <string name="halo_guard_restricted">Про додаток: дозволити обмежені налаштування</string>
+    <string name="focus_magic">Чарівне сяйво</string>
+    <string name="flip_clock_dim_text">Приглушені цифри</string>
+    <string name="halo_project_links_body">Вихідний код: https://github.com/Null9797/halo-tv\nСайт: https://halo-tv.pages.dev/\nЗавантаження Quark: https://pan.quark.cn/s/96c264d59e08</string>
+    <string name="focus_liquid_slide_hint">М’який відблиск на краю значка.</string>
+    <string name="focus_magic_hint">Підсвічування під значком повторює його колір, зокрема для власних значків. За наявності назви внизу воно коротше.</string>
+
+    <!-- User-initiated guard permission setup. -->
+    <string name="halo_setup_review">Перевірте стани нижче. Недоступні дозволи налаштуйте через систему ТВ або комп’ютер. Потім поверніться для перевірки.</string>
+    <string name="halo_setup_unsupported">Недоступно в системі</string>
+    <string name="halo_setup_manual">Перевірте в системі</string>
+    <string name="halo_setup_overlay">Поверх інших застосунків</string>
+    <string name="halo_setup_usage">Доступ до статистики</string>
+    <string name="halo_setup_battery">Робота у фоні</string>
+    <string name="halo_setup_autostart">Автозапуск виробника</string>
+    <string name="a11y_delete">Видалити</string>
+    <string name="quiz_daily_limit">Продовження перегляду за відповіді на день</string>
+    <string name="quiz_daily_limit_count">%1$d разів</string>
+    <string name="quiz_daily_limit_used">Продовження перегляду за відповіді на сьогодні вичерпано</string>
+    <string name="quiz_daily_limit_parent">Попросіть батьків ввести PIN-код, щоб змінити ліміт або дозволити перегляд.</string>
+    <string name="phone_guide_connecting">Підготовка підключення за QR-кодом…</string>
+    <string name="pin_cooldown">Забагато спроб. Спробуйте пізніше.</string>
+    <string name="weather_unknown">Погода невідома</string>
+    <string name="halo_saver_interval">Тривалість показу (секунди)</string>
+    <string name="halo_saver_play_to_end">Відтворити до кінця</string>
+    <string name="halo_saver_seconds">%d с</string>
+    <string name="halo_saver_seconds_range">Введіть тривалість від 1 до %d секунд.</string>
+    <string name="halo_setup_default_title">Системний головний екран</string>
+    <string name="halo_setup_home_selected">Вибрано HaloTV</string>
+    <string name="halo_setup_home_other">Вибрано інший лаунчер</string>
+    <string name="halo_setup_cannot_confirm">Не вдалося підтвердити</string>
+    <string name="halo_setup_guard_bound">Службу підключено</string>
+    <string name="halo_setup_guard_unbound">Увімкнено, але службу не підключено</string>
+    <string name="halo_setup_guard_off">Вимкнено</string>
+    <string name="halo_setup_required_hint">У спеціальних можливостях телевізора виберіть службу захисту HaloTV та дозвольте її роботу. Натисніть «Назад», щоб побачити стан служби.</string>
+    <string name="halo_setup_standard_route">У Standard можна вибрати HaloTV головним екраном, якщо телевізор має це налаштування.</string>
+    <string name="halo_setup_lite_route">Якщо телевізор дає вибрати головний екран, виберіть HaloTV电视桌面.</string>
+    <string name="halo_setup_named_status">%1$s · %2$s</string>
+    <string name="guard_guide_online">Налаштування дозволів через ШІ</string>
+    <string name="guard_guide_online_hint">Загальні вказівки доступні через мобільний інтернет.</string>
+    <string name="guard_guide_prompt">Запит для ШІ на комп’ютері</string>
+    <string name="guard_guide_remote">Налаштування пультом</string>
+    <string name="guard_guide_copied">Скопійовано</string>
+    <string name="guard_guide_select">Натисніть і утримуйте вибраний текст, щоб скопіювати.</string>
+    <string name="guard_guide_unavailable">Якщо перемикача немає, комп’ютер допоможе за наявності ADB. Якщо обидва способи недоступні, уточніть доступні налаштування у виробника.</string>
+    <string name="guard_guide_lite_old">Спробуйте вибрати типовий головний екран. Захист Lite потребує Android 5 або новішої версії.</string>
+    <string name="guard_guide_home_prompt">На телевізорі %3$s встановлено HaloTV %1$s (%2$s). Допоможи перевірити, чи можна вибрати його типовим головним екраном. Якщо потрібен ADB, допоможи підключитися та підтвердити дозвіл. Питай перед змінами та збережи штатний лаунчер.</string>
+    <string name="guard_status_allowed">Дозволено</string>
+    <string name="guard_waiting_connection">Немає зв’язку</string>
+    <string name="local_diag_label">Діагностика</string>
+    <string name="local_diag_start">Запис на 1 год</string>
+    <string name="local_diag_stop">Зупинити й видалити</string>
+    <string name="local_diag_clear">Очистити</string>
+    <string name="local_diag_cleared">Журнал очищено</string>
+    <string name="local_diag_hint">Лише на цьому ТВ. Запис зупиниться за годину.</string>
+    <string name="magic_app_effect">Чарівний ефект</string>
+    <string name="magic_still_hint">Статичне тло змінює значок і колір, коли ви вибираєте застосунок.</string>
+    <string name="magic_motion_hint">Значок вибраного застосунку та кольорові хвилі плавно рухаються без відео.</string>
+    <string name="magic_ready">Вбудований ефект уже доступний. Щоб додати фото чи відео, відскануйте QR-код телефоном.</string>
+    <string name="vista_help">Утримуйте OK або натисніть Меню для керування</string>
+    <string name="vista_child">Дитячий екран</string>
+    <string name="vista_senior">Для старших</string>
+    <string name="vista_exit">Вийти</string>
+    <string name="sheet_key">Натисніть кнопку пульта</string>
+    <string name="sheet_key_hint">Натисніть цифру або кольорову кнопку чи виберіть її зі списку.</string>
+    <string name="sheet_network">Налаштування мережі</string>
+    <string name="sheet_open">Системні налаштування</string>
+    <string name="sheet_licence">Ліцензія</string>
+    <string name="sheet_credits">Подяки</string>
+    <string name="sheet_diagnostics">Діагностика</string>
+    <string name="sheet_logging">Триває запис</string>
+    <string name="sheet_clear">Видалити записи?</string>
+    <string name="sheet_clear_detail">Запис зупиниться, і журнал на цьому телевізорі буде видалено.</string>
+    <string name="sheet_port_clear">Очистити</string>
+    <string name="sheet_music">Доступ до відтворення</string>
+    <string name="sheet_grant">Підтвердити дозволи?</string>
+    <string name="sheet_revoke">Відкликати всі дозволи?</string>
+    <string name="sheet_restore">Відновити початкове розташування елементів? Зміни набудуть чинності після збереження.</string>
+    <string name="gallery_video_filter">Тип відео</string>
+    <string name="gallery_photo_filter">Категорія</string>
+    <string name="gallery_city">Міста</string>
+    <string name="gallery_land">Краєвиди</string>
+    <string name="gallery_space">Космос</string>
+    <string name="gallery_ocean">Під водою</string>
+    <string name="gallery_quality">Якість відео</string>
+    <string name="gallery_photo_rotation">Зміна фото</string>
+    <string name="ss_show_caption">Назва матеріалу</string>
+    <string name="ss_show_caption_hint">Показувати назву фото або відео на заставці.</string>
+    <string name="cc_wallpaper_changed">Шпалери змінено</string>
+    <string name="halo_install_more">Інші варіанти</string>
+    <string name="ss_local_photo_number">Фото %1$d</string>
+    <string name="halo_no_pinnable_sources">Немає доступних для закріплення входів. Перевірте список джерел на телевізорі.</string>
+    <string name="still_blur">Розмити статичні шпалери</string>
+    <string name="aerial_quality_shared_hint">Спільне із заставкою аерозйомки. Шпалери використовують SDR навіть за вибору Dolby Vision.</string>
+    <string name="aerial_quality_4k_trial">Спробувати 4K SDR</string>
+    <string name="aerial_quality_4k_trial_hint">На цьому пристрої режим «Авто» використовує 1080p. 4K SDR можна спробувати вручну. У разі збою ввімкнеться 1080p.</string>
+
+    <string name="usb_storage_settings">USB · Сховище</string>
+    <string name="ss_quality">Якість аерозйомки</string>
+    <string name="ss_quality_auto">Авто</string>
+    <string name="ss_quality_hd">1080p</string>
+    <string name="ss_quality_uhd">4K</string>
+    <string name="ss_quality_dv">4K Dolby Vision</string>
+    <string name="album_panorama">Панорама</string>
+    <string name="album_triptych">Триптих</string>
+    <string name="album_journal">Щоденник подорожі</string>
+    <string name="album_browse">Натисніть угору від панелі, ліворуч або праворуч для вибору, ОК для зміни шпалер.</string>
+    <string name="album_group">Показано перші три фото. Змініть порядок для заміни.</string>
+    <string name="recover_apps">Знайти програми</string>
+    <string name="recover_hint">Лише програми з доступним екраном.</string>
+    <string name="recover_none">Додаткових програм не знайдено</string>
+    <string name="recover_add">Додати до списку</string>
+    <string name="recover_show">Показати</string>
+    <string name="recover_busy">Перевірка…</string>
+    <string name="recover_error">Недоступно. Повторіть пошук.</string>
+    <string name="meter_unsupported">Немає\nдоступу</string>
+    <string name="flip_background">Фон годинника</string>
+    <string name="flip_classic">Класичний годинник</string>
+    <string name="flip_magic">Годинник із розмиттям</string>
+    <string name="home_usb_ready">USB-накопичувач підключено</string>
+    <string name="home_disk_ready">Знімний накопичувач підключено</string>
+</resources>

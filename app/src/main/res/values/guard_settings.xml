@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_access">Open accessibility guard</string>
+    <string name="guide_recover">Automatic guard recovery</string>
+    <string name="guide_overlay">Open Home from the background</string>
+    <string name="guide_background">Background activity</string>
+    <string name="guide_consent">You choose the permissions you grant. Review them in TV settings at any time. The original launcher stays available.</string>
+    <string name="guide_error">HaloTV could not open “%1$s”</string>
+    <string name="guide_manual">Open your TV’s own settings and look for “%1$s”.</string>
+    <string name="guide_return">Back to guard settings</string>
+    <string name="halo_guard_permission_missing_after_wake">HaloTV is running, but accessibility access for Desktop Guard is off and cannot be restored automatically. Open Accessibility to check.</string>
+    <string name="guide_recover_nogrant">This system permission has no remote-control settings screen. To use recovery, follow the guide and approve access from your computer.</string>
+    <string name="guide_recover_enable">Turn on automatic recovery</string>
+    <string name="guide_recover_disable">Turn off automatic recovery</string>
+    <string name="guide_unbound_help">Check that HaloTV is still enabled in Accessibility and look for any system restriction message.</string>
+    <string name="guide_unknown_help">The TV did not report a guard status. Check it in Accessibility.</string>
+    <string name="guide_old_home">Press Home. If a list appears, choose HaloTV电视桌面 and Always. Some TVs also offer a default launcher setting.</string>
+    <string name="guard_guide_device_prompt">HaloTV %1$s (%2$s, package %4$s) is already installed on my TV at %3$s. Help me configure only its Home guard permissions. Do not install or update the app, set a default Home, or disable or remove the original launcher.</string>
+    <string name="guard_guide_unknown_ip">unavailable</string>
+    <string name="guard_guide_connect_prompt">Use ADB only for this TV at %1$s. Check whether the TV allows debugging. If the connection port is unknown, ask for the connection address shown in the TV’s debugging settings. For Wireless debugging, guide me through the system’s pairing and authorization and use the connection port after pairing.</string>
+    <string name="guard_guide_full_permissions">Identify which HaloTV options this TV supports: Accessibility for Home guard, guard recovery, Notification access, Usage access, Display over other apps, background and battery settings, and the manufacturer’s autostart setting if present.</string>
+    <string name="guard_guide_lite_permissions">Identify which HaloTV Lite options this TV supports: Accessibility for Home guard, background and battery settings, and the manufacturer’s autostart setting if present.</string>
+    <string name="guard_guide_confirm_prompt">List the available permissions and ask me for confirmation before applying them. Preserve other accessibility services and system settings. If the TV denies a permission or requires confirmation through its own UI, show me the official setting and leave the restriction in place. Verify the HaloTV service is connected and list what was configured and what still needs action.</string>
+    <string name="guard_guide_summary">HaloTV is already installed. Copy the instructions and send them to an AI assistant that can operate ADB on your computer.</string>
+    <string name="guard_guide_lite_unsupported">This Android version does not support HaloTV Lite’s Home guard. There are no guard permissions to configure.</string>
+    <string name="guard_guide_fallback_title">Online guard guide</string>
+    <string name="guard_guide_lan_hint">Connect your phone and TV to the same network, scan the code, then copy the AI instructions.</string>
+    <string name="guard_guide_copy_prompt">Copy AI instructions</string>
+    <string name="halo_guard_permission_removed">Desktop Guard connected before. Its accessibility permission is now missing. Open Accessibility to check it.</string>
+    <string name="halo_inputs_remote_hint">If the TV menu does not appear, use the Input or Source button on the original remote.</string>
+    <string name="halo_inputs_unavailable_remote">The TV input menu could not be opened. Press Input or Source on your original remote.</string>
+    <string name="halo_picture_unavailable_remote">Picture settings could not be opened. Use the original remote to open the TV’s picture settings.</string>
+    <string name="guide_advanced">Advanced compatibility</string>
+    <string name="guide_instructions">Guard guide</string>
+    <string name="home_request">Request HaloTV as home</string>
+    <string name="home_system_list">Open system home list</string>
+    <string name="home_default_apps">Open default apps</string>
+    <string name="home_actions_hint">If you cannot select HaloTV, try another option. The home setting is checked again on return.</string>
+    <string name="home_redirected">Home points elsewhere</string>
+    <string name="home_redirected_hint">Android saved HaloTV but still routes Home to another app. If Home opens the old launcher, try the accessibility guard.</string>
+    <string name="home_unverified">Home unverified</string>
+    <string name="home_unverified_hint">Android saved HaloTV. Press Home to check which launcher opens.</string>
+</resources>

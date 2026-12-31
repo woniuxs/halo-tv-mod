@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_access">Арнайы мүмкіндіктердегі қорғау</string>
+    <string name="guide_recover">Қорғауды автоматты қалпына келтіру</string>
+    <string name="guide_overlay">Басты экранды фонда ашу</string>
+    <string name="guide_background">Фонда жұмыс істеу</string>
+    <string name="guide_consent">HaloTV рұқсаттарын өзіңіз таңдап, ТД параметрлерінен тексере аласыз. Зауыттық жұмыс үстелі сақталады.</string>
+    <string name="guide_error">HaloTV «%1$s» параметрін аша алмады</string>
+    <string name="guide_manual">Теледидардың жүйе параметрлерінен «%1$s» бөлімін іздеңіз.</string>
+    <string name="guide_return">Қорғау параметрлеріне оралу</string>
+    <string name="halo_guard_permission_missing_after_wake">HaloTV жұмыс істеп тұр, бірақ жұмыс үстелінің қорғаушысына арнайы мүмкіндіктер берілмеген. Оны жүйе баптауларынан тексеріңіз.</string>
+    <string name="guide_recover_nogrant">Бұл рұқсатты пультпен беру үшін бөлек бет жоқ. Қалпына келтіру үшін нұсқаулық бойынша компьютерден рұқсат беріңіз.</string>
+    <string name="guide_recover_enable">Автоматты қалпына келтіруді қосу</string>
+    <string name="guide_recover_disable">Автоматты қалпына келтіруді өшіру</string>
+    <string name="guide_unbound_help">Арнайы мүмкіндіктерден HaloTV қорғау қызметі қосулы екенін және жүйенің шектеу туралы хабарын тексеріңіз.</string>
+    <string name="guide_unknown_help">Теледидар қызметтің күйін хабарламады. Оны арнайы мүмкіндіктерден тексеріңіз.</string>
+    <string name="guide_old_home">Home түймесін басыңыз. Тізім ашылса, HaloTV电视桌面 мен «Әрқашан» тармағын таңдаңыз. Кей теледидарда басты экран жүйе баптауларында таңдалады.</string>
+    <string name="guard_guide_device_prompt">%3$s теледидарына HaloTV %1$s (%2$s, пакет %4$s) орнатылған. Тек басты экранды қорғау рұқсаттарын баптауға көмектес. Қолданбаны орнатпа немесе жаңартпа, әдепкі басты экранды өзгертпе және зауыттық басты экранды өшірме немесе жойма.</string>
+    <string name="guard_guide_unknown_ip">анықталмады</string>
+    <string name="guard_guide_connect_prompt">ADB арқылы тек %1$s теледидарына қосыл. Жөндеуге рұқсат барын тексер. Порт белгісіз болса, теледидардың жөндеу мәзіріндегі қосылу мекенжайын сұра. Сымсыз жөндеу үшін жүйелік жұптау мен растауды түсіндір, содан кейін қосылу портын пайдалан.</string>
+    <string name="guard_guide_full_permissions">Осы теледидарда HaloTV мүмкіндіктерінің қайсысы барын анықта: арнайы мүмкіндіктер қызметі, қорғауды қалпына келтіру, хабарландыруларға және пайдалану статистикасына қол жеткізу, басқа қолданбалардың үстінде көрсету, батарея мен фондық жұмыс және өндірушінің автоматты іске қосуы.</string>
+    <string name="guard_guide_lite_permissions">Осы теледидарда HaloTV Lite мүмкіндіктерінің қайсысы барын анықта: арнайы мүмкіндіктер қызметі, батарея мен фондық жұмыс және өндірушінің автоматты іске қосуы.</string>
+    <string name="guard_guide_confirm_prompt">Қолжетімді рұқсаттарды тізіп, өзгертпес бұрын келісімімді сұра. Басқа қызметтер мен жүйе баптауларын сақта. Теледидар әрекетке тыйым салса немесе растауды сұраса, ресми баптау мәзірін көрсет және шектеуді айналып өтпе. HaloTV қызметінің қосылғанын тексеріп, не бапталғанын және не қалғанын хабарла.</string>
+    <string name="guard_guide_summary">HaloTV орнатылған. Нұсқауды көшіріп, компьютердегі ADB қолдана алатын ЖИ көмекшісіне жіберіңіз.</string>
+    <string name="guard_guide_lite_unsupported">Бұл Android нұсқасында HaloTV Lite басты экранды қорғауды қолдамайды. Қорғау рұқсаттарын баптау қажет емес.</string>
+    <string name="guard_guide_fallback_title">Қорғау бойынша онлайн нұсқаулық</string>
+    <string name="guard_guide_lan_hint">Телефон мен теледидарды бір желіге қосыңыз. Кодты сканерлеп, ЖИ нұсқауын көшіріңіз.</string>
+    <string name="guard_guide_copy_prompt">ЖИ нұсқауын көшіру</string>
+    <string name="halo_guard_permission_removed">Жұмыс үстелінің қорғаушысы бұрын қосылған. Қазір арнайы мүмкіндіктер рұқсаты жоқ. Оны теледидар баптауларынан тексеріңіз.</string>
+    <string name="halo_inputs_remote_hint">Мәзір ашылмаса, теледидардың өз пультіндегі Input немесе Source түймесін басыңыз.</string>
+    <string name="halo_inputs_unavailable_remote">Кіріс мәзірі ашылмады. Теледидардың өз пультіндегі Input немесе Source түймесін басыңыз.</string>
+    <string name="halo_picture_unavailable_remote">Кескін баптаулары ашылмады. Оларды теледидардың өз пультімен ашыңыз.</string>
+    <string name="guide_advanced">Үйлесімділік параметрлері</string>
+    <string name="guide_instructions">Қорғау нұсқаулығы</string>
+    <string name="home_request">HaloTV таңдауды сұрау</string>
+    <string name="home_system_list">Басты экрандар тізімі</string>
+    <string name="home_default_apps">Әдепкі қолданбалар</string>
+    <string name="home_actions_hint">HaloTV таңдалмаса, басқа жолды қолданып көріңіз. Қайтқанда таңдау қайта тексеріледі.</string>
+    <string name="home_redirected">Басқа басты экран</string>
+    <string name="home_redirected_hint">HaloTV таңдалды, бірақ жүйе басқа экранды ашады. «Басты бет» бұрынғы экранды ашса, арнайы мүмкіндіктердегі қорғауды қосып көріңіз.</string>
+    <string name="home_unverified">Тексеру қажет</string>
+    <string name="home_unverified_hint">Жүйе HaloTV таңдауын сақтады. Тексеру үшін «Басты бет» түймесін басыңыз.</string>
+</resources>

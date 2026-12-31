@@ -1,0 +1,5 @@
+<resources>
+    <string name="metric_everywhere">Барлық қолданбада</string>
+    <string name="metric_scope_note">Жоғарғы оң жақта көрсету үшін басқа терезелердің үстінен көрсетуге рұқсат керек. Кейбір қолданбалар мен теледидарлар бұған тыйым салады.</string>
+    <string name="metric_need_overlay">Жүйе баптауларында HaloTV үшін басқа қолданбалардың үстінен көрсетуге рұқсат беріңіз.</string>
+</resources>

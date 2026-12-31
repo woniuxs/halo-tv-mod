@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_ann_entry">Announcements</string>
+    <string name="halo_ann_later">Remind me tomorrow</string>
+    <string name="halo_ann_ack">Got it</string>
+    <string name="halo_ann_fullscreen">Full-screen reading</string>
+    <string name="halo_ann_compact">Compact view</string>
+    <string name="halo_ann_read_hint">↑↓ Page through text · → Actions · Capture each screen</string>
+    <string name="halo_ann_progress">Reading: %1$d%%</string>
+    <string name="halo_update_compatible">Install with system installer</string>
+    <string name="halo_update_compatible_hint">Downloaded but no installer appeared? Retry with the system installer without downloading again. Confirm installation on the TV.</string>
+    <string name="holiday_gifts">Holiday gifts</string>
+    <string name="holiday_toggle">Receive holiday gifts</string>
+    <string name="holiday_heading">A greeting from the creator</string>
+    <string name="holiday_intro">Occasional holiday videos from the creator, with no advertising or promotions.</string>
+    <string name="holiday_how">One video is cached in advance. During the event, select the gift at the top right of Home to play it. It is deleted after three full plays or when the event ends. Exiting early does not count.</string>
+    <string name="holiday_privacy">Play counts stay on this TV. No personal profile is sent. Turning this off removes the gift and its cache and stops new gifts. Published HaloTV source is on GitHub.</string>
+    <string name="holiday_unavailable">The greeting is unavailable. Please try again later.</string>
+</resources>

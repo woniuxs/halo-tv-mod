@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_access">Захист у спецможливостях</string>
+    <string name="guide_recover">Автовідновлення захисту</string>
+    <string name="guide_overlay">Відкриття головного екрана з фону</string>
+    <string name="guide_background">Робота у фоні</string>
+    <string name="guide_consent">Ви обираєте дозволи HaloTV й можете переглянути їх у налаштуваннях ТВ. Заводський робочий стіл зберігається.</string>
+    <string name="guide_error">HaloTV не вдалося відкрити «%1$s»</string>
+    <string name="guide_manual">Знайдіть «%1$s» у системних налаштуваннях телевізора.</string>
+    <string name="guide_return">До налаштувань захисту</string>
+    <string name="halo_guard_permission_missing_after_wake">HaloTV працює, але спеціальні можливості для захисту робочого столу вимкнено. Перевірте їх у налаштуваннях.</string>
+    <string name="guide_recover_nogrant">Для цього дозволу немає екрана для пульта. Для відновлення підтвердьте доступ із комп’ютера за інструкцією.</string>
+    <string name="guide_recover_enable">Увімкнути автовідновлення</string>
+    <string name="guide_recover_disable">Вимкнути автовідновлення</string>
+    <string name="guide_unbound_help">У спеціальних можливостях перевірте, чи ввімкнено службу HaloTV і чи немає повідомлення про обмеження.</string>
+    <string name="guide_unknown_help">Телевізор не повідомив стан служби. Перевірте його в спеціальних можливостях.</string>
+    <string name="guide_old_home">Натисніть Home. Якщо з’явиться список, виберіть HaloTV电视桌面 і «Завжди». На деяких ТВ домашній екран можна вибрати в налаштуваннях.</string>
+    <string name="guard_guide_device_prompt">HaloTV %1$s (%2$s, пакет %4$s) уже встановлено на телевізорі %3$s. Допоможи налаштувати лише дозволи захисту головного екрана. Не встановлюй і не оновлюй застосунок, не змінюй типовий лаунчер і не вимикай та не видаляй системний лаунчер.</string>
+    <string name="guard_guide_unknown_ip">недоступна</string>
+    <string name="guard_guide_connect_prompt">З’єднуйся через ADB лише з телевізором %1$s. Перевір, чи доступне налагодження. Якщо порт невідомий, попроси мене подивитися адресу підключення в налаштуваннях телевізора. Для бездротового налагодження допоможи виконати системне сполучення й підтвердження, потім скористайся портом підключення.</string>
+    <string name="guard_guide_full_permissions">Визнач, які функції HaloTV підтримуються: служба спеціальних можливостей, відновлення захисту, доступ до сповіщень, доступ до статистики використання, показ над іншими застосунками, налаштування батареї й фонової роботи та автозапуск виробника, якщо він є.</string>
+    <string name="guard_guide_lite_permissions">Визнач, які функції HaloTV Lite підтримуються: служба спеціальних можливостей, налаштування батареї й фонової роботи та автозапуск виробника, якщо він є.</string>
+    <string name="guard_guide_confirm_prompt">Спочатку переліч доступні дозволи й попроси підтвердження. Збережи решту служб і системних налаштувань. Якщо телевізор забороняє дію або вимагає підтвердження, покажи штатні налаштування та не обходь обмеження. Перевір з’єднання служби HaloTV й повідом, що налаштовано та що лишилось зробити.</string>
+    <string name="guard_guide_summary">HaloTV уже встановлено. Скопіюйте інструкції й передайте їх ШІ-помічнику з доступом до ADB на комп’ютері.</string>
+    <string name="guard_guide_lite_unsupported">Ця версія Android не підтримує захист головного екрана в HaloTV Lite. Дозволи захисту налаштовувати не потрібно.</string>
+    <string name="guard_guide_fallback_title">Онлайн-посібник із захисту</string>
+    <string name="guard_guide_lan_hint">Підключіть телефон і телевізор до однієї мережі, відскануйте код і скопіюйте інструкції для ШІ.</string>
+    <string name="guard_guide_copy_prompt">Копіювати інструкції для ШІ</string>
+    <string name="halo_guard_permission_removed">Захист робочого столу вже підключався. Зараз дозволу спеціальних можливостей немає. Перевірте його в налаштуваннях.</string>
+    <string name="halo_inputs_remote_hint">Якщо меню не з’явилося, натисніть Input або Source на комплектному пульті.</string>
+    <string name="halo_inputs_unavailable_remote">Не вдалося відкрити список входів. Натисніть Input або Source на комплектному пульті.</string>
+    <string name="halo_picture_unavailable_remote">Не вдалося відкрити налаштування зображення. Скористайтеся комплектним пультом.</string>
+    <string name="guide_advanced">Додаткові параметри сумісності</string>
+    <string name="guide_instructions">Посібник із захисту</string>
+    <string name="home_request">Запит на вибір HaloTV</string>
+    <string name="home_system_list">Список головних екранів</string>
+    <string name="home_default_apps">Типові програми</string>
+    <string name="home_actions_hint">Якщо вибрати HaloTV не вдається, спробуйте інший спосіб. Після повернення вибір перевіряється.</string>
+    <string name="home_redirected">Інший головний екран</string>
+    <string name="home_redirected_hint">HaloTV вибрано, але система відкриває інший екран. Спробуйте захист через спеціальні можливості, якщо «Додому» повертає старий екран.</string>
+    <string name="home_unverified">Потрібна перевірка</string>
+    <string name="home_unverified_hint">Система запам’ятала HaloTV. Натисніть «Додому», щоб перевірити результат.</string>
+</resources>

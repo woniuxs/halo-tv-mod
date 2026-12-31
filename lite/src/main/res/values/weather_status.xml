@@ -1,0 +1,10 @@
+<resources>
+    <string name="forecast_retry">Retry</string>
+    <string name="forecast_busy">Updating weather…</string>
+    <string name="forecast_saved">City saved. Weather unavailable.</string>
+    <string name="forecast_timeout">Request timed out</string>
+    <string name="forecast_network">Check network</string>
+    <string name="forecast_tls">Secure connection failed</string>
+    <string name="forecast_service">Weather service unavailable</string>
+    <string name="forecast_last">Last update %1$s</string>
+</resources>

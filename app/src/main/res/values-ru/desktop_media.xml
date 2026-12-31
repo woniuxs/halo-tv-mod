@@ -1,0 +1,9 @@
+<resources>
+    <string name="desktop_weight">Толщина шрифта</string>
+    <string name="desktop_bold">Жирный</string>
+    <string name="desktop_light">Облегчённый</string>
+    <string name="desktop_extra_large">Очень крупный</string>
+    <string name="saver_sound">Звук заставки</string>
+    <string name="saver_sound_hint">Звук видео, если он есть. Музыка имеет приоритет. Громкость телевизора не меняется.</string>
+    <string name="saver_resume_sound_hint">Обои продолжают воспроизведение с текущей позиции со своими настройками звука.</string>
+</resources>

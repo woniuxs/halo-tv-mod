@@ -1,0 +1,15 @@
+HaloTV 6.0 测试版的新增许可范围见 LICENSE-SCOPE.md，个人使用与非商业许可见 LICENSE-HaloTV.md。历史 MIT 内容见 Aerial-MIT.txt，各第三方许可独立保留。
+
+# HaloTV 来源与声明
+
+HaloTV 基于 pengchujin/aerial-tv（https://github.com/pengchujin/aerial-tv）二次开发，由 Null_ 整理与发布，非原作者或官方发行版。保留原始 MIT LICENSE 和版权声明。HaloTV 品牌与改动不代表上游、Apple 或电视厂商背书。
+
+壁纸来自 Bing，归档由 YanGN 提供：https://github.com/ygnstudio/bing_wallpaper_archive 。图片权利归各权利人。
+
+在线视频与缩略图目录参考 Aerial Views：https://github.com/theothernt/AerialViews ，视频来自 Apple；素材权利归各权利人。开源项目代码许可不等同于所有媒体内容授权。
+
+其他字体、图标及依赖保留各自许可，详见源码。HaloTV 免费下载使用，自愿打赏不解锁任何功能。官网 https://halo-tv.pages.dev/ 。
+
+NanoHTTPD 2.3.1 的原始版权和许可见 NanoHTTPD.txt。Kotlin、ZXing 及标准版和守护版使用的 AndroidX 等组件的 Apache License 2.0 正文见 Apache-2.0.txt。文件位于安装包 assets/licenses/ 和源码 app/src/main/assets/licenses/。各组件原有声明及第三方素材权利不变。
+
+本次测试版（Standard / Guard 481、Lite 312）参考 Aerial v2.36 及先前版本的兼容性修复。既有 MIT 内容与相应补丁继续适用原许可，版本来源见 https://github.com/pengchujin/aerial-tv/tree/v2.36 。

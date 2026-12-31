@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quiz_stage">Age or grade</string>
+    <string name="quiz_stage_12">Grades 1–2</string>
+    <string name="quiz_stage_34">Grades 3–4</string>
+    <string name="quiz_stage_56">Grades 5–6</string>
+    <string name="quiz_stage_7">Grade 7</string>
+    <string name="quiz_stage_8">Grade 8</string>
+    <string name="quiz_stage_9">Grade 9</string>
+    <string name="quiz_subject">Question type</string>
+    <string name="quiz_subject_all">Mixed</string>
+    <string name="quiz_subject_math">Math</string>
+    <string name="quiz_subject_english">English</string>
+    <string name="quiz_subject_poetry">Poetry</string>
+    <string name="parent_quiz_hint">Parent questions: scan the settings QR code and open Kids &amp; elders on your phone.</string>
+    <string name="quiz_stage_choose">Select age or grade</string>
+    <string name="quiz_stage_intro">Early learners</string>
+    <string name="quiz_stage_preschool">Kindergarten</string>
+    <string name="quiz_subject_life">Everyday knowledge</string>
+    <string name="quiz_subject_logic">Logic and patterns</string>
+    <string name="quiz_subject_science">Natural science</string>
+    <string name="kids_dock_count">Dock app count</string>
+    <string name="quiz_question_count">Questions per round</string>
+    <string name="quiz_pass_count">Correct answers to pass</string>
+    <string name="quiz_rules_help_title">How Kids mode works</string>
+    <string name="quiz_rules_help">After the initial viewing interval, answer the required number of questions to pass. Failed attempts do not use a daily renewal. For example, set 10 minutes before the first quiz, 60 minutes after passing, and 5 renewals per day. If less time remains before the daily limit or bedtime, viewing stops at whichever comes first.</string>
+    <string name="quiz_reward_available">This round unlocks %1$s of viewing.</string>
+    <string name="quiz_reward_unavailable">No extra viewing time is available. Ask a parent to check the settings.</string>
+    <string name="quiz_reward_daily_cap">The daily viewing limit reduces this reward.</string>
+    <string name="quiz_reward_cutoff">The viewing cutoff reduces this reward.</string>
+    <string name="quiz_reward_seconds">%1$d sec</string>
+    <string name="quiz_reward_minutes_seconds">%1$d min %2$d sec</string>
+    <string name="quiz_reward_under_second">less than one second</string>
+</resources>

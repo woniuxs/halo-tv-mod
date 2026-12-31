@@ -1,0 +1,660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="aerial_library">Online videos</string>
+    <string name="aerial_library_choose">Select a video to preview</string>
+    <string name="st_device_capacity">RAM information</string>
+    <string name="st_device_capacity_hint">Show available RAM and storage below the weather, or display a compact RAM pill in the top-right corner.</string>
+    <string name="device_capacity_off">Hide</string>
+    <string name="home_device_capacity">RAM available %1$s · Storage available %2$s</string>
+    <string name="home_status_ram">RAM %1$s</string>
+    <string name="home_status_ram_pending">RAM —</string>
+
+    <string name="app_name" translatable="false">Halo TV</string>
+    <string name="guard_name">Halo TV Home Guard</string>
+    <string name="guard_description">Keeps Halo TV as your home screen on TVs that do not let you change it. Reads no screen content.</string>
+    <string name="cc_title">Control Center</string>
+    <string name="cc_inputs">Inputs</string>
+    <string name="cc_network">Network</string>
+    <string name="cc_settings">Settings</string>
+    <string name="cc_volume">Volume</string>
+    <string name="cc_muted">Muted</string>
+    <string name="cc_volume_external">On the sound system</string>
+    <string name="cc_home_guarded">Home Guard is on</string>
+    <string name="cc_setup_title">Home Guard Settings</string>
+    <string name="cc_text_color">Text color</string>
+    <string name="cc_phone_scan">Scan QR</string>
+
+
+    <string name="cc_setup_guard_where">Accessibility</string>
+    <string name="cc_setup_home">Choose the Default Home App</string>
+    <string name="cc_setup_revival">Return After Standby</string>
+    <string name="cc_setup_revival_where">Notification access</string>
+
+    <string name="cc_all_inputs_hidden">All inputs are hidden. Show them again in Input Settings.</string>
+    <string name="cc_native_inputs">TV input menu</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_offline">Not Connected</string>
+    <string name="net_vpn">VPN</string>
+
+    <string name="input_connected">Connected</string>
+    <string name="input_live_tv">Live TV</string>
+    <string name="input_antenna">Antenna</string>
+    <string name="input_digital">Digital TV</string>
+    <string name="input_av">AV</string>
+    <string name="menu_move">Move</string>
+    <string name="menu_to_folder">Move to Folder</string>
+    <string name="menu_new_folder">New Folder</string>
+    <string name="menu_out_of_folder">Move Out of Folder</string>
+    <string name="menu_rename_folder">Rename</string>
+    <string name="menu_custom_folder_name">Enter a custom name</string>
+    <string name="tile_hide_detail">%1$s stays installed. Restore it from Hidden Apps in Settings.</string>
+    <string name="tile_ungroup_detail">Apps in %1$s will return to Home with their data intact.</string>
+    <string name="tile_info_detail">View details for %1$s. Available options depend on your TV.</string>
+    <string name="tile_remove_detail">Your TV will ask for confirmation before uninstalling %1$s.</string>
+    <string name="tile_details">View details</string>
+    <string name="tile_continue">Continue</string>
+    <string name="tile_replace">Change startup app?</string>
+    <string name="tile_hide">Hide</string>
+    <string name="menu_ungroup">Remove Folder</string>
+    <string name="folder_default">Folder</string>
+    <string-array name="folder_names">
+        <item>System</item>
+        <item>Video</item>
+        <item>Music</item>
+        <item>Games</item>
+        <item>Kids</item>
+        <item>Tools</item>
+        <item>Folder</item>
+    </string-array>
+    <string name="menu_hide">Hide from Home</string>
+    <string name="menu_reset_icon">Restore Default Icon</string>
+    <string name="menu_info">App Info</string>
+    <string name="menu_uninstall">Uninstall</string>
+    <string name="move_hint">Use the arrows to move · Press OK when done</string>
+    <string name="move_hint_touch">Use the arrows or tap a spot to move · Press OK or tap the app when done</string>
+    <string name="hidden_title">Hidden Apps</string>
+    <string name="hidden_hint">Select an app to put it back on Home</string>
+    <string name="hidden_empty">No hidden apps</string>
+    <string name="launch_failed">Couldn\'t open %1$s</string>
+    <string name="unavailable">Not available on this TV</string>
+    <string name="cc_brightness">Brightness</string>
+    <string name="cc_brightness_in_settings">In Settings</string>
+
+    <string name="wp_weather">Weather</string>
+    <string name="wp_weather_none">No weather yet. It loads once the TV is online.</string>
+    <string name="wp_live">Moving aerial films. They play while Home is on the top row and stop on the frame showing when you go further down to the apps, which stays as the picture; the next film picks up from there.</string>
+    <string name="wp_daily_note">Bing\'s photo of the day, changing to the new one every day.</string>
+    <string name="wp_photos_rotate_note">Your photos in turn, the next one each day, or as often as you choose below.</string>
+
+    <string name="wp_photo_note">Your photo. Scan the code on the right to send more from your phone.</string>
+    <string name="wp_auto_note">Light taken from the selected app\'s artwork.</string>
+    <string name="wp_screensaver">Screensaver</string>
+    <string name="ss_photos">Photos</string>
+    <string name="wp_phone_title">Set up from a phone or computer</string>
+    <string name="wp_phone_offline">Could not get a local network address or start the phone page. Check the connection; retrying automatically.</string>
+    <string name="ss_delay">Start after</string>
+    <string name="ss_minutes">%d min</string>
+    <string name="ss_never">Never</string>
+    <string name="ss_delay_system">Follows the TV</string>
+    <string name="ss_delay_system_off">Follows the TV · off</string>
+    <string name="ss_delay_system_minutes">Follows the TV · %d min</string>
+    <string name="ss_back_hint">Tip: press Back on the top row of Home to start the screensaver.</string>
+    <string name="ss_back">Back Button</string>
+    <string name="ss_back_on">Starts It</string>
+    <string name="ss_back_off">Does Nothing</string>
+    <string name="ss_back_choice_hint">What Back does on the top row of Home. Turn it off if it gets pressed by accident; the screensaver still starts on its own.</string>
+    <string name="st_focus_style">Focus Style</string>
+
+    <string name="st_layout">Layout</string>
+    <string name="st_clock">Clock</string>
+    <string name="st_clock_left">Left</string>
+
+    <string name="st_clock_hint">Where the clock, date and weather sit.</string>
+    <string name="st_clock_size">Clock Size</string>
+
+    <string name="st_clock_large">Large</string>
+
+    <string name="st_clock_hours">Time</string>
+    <string name="st_clock_hours_system">As the TV</string>
+    <string name="st_clock_hours_24">24-Hour</string>
+    <string name="st_clock_hours_12">12-Hour</string>
+    <string name="st_clock_hours_hint">As the TV follows the TV’s own time setting, and shows 24-hour time where it has none.</string>
+    <string name="st_names">App Names</string>
+    <string name="st_names_focused">Selected App</string>
+    <string name="st_names_all">All Apps</string>
+    <string name="st_names_hint">Magic effect shows the selected name above row one and below the icon in other rows.</string>
+    <string name="st_names_title">Magic effect</string>
+    <string name="ss_kind">Style</string>
+    <string name="wp_weather_city">Location</string>
+    <string name="st_home_standard">Second row preview</string>
+    <string name="st_home_one_row">One Row</string>
+    <string name="st_home_double">Two rows</string>
+    <string name="st_home_layout_hint">Show one row, a preview of the next row or two full rows. Press Down for more apps.</string>
+    <string name="st_plate">Top Row</string>
+    <string name="st_plate_hint">Choose a frosted or clear plate, or show the apps straight on the wallpaper.</string>
+    <string name="st_plate_glass">Frosted effect</string>
+    <string name="st_plate_none">None</string>
+    <string name="st_sounds">Sounds</string>
+    <string name="st_sounds_hint">A sound as focus moves, and on select and Back, as on Apple TV.</string>
+    <string name="st_sounds_tv_hint">The TV\'s own key sounds, as in its menus. Silent if key sounds are off in the TV\'s settings: choose Crystal then.</string>
+    <string name="st_sounds_tv">System sound</string>
+    <string name="sound_mix">Mix</string>
+    <string name="sound_air">Air</string>
+    <string name="sound_wave">Wave</string>
+    <string name="sound_pulse">Pulse</string>
+    <string name="sound_chime">Chime</string>
+    <string name="sound_drop">Drop</string>
+    <string name="sound_bloom">Bloom</string>
+    <string name="sound_bounce">Bounce</string>
+    <string name="sound_crystal">Crystal</string>
+    <string name="sound_silent">Silent</string>
+    <string name="st_on">On</string>
+    <string name="st_off">Off</string>
+    <string name="st_hidden_apps">Hidden Apps</string>
+    <string name="st_hidden_apps_hint">Apps hidden from Home are kept here so they can be put back.</string>
+    <string name="st_home_lock">Lock Home</string>
+    <string name="st_home_lock_hint">When on, holding OK or pressing Menu on an app opens no menu, so apps can’t be moved, hidden or uninstalled by accident. With a parental PIN, turning it off asks for the PIN.</string>
+    <string name="st_hidden_none">None</string>
+    <string name="st_hidden_count">%d</string>
+    <string name="st_focus_high">High Contrast</string>
+    <string name="st_focus_standard">Standard style</string>
+    <string name="st_focus_high_hint">A fine white line with a soft dark edge keeps focus clear on any background.</string>
+    <string name="st_focus_standard_hint">As on Apple TV out of the box: the selected app only lifts.</string>
+    <string name="st_effects">Performance</string>
+    <string name="st_effects_full">Visual quality</string>
+    <string name="st_effects_lite">Smooth</string>
+    <string name="st_effects_hint">Smooth reduces visual effects; Balanced adapts to the device; Visual quality keeps full effects. Refresh rate follows the system.</string>
+    <string name="st_effects_auto_lite_hint">This TV has little memory or an older Android, so Auto uses Lite.</string>
+    <string name="cc_inputs_settings">Input Settings</string>
+    <string name="cc_inputs_list">Show in the List</string>
+    <string name="cc_inputs_list_hint">Untick inputs this TV lists but does not have, or that you never use. They leave the list and Home.</string>
+    <string name="cc_inputs_cec">Switch When a Device Turns On</string>
+    <string name="cc_inputs_cec_hint">When a console or a box turns itself on over HDMI-CEC (One Touch Play), the TV switches to its input, as the TV’s own home screen does. Not every TV says when this happens; Amlogic TVs such as many Xiaomi models do, and on Whaley TVs it works while Aerial’s Home is in front.</string>
+    <string name="cc_inputs_pin">Show on Home (any number)</string>
+    <string name="cc_inputs_boot">When the TV Turns On (one)</string>
+    <string name="cc_inputs_boot_none">Nothing, stay on Halo TV</string>
+    <string name="cc_inputs_boot_hint">Switch to this input when the TV is turned on or wakes from standby. Home still comes back to Halo TV. To start on an app instead, a live TV app say, press and hold it on Home and choose Open When TV Turns On.</string>
+    <string name="cc_inputs_pin_hint">Pinned inputs appear as tiles at the front of Home; select one to switch straight to it. Long-press a tile to move or remove it.</string>
+    <string name="menu_unpin_source">Remove from Home</string>
+    <string name="menu_source_device">Connected Device</string>
+    <string name="menu_source_plain">Default</string>
+    <string name="device_apple_tv">Apple TV</string>
+    <string name="device_playstation">PlayStation</string>
+    <string name="device_switch">Nintendo Switch</string>
+    <string name="device_xbox">Xbox</string>
+    <string name="device_console">Game Console</string>
+    <string name="device_computer">Computer</string>
+    <string name="device_set_top_box">Set-top Box</string>
+    <string name="device_speaker">Soundbar</string>
+    <string name="cc_update_available">New Version: %s</string>
+
+
+    <string name="cc_update_notes">New in %s</string>
+
+    <string name="cc_update_downloading">Downloading… %d%%</string>
+    <string name="cc_update_opened">The installer is open: confirm the update there. When it is done, choose Done to come back to Halo TV, with every setting kept.</string>
+
+    <string name="cc_update_storage_permission">This TV needs storage access to save the update. Allow the file permission request, then choose Download and Install again.</string>
+    <string name="cc_update_failed_download">The update could not be downloaded or verified. Check your network and try again, or use the QR code for manual installation.</string>
+    <string name="cc_update_failed_blocked">This TV does not let apps install other apps. Update with the command below.</string>
+    <string name="cc_update_failed_signature">The Aerial on this TV is signed differently from the official one, so it cannot be updated over.</string>
+    <string name="cc_update_failed_older">The website does not have a newer version yet. Try again in a while.</string>
+    <string name="st_pin">Parental PIN</string>
+    <string name="st_pin_off">Off</string>
+    <string name="st_pin_on">On</string>
+    <string name="st_pin_hint">Once a parental PIN is set, opening TV system settings from HaloTV requires that PIN. This helps prevent children from uninstalling HaloTV through system settings.</string>
+    <string name="pin_enter">Enter PIN</string>
+    <string name="pin_enter_hint">Use the number keys or the keypad below.</string>
+    <string name="pin_create">Choose a PIN</string>
+    <string name="pin_create_hint">Four digits. Keep it somewhere safe: if it is forgotten, only a computer over ADB can clear it.</string>
+    <string name="pin_confirm">Enter It Again</string>
+    <string name="pin_wrong">Wrong PIN. Try again.</string>
+    <string name="pin_save_failed">Could not save the PIN. Try again.</string>
+    <string name="pin_mismatch">The two PINs differ. Choose one again.</string>
+    <string name="pin_kind_hint">Digits come from the number keys or the keypad. Arrows are four presses of the arrow keys, and a child watching sees nothing to copy.</string>
+    <string name="pin_kind_digits">Four Digits</string>
+    <string name="pin_kind_arrows">Four Arrows</string>
+    <string name="pin_arrows_hint">Press the arrow keys four times: up, down, left or right.</string>
+    <string name="pin_arrows_create_hint">Press the arrow keys four times. Keep the order somewhere safe: if it is forgotten, only a computer over ADB can clear it.</string>
+    <string name="weather_clear">Clear</string>
+    <string name="weather_partly_cloudy">Partly Cloudy</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_thunder">Thunderstorms</string>
+    <string name="weather_temperature">%1$d°</string>
+    <string name="weather_high_low">H:%1$d°  L:%2$d°</string>
+    <string name="st_columns">Apps per Row</string>
+    <string name="st_columns_hint">4–8 rectangular or 4–10 square or circular icons per row. Dock width stays fixed.</string>
+
+    <string name="menu_boot_on">Open When TV Turns On</string>
+    <string name="menu_boot_off">Don\'t Open When TV Turns On</string>
+    <string name="cc_boot">When TV Turns On</string>
+    <string name="notice_boot_on">%1$s will open when the TV turns on</string>
+    <string name="notice_boot_switch">%1$s will open when the TV turns on, instead of %2$s</string>
+    <string name="notice_boot_off">%1$s will no longer open when the TV turns on</string>
+    <string name="tile_stock_home">TV Home</string>
+    <string name="tile_xiaowei_call">Xiaowei Call</string>
+    <string name="tile_kids">Kids</string>
+    <string name="ss_videos_hint">Add MP4 or MOV films from the phone page. Plays offline; photos are shown when no film can play.</string>
+    <string name="ss_system">System</string>
+    <string name="wp_videos_note">Your own videos, sent from the phone, silent and one after another. They move like the aerial films and stop on the frame showing.</string>
+    <string name="wp_videos_rotate">My Videos, In Turn</string>
+    <string name="wp_video_note">Your own video, sent from the phone, silent and on a loop. It moves like the aerial films and stops on the frame showing.</string>
+    <string name="wp_source_note">This input\'s live picture behind Home, without sound; open the input for sound. Going down to the apps, it gives way to a frosted background. A dark picture shows while the input has nothing to show.</string>
+    <string name="st_play">Playing</string>
+    <string name="st_play_still">When still</string>
+    <string name="st_play_always">Always</string>
+    <string name="st_play_hint">When still: after 10 seconds on the top row; a key stops it. Always: keys do not stop it, and it is shaded a little; it stops when you go further down to the apps.</string>
+    <string name="ss_show_time">Time</string>
+    <string name="ss_show_time_hint">The time over the aerial and photo screensavers. The time and place name move a little now and then, so nothing stays on the same pixels.</string>
+    <string name="ss_desktop_resume">Continue desktop wallpaper</string>
+    <string name="ss_desktop_resume_lite_hint">Keep showing the current desktop wallpaper.</string>
+    <string name="ss_flip_clock">Flip Clock</string>
+    <string name="home_good_morning">Good morning</string>
+    <string name="home_good_afternoon">Good afternoon</string>
+    <string name="home_good_evening">Good evening</string>
+    <string name="home_good_night">Good night</string>
+
+    <string name="donate_wechat">WeChat appreciation</string>
+    <string name="donate_alipay">Alipay</string>
+    <string name="cc_system_settings">System Settings</string>
+    <string name="cc_halo_settings">Halo TV Settings</string>
+    <string name="halo_notice_title">About HaloTV</string>
+    <string name="halo_notice_body">Halo TV is not a work by the original author of Aerial, nor an official release. This project is a derivative of the open-source pengchujin/aerial-tv project (https://github.com/pengchujin/aerial-tv), prepared and published by Null_. The original Aerial project and its name, code, and licenses belong to their respective rights holders. This project is not affiliated with or endorsed by the author of Aerial, Apple, or any TV manufacturer.</string>
+    <string name="home_wallpaper_screensaver">Wallpaper &amp; Screensaver</string>
+    <string name="clock_bar">Clock bar</string>
+    <string name="clock_center">Center</string>
+    <string name="clock_status">Status bar</string>
+    <string name="clock_bar_size">Clock bar size</string>
+    <string name="clock_default">Default</string>
+    <string name="weather_city_edit">Set weather city</string>
+    <string name="weather_city_hint">Enter city name</string>
+    <string name="weather_city_failed">City not found; check your network or try another name</string>
+    <string name="clock_text_color">Desktop text color</string>
+    <string name="clock_dark_gray">Dark gray</string>
+    <string name="plate_liquid">Clear effect</string>
+    <string name="category_static">Static wallpapers</string>
+    <string name="category_saver">Screensaver</string>
+    <string name="focus_liquid_slide">Clear glass</string>
+    <string name="video_play_order">Playback order</string>
+    <string name="video_play_order_hint">Choose the default order, file name (1, 2, 10), or shuffle for local videos.</string>
+    <string name="video_order_filename">File name</string>
+    <string name="video_order_default">Default</string>
+    <string name="video_order_random">Shuffle</string>
+    <string name="video_sound">Video wallpaper audio</string>
+    <string name="video_sound_hint">Applies to uploaded video wallpapers; muted by default.</string>
+    <string name="video_muted">Muted</string>
+    <string name="video_unmuted">Sound on</string>
+    <string name="video_fit">Video scaling</string>
+    <string name="video_fit_hint">Fill may crop the video; fit may show black bars.</string>
+    <string name="video_fill">Fill</string>
+    <string name="video_contain">Fit</string>
+    <string name="wallpaper_current">In use</string>
+    <string name="wallpaper_apply">Set wallpaper</string>
+    <string name="wallpaper_delete">Delete</string>
+    <string name="wallpaper_hold_manage">Hold OK to preview or delete uploaded wallpapers</string>
+    <string name="wallpaper_delete_confirm">Delete this uploaded wallpaper?</string>
+
+    <string name="settings_category_clock">Time and weather</string>
+
+    <string name="home_clean_background">Clean background</string>
+    <string name="home_clean_unsupported">Cleanup restricted by system</string>
+    <string name="home_clean_result">Cleanup requested for %1$d apps</string>
+
+    <string name="settings_icon_visibility">Settings icon</string>
+    <string name="settings_icon_always">Always visible</string>
+    <string name="settings_icon_fade">Fade out</string>
+    <string name="settings_icon_fade_hint">Press Up or Menu, or tap empty wallpaper to show the icons again.</string>
+    <string name="show_lunar_date">Lunar date</string>
+    <string name="lunar_date_value">Lunar %1$s</string>
+    <string name="settings_icon_hidden">Hidden</string>
+
+    <string name="cc_update_waiting">Waiting for installation…</string>
+
+    <string name="kids_kind_kids_hint">For children: time limits and breaks, and other apps kept away.</string>
+
+    <string name="kids_kind_elders_hint">For older people: bigger tiles with their names and the white focus frame, nothing to move by accident.</string>
+
+    <string name="kids_block">Other Apps</string>
+
+    <string name="kids_block_on">Keep Away</string>
+
+    <string name="kids_block_off">Let Through</string>
+
+    <string name="kids_block_hint">An app not picked here, opened by a key on the remote, the voice assistant or another app, goes straight back to Home.</string>
+
+    <string name="kids_block_no_guard">Home Guard is not on for this TV: Home shows only the apps picked, but apps opened another way cannot be kept away.</string>
+
+    <string name="kids_weekday">Weekdays</string>
+
+    <string name="kids_weekend">Weekends</string>
+
+    <string name="kids_minutes_hint">Minutes a day in apps and inputs; time on Home does not count. Any number can be set on the phone page.</string>
+
+    <string name="kids_no_limit">None</string>
+
+    <string name="kids_latest">Until</string>
+
+    <string name="kids_latest_hint">No TV before %s or from this time on. Any times can be set on the phone page.</string>
+
+    <string name="kids_break">Breaks</string>
+
+
+    <string name="kids_start_kids">Start Kids Mode</string>
+
+    <string name="kids_start_elders">Start Elders Mode</string>
+
+    <string name="family_watch_group">Viewing rules</string>
+    <string name="family_quiz_group">Quiz settings</string>
+    <string name="family_home_group">Kids Home</string>
+    <string name="kids_pick_first">Select at least one app first.</string>
+
+    <string name="kids_loading">The apps are still loading.</string>
+
+    <string name="kids_turn_off">Turn Mode Off</string>
+
+    <string name="kids_apps">Shown Apps · %d</string>
+
+    <string name="kids_apps_hint">Home shows them in the order picked. Apps installed later are not added.</string>
+
+    <string name="kids_sources_note">With an input picked, the remote’s input key can also switch to the TV’s other inputs: they share one player, which Aerial cannot tell apart.</string>
+
+    <string name="kids_m">%d min</string>
+
+    <string name="kids_h">%d h</string>
+
+    <string name="kids_hm">%1$d h %2$d min</string>
+
+    <string name="kids_lock_day">That’s All for Today</string>
+
+    <string name="kids_lock_day_sub">%s of TV today. More tomorrow.</string>
+
+    <string name="kids_lock_late">TV Time Is Over</string>
+
+    <string name="kids_lock_late_sub">The TV is on from %1$s to %2$s.</string>
+
+    <string name="kids_lock_break">Time for a Break</string>
+
+    <string name="kids_lock_break_sub">Look out of the window for a while. Back in %s.</string>
+
+    <string name="kids_parent">Parent</string>
+
+    <string name="kids_grant_title">Allow More Time</string>
+
+    <string name="kids_grant">%d More Minutes</string>
+
+    <string name="kids_grant_day">No Limit Today</string>
+
+    <string name="cc_kids_allowed_until">Allowed until %s</string>
+
+    <string name="cc_kids_no_limit">No limit today · %s so far</string>
+
+    <string name="cc_kids_left">%s left today</string>
+
+    <string name="cc_kids_leave">Leave Kids Mode</string>
+
+    <string name="cc_elders_leave">Leave Elders Mode</string>
+
+    <string name="kids_blocked">%s is not allowed here</string>
+
+    <string name="kids_warn">%d min of TV left</string>
+
+    <string name="kids_warn_break">A break in %d min</string>
+    <string name="halo_kids_custom">Custom</string>
+    <string name="halo_kids_configure_first">Configure Kids and Elders mode in Halo TV settings first</string>
+    <string name="halo_kids_invalid_minutes">Enter minutes between 1 and 1440</string>
+    <string name="category_sources">TV inputs</string>
+
+    <string name="halo_cat_apps">Apps &amp; Dock</string>
+    <string name="halo_cat_performance">Performance</string>
+
+
+    <string name="halo_phone_scan">Scan to set up</string>
+    <string name="halo_phone_same_network">Connect phone and TV to the same network</string>
+    <string name="halo_free_notice">Halo TV is free to download and use. If you paid another source to obtain it, that payment was not collected by the Halo TV author. If you enjoy Halo TV, you may voluntarily support the author on the donation page. Thank you for your support!</string>
+
+    <string name="halo_video_decoder_error">Unable to decode this video. Try another format.</string>
+    <string name="halo_video_damaged_error">Cannot read this video. Check the file or upload it again.</string>
+    <string name="halo_video_playback_error">Video wallpaper could not start after retries. Try again later or choose another video.</string>
+
+    <string name="bing_library">Bing wallpapers</string>
+    <string name="bing_loading">Loading…</string>
+    <string name="bing_failed">Could not load. Check your network and retry.</string>
+    <string name="bing_retry">Retry</string>
+    <string name="bing_select">Select a wallpaper for HD preview</string>
+    <string name="bing_apply">Set wallpaper</string>
+    <string name="bing_applying">Applying…</string>
+    <string name="bing_download_failed">Download or save failed. Check network and storage.</string>
+    <string name="bing_all">All</string>
+
+    <string name="wallpaper_local_video">Local video wallpaper</string>
+    <string name="wallpaper_local_photo">Local wallpapers</string>
+    <string name="wallpaper_empty_photo">No local photos. Scan the QR code to upload.</string>
+    <string name="wallpaper_follow_app">Follow app</string>
+    <string name="saver_local_photos">Local photos</string>
+    <string name="saver_local_video">Local videos</string>
+    <string name="saver_online_video">Online video</string>
+
+    <string name="aerial_source_notice">Videos from Apple; thumbnail catalogue references Aerial Views. Rights belong to their respective owners.</string>
+    <string name="bing_source_notice">Wallpapers from Bing, archive by YanGN (https://github.com/ygnstudio/bing_wallpaper_archive). Image rights belong to their respective owners.</string>
+
+    <string name="aerial_creator_unknown">Source: Apple · individual creator not listed</string>
+    <string name="bing_credit_unknown">Creator information not provided by the archive</string>
+
+    <string name="rotation_menu">Rotation</string>
+    <string name="rotation_off">Off</string>
+    <string name="rotation_daily">Daily</string>
+    <string name="rotation_custom">Custom interval</string>
+    <string name="rotation_custom_value">Custom: %1$d min</string>
+    <string name="rotation_custom_minutes">Custom interval (minutes, 1–10080)</string>
+
+    <string name="rotation_starting">Loading a random wallpaper…</string>
+    <string name="rotation_started">Random rotation started. Return home to view.</string>
+    <string name="rotation_failed">Unable to load wallpaper. Check your network or select the interval again.</string>
+
+    <string name="bing_cache_note">Online wallpapers use a replaceable cache, without saving to local photos.</string>
+    <string name="halo_power">Power</string>
+    <string name="halo_power_guard_off">Desktop Guard is disconnected. Check Desktop Guard settings or use the power button on your remote.</string>
+    <string name="halo_power_unavailable">Cannot open the system power menu. Use the remote power button.</string>
+    <string name="halo_power_warning">The TV power menu may immediately start a shutdown countdown. Be ready to cancel with the remote. Available actions depend on your TV.</string>
+    <string name="halo_power_continue">Open system power menu</string>
+    <string name="halo_kids_mode">Kids mode</string>
+    <string name="halo_elders_mode">Elders mode</string>
+    <string name="aerial_source_about">Videos from Apple; thumbnail catalogue references Aerial Views (https://github.com/theothernt/AerialViews). Rights belong to their respective owners.</string>
+    <string name="family_session_action">At the session limit</string>
+    <string name="family_session_quiz">Take a quiz</string>
+    <string name="family_session_rest">Take a break</string>
+    <string name="family_session_minutes">Session limit (minutes)</string>
+    <string name="family_rest_minutes">Break length (minutes)</string>
+    <string name="kids_minutes_range">Enter 1–%d minutes.</string>
+    <string name="weather_detailed_display">Detailed</string>
+    <string name="weather_simple_display">Compact</string>
+    <string name="weather_simple_temperature">Now %1$d°</string>
+    <string name="weather_current_temperature">Now %1$d°C</string>
+    <string name="quiz_interval">Viewing before the first quiz (min)</string>
+    <string name="elder_reminder">Rest reminder (minutes)</string>
+    <string name="quiz_reward_max">Viewing after passing (min)</string>
+    <string name="quiz_pass">Quiz passed!</string>
+    <string name="quiz_retry">Try again: get %1$d correct</string>
+    <string name="quiz_again">Try again</string>
+    <string name="quiz_submit">Submit answer</string>
+    <string name="elder_rest_message">You have been watching for a while. Consider taking a break.</string>
+    <string name="halo_clock_format">Clock format</string>
+    <string name="halo_clock_24">24 hour</string>
+    <string name="halo_clock_12">12 hour</string>
+    <string name="halo_flip_seconds">Seconds display</string>
+    <string name="halo_saver_bing">Online wallpapers</string>
+    <string name="halo_saver_bing_loading">Loading Bing wallpaper…</string>
+    <string name="halo_saver_bing_offline">Online wallpaper unavailable. Retrying shortly.</string>
+    <string name="halo_desktop_clock_format">Desktop clock format</string>
+    <string name="rotation_home_return">Change when returning home</string>
+    <string name="halo_update_manage">Software update</string>
+    <string name="halo_update_phone_confirm">Update Halo TV from %1$s to %2$s?</string>
+    <string name="halo_update_phone_install">Confirm update</string>
+    <string name="halo_update_phone_back">Back</string>
+    <string name="halo_update_new">Update available</string>
+    <string name="halo_update_check">Check for updates</string>
+    <string name="halo_update_checking">Checking for updates…</string>
+    <string name="halo_update_current">You’re on the latest version.</string>
+    <string name="halo_update_check_failed">Could not check for updates. Try again or use a local APK.</string>
+    <string name="halo_update_online">Update online</string>
+    <string name="halo_update_manual">Manual update</string>
+    <string name="halo_update_shared_qr">Scan the settings QR code and tap “Send APK” on your phone.</string>
+    <string name="halo_update_install_permission">Allow Halo TV to install apps in the system settings, then return and confirm again.</string>
+    <string name="halo_update_discard">Discard this APK</string>
+    <string name="halo_show_home_time">Show time</string>
+    <string name="halo_show_network_speed">Live network speed</string>
+    <string name="halo_network_speed_hint">Show the TV’s current upload and download speeds.</string>
+    <string name="halo_network_speed_waiting" translatable="false">↑ —   ↓ —</string>
+    <string name="halo_show_home_date">Show date</string>
+    <string name="halo_update_step_connect">Connect your phone and TV to the same network.</string>
+    <string name="halo_update_step_install">After sending the APK, return to Control Center → Software Update on the TV. Choose Install phone update, then confirm.</string>
+    <string name="halo_update_phone_received">Install phone update</string>
+    <string name="halo_update_phone_tv_only">Your phone sends the file. Installation starts when you confirm on the TV.</string>
+    <string name="halo_update_qr_loading">Preparing the QR code…</string>
+    <string name="quiz_title">Quiz time</string>
+    <string name="quiz_position">Question %1$d of %2$d</string>
+    <string name="quiz_goal">Get %1$d correct to earn viewing time.</string>
+    <string name="quiz_score">%1$d of %2$d correct</string>
+    <string name="quiz_back_to_questions">Back to the quiz</string>
+    <string name="halo_dock_size">Icon size</string>
+    <string name="halo_dock_size_hint">Resize app icons. The Dock keeps its length and adjusts its height.</string>
+    <string name="halo_dock_size_small">Small</string>
+    <string name="halo_dock_size_default">Default</string>
+    <string name="halo_dock_size_large">Large</string>
+    <string name="halo_dock_inputs">Inputs button</string>
+    <string name="halo_dock_inputs_hint">Hide the inputs button and the manage hint at the bottom of the app list.</string>
+    <string name="halo_grid_frost_clear">Clear frosted wallpaper</string>
+    <string name="halo_dock_animation">Dock animation</string>
+    <string name="halo_dock_animation_none">No animation</string>
+    <string name="halo_dock_animation_wave">Focus wave</string>
+    <string name="quiz_parent_allowance_hint">A parent can choose extra viewing time below or leave Kids mode.</string>
+    <string name="saver_online_unavailable">Online screensaver unavailable. Retrying shortly; press Back to return.</string>
+    <string name="saver_local_unavailable">Local screensaver video unavailable. Check the selected file; press Back to return.</string>
+    <string name="halo_installed_build">Currently installed on this TV: %1$s</string>
+    <string name="halo_guard_repair">Reconnect Home Guard</string>
+    <string name="halo_guard_restricted">App info: check Allow restricted settings</string>
+    <string name="focus_magic">Magic glow</string>
+    <string name="flip_clock_dim_text">Dim clock digits</string>
+    <string name="halo_project_links_body">Source code: https://github.com/Null9797/halo-tv\nWebsite: https://halo-tv.pages.dev/\nQuark download: https://pan.quark.cn/s/96c264d59e08</string>
+    <string name="focus_liquid_slide_hint">A soft reflection follows the edge of the app icon.</string>
+    <string name="focus_magic_hint">Light below the selected icon matches its colours, including custom icons. It shortens to leave room for the name.</string>
+
+    <!-- User-initiated guard permission setup. -->
+    <string name="halo_setup_review">Review the status below. Unavailable permissions need the TV system or computer setup guide. Return here after granting access to check again.</string>
+    <string name="halo_setup_unsupported">Unavailable on this system</string>
+    <string name="halo_setup_manual">Check in system</string>
+    <string name="halo_setup_overlay">Display over other apps</string>
+    <string name="halo_setup_usage">Usage access</string>
+    <string name="halo_setup_battery">Allow background operation</string>
+    <string name="halo_setup_autostart">Vendor autostart / associated start</string>
+    <string name="a11y_delete">Delete</string>
+    <string name="quiz_daily_limit">Daily quiz renewals</string>
+    <string name="quiz_daily_limit_count">%1$d times</string>
+    <string name="quiz_daily_limit_used">Today’s quiz renewals have been used up</string>
+    <string name="quiz_daily_limit_parent">Ask a parent to enter their PIN to adjust the limit or allow more time.</string>
+    <string name="phone_guide_connecting">Preparing the QR connection…</string>
+    <string name="pin_cooldown">Too many attempts. Try again later.</string>
+    <string name="weather_unknown">Weather unavailable</string>
+    <string name="halo_saver_interval">Time per item (seconds)</string>
+    <string name="halo_saver_play_to_end">Play to the end</string>
+    <string name="halo_saver_seconds">%d s</string>
+    <string name="halo_saver_seconds_range">Enter a duration from 1 to %d seconds.</string>
+    <string name="halo_setup_default_title">System default home</string>
+    <string name="halo_setup_home_selected">Set to HaloTV</string>
+    <string name="halo_setup_home_other">Currently another launcher</string>
+    <string name="halo_setup_cannot_confirm">Unable to confirm</string>
+    <string name="halo_setup_guard_bound">Service connected</string>
+    <string name="halo_setup_guard_unbound">Enabled but service is not connected</string>
+    <string name="halo_setup_guard_off">Off</string>
+    <string name="halo_setup_required_hint">In the TV’s Accessibility settings, select the HaloTV Home Guard service and choose Allow. Press Back to see its status here.</string>
+    <string name="halo_setup_standard_route">Standard can use the system default home setting. Try it first if your TV offers it.</string>
+    <string name="halo_setup_lite_route">Lite can use the system default home setting if your TV offers it.</string>
+    <string name="halo_setup_named_status">%1$s · %2$s</string>
+    <string name="guard_guide_online">One-click AI permission setup</string>
+    <string name="guard_guide_online_hint">Scan using mobile data for general instructions.</string>
+    <string name="guard_guide_prompt">Prompt for a computer AI assistant</string>
+    <string name="guard_guide_remote">Set up with the remote</string>
+    <string name="guard_guide_copied">Copied</string>
+    <string name="guard_guide_select">Press and hold the selected text to copy.</string>
+    <string name="guard_guide_unavailable">If you cannot find the switch, a computer can help if the TV allows ADB. If neither option is available, ask the TV manufacturer about accessible settings.</string>
+    <string name="guard_guide_lite_old">Try selecting a default Home on this system. Lite Home guard requires Android 5 or later.</string>
+    <string name="guard_guide_home_prompt">I have HaloTV %1$s (%2$s) on the TV at %3$s. Help me check whether it can be set as the default Home. If ADB is needed, guide me through connection and TV authorization. Ask before changes and keep the original launcher.</string>
+    <string name="guard_status_allowed">Allowed</string>
+    <string name="guard_waiting_connection">Allowed, disconnected</string>
+    <string name="local_diag_label">Diagnostics</string>
+    <string name="local_diag_start">Record for 1 hour</string>
+    <string name="local_diag_stop">Stop and delete</string>
+    <string name="local_diag_clear">Clear logs</string>
+    <string name="local_diag_cleared">Logs cleared</string>
+    <string name="local_diag_hint">Only on this TV. Recording ends after one hour.</string>
+    <string name="magic_app_effect">Magic Effect</string>
+    <string name="magic_still_hint">The wallpaper takes the focused app’s icon and colors, then stays still.</string>
+    <string name="magic_motion_hint">The focused app’s icon floats over drifting light in matching colors. No video playback.</string>
+    <string name="magic_ready">Use the built-in effect right away. Scan the QR code with your phone to add photos or videos.</string>
+    <string name="vista_help">Hold OK or press Menu to manage apps</string>
+    <string name="vista_child">Kids home</string>
+    <string name="vista_senior">Senior home</string>
+    <string name="vista_exit">Exit mode</string>
+    <string name="sheet_key">Press a remote button</string>
+    <string name="sheet_key_hint">Press a number or a colour key, or select a button from the list.</string>
+    <string name="sheet_network">Open network settings</string>
+    <string name="sheet_open">Open system settings</string>
+    <string name="sheet_licence">Usage licence</string>
+    <string name="sheet_credits">Acknowledgements</string>
+    <string name="sheet_diagnostics">Diagnostic information</string>
+    <string name="sheet_logging">Recording locally</string>
+    <string name="sheet_clear">Clear local records?</string>
+    <string name="sheet_clear_detail">This stops recording and deletes the diagnostic log on this TV.</string>
+    <string name="sheet_port_clear">Clear</string>
+    <string name="sheet_music">Allow playback information</string>
+    <string name="sheet_grant">Confirm these permissions?</string>
+    <string name="sheet_revoke">Revoke all permissions?</string>
+    <string name="sheet_restore">Restore replaced and hidden controls to their original positions? Save to apply the layout.</string>
+    <string name="gallery_video_filter">Video category</string>
+    <string name="gallery_photo_filter">Category</string>
+    <string name="gallery_city">Cities</string>
+    <string name="gallery_land">Landscapes</string>
+    <string name="gallery_space">Space</string>
+    <string name="gallery_ocean">Underwater</string>
+    <string name="gallery_quality">Quality</string>
+    <string name="gallery_photo_rotation">Photo rotation</string>
+    <string name="ss_show_caption">Show media title</string>
+    <string name="ss_show_caption_hint">Show the name of the current photo or video when available.</string>
+    <string name="cc_wallpaper_changed">Wallpaper changed</string>
+    <string name="halo_install_more">More options</string>
+    <string name="ss_local_photo_number">Photo %1$d</string>
+    <string name="halo_no_pinnable_sources">No input can be pinned right now. Open the TV input menu to check the available sources.</string>
+    <string name="still_blur">Blur still wallpapers</string>
+    <string name="aerial_quality_shared_hint">Shared with the aerial screensaver. The wallpaper uses SDR even when Dolby Vision is chosen.</string>
+    <string name="aerial_quality_4k_trial">Try 4K SDR</string>
+    <string name="aerial_quality_4k_trial_hint">Auto keeps using 1080p on this device. To test 4K SDR, select it here. Playback falls back to 1080p if the test fails.</string>
+
+    <string name="usb_storage_settings">USB · Storage settings</string>
+    <string name="ss_quality">Halo TV Quality</string>
+    <string name="ss_quality_auto">Auto</string>
+    <string name="ss_quality_hd">1080p</string>
+    <string name="ss_quality_uhd">4K</string>
+    <string name="ss_quality_dv">4K Dolby Vision</string>
+    <string name="album_panorama">Panorama</string>
+    <string name="album_triptych">Triptych</string>
+    <string name="album_journal">Travel journal</string>
+    <string name="album_browse">Press Up from the Dock, browse with Left or Right, and press OK to change the wallpaper.</string>
+    <string name="album_group">The first three photos are shown. Change the order to show others.</string>
+    <string name="recover_apps">Find missing apps</string>
+    <string name="recover_hint">Only apps with a launchable screen are listed.</string>
+    <string name="recover_none">No additional launchable apps found</string>
+    <string name="recover_add">Add to apps</string>
+    <string name="recover_show">Unhide</string>
+    <string name="recover_busy">Checking available entries…</string>
+    <string name="recover_error">Entry unavailable. Please try again.</string>
+    <string name="meter_unsupported">Not\nsupported</string>
+    <string name="flip_background">Clock background</string>
+    <string name="flip_classic">Classic flip clock</string>
+    <string name="flip_magic">Magic flip clock</string>
+    <string name="home_usb_ready">USB storage detected</string>
+    <string name="home_disk_ready">Removable storage detected</string>
+</resources>

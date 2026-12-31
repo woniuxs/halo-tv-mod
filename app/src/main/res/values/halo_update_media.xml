@@ -1,0 +1,16 @@
+<resources>
+    <string name="halo_auto_update">Automatically download updates</string>
+    <string name="halo_auto_update_hint">Off by default. Download new Halo TV versions automatically; confirm installation on the TV.</string>
+    <string name="halo_auto_update_ready">Update downloaded. Open Software Update to install.</string>
+    <string name="halo_update_downloaded_install">Install downloaded update</string>
+    <string name="halo_saver_playback">Playback</string>
+    <string name="halo_saver_all">Rotate all</string>
+    <string name="halo_saver_subset">Selected items</string>
+    <string name="halo_saver_pick">Choose photos or videos</string>
+    <string name="halo_saver_selected_count">%1$d selected</string>
+    <string name="halo_saver_empty">No local media. Upload from the phone settings page.</string>
+    <string name="halo_saver_photo_number">Photo %1$d</string>
+    <string name="halo_saver_missing_hint">If the selected file is deleted, use another available file.</string>
+    <string name="halo_online_wallpaper_entry">Online wallpapers</string>
+    <string name="halo_saver_switch_time">Switch interval</string>
+</resources>

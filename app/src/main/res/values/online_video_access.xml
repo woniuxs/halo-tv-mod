@@ -1,0 +1,3 @@
+<resources>
+    <string name="video_tip_light">On this TV we recommend a still image or Magic App Effect.\nBoth avoid video decoding. Turn off video wallpapers if playback stutters, shows artifacts or goes black.</string>
+</resources>

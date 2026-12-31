@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_inputs_help">Якщо меню входів не з’явилося, натисніть кнопку «Джерело» або Input на штатному пульті чи виберіть HDMI / AV у налаштуваннях телевізора.</string>
+    <string name="lite_inputs_native">Меню входів телевізора</string>
+    <string name="lite_inputs_settings">Вибрати в налаштуваннях системи</string>
+    <string name="lite_inputs_unavailable">Не вдалося відкрити меню входів. Натисніть кнопку «Джерело» на пульті або виберіть «Вибрати в налаштуваннях системи».</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_title">Басты экрандағы арал</string>
+    <string name="island_enabled">Аралды қосу</string>
+    <string name="island_cost">Сағаттың орнымен бірге жылжып, музыка мен тапсырмаларды көрсетеді. Жад аз болса, өшіріңіз.</string>
+    <string name="island_playback_hint">Динамикалық аралды пайдаланғанда бейне тұсқағаздың дыбысын өшіріңіз. Басты бетке оралғанда музыка тоқтаса, музыка қолданбасынан фондық ойнатуды қосып, осы жерден музыка көздерін тексеріңіз.</string>
+    <string name="island_music">Фондық музыка</string>
+    <string name="island_source">Музыка қолданбасы</string>
+    <string name="island_no_source">Автоматты анықтау</string>
+    <string name="island_empty_sources">Қолжетімді қолданбалар жоқ.</string>
+    <string name="island_access">Хабарландыруларға қол жеткізу</string>
+    <string name="island_access_on">Рұқсат берілген</string>
+    <string name="island_access_off">Рұқсат берілмеген</string>
+    <string name="island_access_hint">HaloTV үшін хабарландыруларға қол жеткізуге рұқсат беріңіз. Арал медиасеансты қолдайтын таңдалған қолданбалардың ойнату күйін көрсетеді.</string>
+    <string name="island_access_manual">Теледидар баптауларындағы арнайы рұқсаттардан хабарландыруларға қол жеткізуді табыңыз. Мұндай баптау болмаса, музыка көрсетілмейді.</string>
+    <string name="island_transfers">Телефоннан фото мен бейне</string>
+    <string name="island_updates">Жаңартуларды жүктеу</string>
+    <string name="island_receiving_photos">Фотолар қабылдануда</string>
+    <string name="island_received_photos">Қабылданған фотоларды көру</string>
+    <string name="island_receiving_video">Бейне қабылдануда</string>
+    <string name="island_received_video">Қабылданған бейнелерді көру</string>
+    <string name="halo_download_in_background">Артқа қайтқанда жүктеу жалғасады. Орнатуды теледидарда растаңыз.</string>
+    <string name="island_downloading">Жаңарту жүктелуде</string>
+    <string name="island_update_ready">Жүктелген жаңартуды көру</string>
+    <string name="island_percent">%1$d%%</string>
+    <string name="island_position">Аралдың орны</string>
+    <string name="island_sources_selected">Таңдалған қолданбалар: %1$d</string>
+    <string name="island_sources_hint">Бірнеше қолданбаны таңдауға болады. Ойнатылып жатқан музыка бірінші көрсетіледі.</string>
+    <string name="island_sources_done">Дайын</string>
+    <string name="island_access_wait">Рұқсат бар · Қызметті күту</string>
+    <string name="island_access_idle">Қосылған · Басқарылатын музыка жоқ</string>
+    <string name="island_access_missing">Хабарландыру рұқсатының беті қолжетімсіз. Теледидар баптауларын тексеріңіз.</string>
+</resources>

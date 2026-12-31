@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_ann_entry">公告与提醒</string>
+    <string name="halo_ann_later">明天再提醒</string>
+    <string name="halo_ann_ack">我知道了</string>
+    <string name="halo_ann_fullscreen">全屏阅读</string>
+    <string name="halo_ann_compact">收起阅读</string>
+    <string name="halo_ann_read_hint">↑↓ 翻页阅读 · → 操作按钮 · 可逐屏截图</string>
+    <string name="halo_ann_progress">阅读进度：%1$d%%</string>
+    <string name="halo_update_compatible">兼容方式安装</string>
+    <string name="halo_update_compatible_hint">已下载但安装界面未出现？使用系统安装器重试，无需重新下载。仍需在电视上确认安装。</string>
+    <string name="holiday_gifts">节日彩蛋</string>
+    <string name="holiday_toggle">远程彩蛋推送</string>
+    <string name="holiday_heading">节日里的小惊喜</string>
+    <string name="holiday_intro">节日期间，作者会偶尔送来一段祝福视频。只送祝福，不发广告或营销内容。</string>
+    <string name="holiday_how">开启后会提前缓存 1 段视频（最多 10 MiB）。活动开始后，点桌面右上角的礼物盒才会播放。看完 3 次或活动结束后自动删除，提前退出不计次数。</string>
+    <string name="holiday_privacy">彩蛋不收集个人资料，播放次数只存在本机。关闭后会移除礼物盒、清理缓存，不再接收彩蛋。欢迎到 GitHub 审查 HaloTV 的公开源码。</string>
+    <string name="holiday_unavailable">暂时无法播放祝福视频，请稍后重试</string>
+</resources>

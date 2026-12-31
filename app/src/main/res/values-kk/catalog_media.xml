@@ -1,0 +1,5 @@
+<resources>
+    <string name="catalog_aerial">Әуеден түсірілім</string>
+    <string name="catalog_video_rotation">Бейнелерімді кезекпен ойнату</string>
+    <string name="catalog_delete_failed">Жою мүмкін болмады. Қайталаңыз.</string>
+</resources>

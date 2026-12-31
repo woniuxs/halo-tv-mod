@@ -1,0 +1,11 @@
+<resources>
+    <string name="clock_material">Стиль текста</string>
+    <string name="clock_material_glass">Стекло</string>
+    <string name="clock_material_frosted">Матовое</string>
+    <string name="clock_glass_hint">Сквозь цифры с тонким бликом видны обои.</string>
+    <string name="clock_frosted_hint">Плотные матовые цифры лучше видны издалека.</string>
+    <string name="clock_finish_back">Назад</string>
+    <string name="clock_finish_apply">ОК</string>
+    <string name="clock_glass_compact">Мягкие блики сохраняют чёткость мелкого текста.</string>
+    <string name="clock_glass_static">Лёгкий статичный стиль для плавной навигации.</string>
+</resources>

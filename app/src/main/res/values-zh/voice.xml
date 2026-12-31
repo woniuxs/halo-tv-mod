@@ -1,0 +1,18 @@
+<resources>
+    <string name="voice_title">小狐狸语音</string>
+    <string name="voice_brief">启蒙和幼儿中文语音</string>
+    <string name="voice_on">语音提醒与朗读　已开启</string>
+    <string name="voice_off">语音提醒与朗读　已关闭</string>
+    <string name="voice_busy">正在处理语音包，请稍候</string>
+    <string name="voice_remove_hint">语音包已安装。移除后仍可使用内置提示音。</string>
+    <string name="voice_get_hint">适用于%1$s的 300 道内置题。可在手机扫码管理的「家庭 → 儿童模式」导入对应语音包。安装后离线朗读，按菜单键重听。</string>
+    <string name="voice_remove">移除</string>
+    <string name="voice_get">下载</string>
+    <string name="voice_error">语音包处理失败，请检查网络和可用空间后重试</string>
+    <string name="voice_removed">已移除语音包</string>
+    <string name="voice_ready">已安装语音包，开启朗读后生效</string>
+    <string name="voice_missing">请安装%1$s语音包，当前题目仍可作答</string>
+    <string name="voice_failed">%1$s语音包无法播放，请在「小狐狸语音」中重新下载</string>
+    <string name="voice_preview">试听题目和选项</string>
+    <string name="voice_confirm_remove">移除%1$s语音包？</string>
+</resources>

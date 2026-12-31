@@ -1,0 +1,19 @@
+<resources>
+    <string name="scene_parent">Ата-анаға</string>
+    <string name="scene_score">Дұрыс %1$d  ·  Керегі %2$d</string>
+    <string name="scene_single">Бір жауап</string>
+    <string name="scene_multi">Бірнеше жауап</string>
+    <string name="scene_answer">Дұрыс жауап: %1$s</string>
+    <string name="scene_yours">Сенің таңдауың</string>
+    <string name="scene_right">Дұрыс</string>
+    <string name="scene_win">Жарайсың!</string>
+    <string name="scene_next">Келесі сұрақ</string>
+    <string name="scene_result">Нәтиже</string>
+    <string name="scene_continue">Көруді жалғастыру</string>
+    <string name="scene_eyes">Көзіңді демалт</string>
+    <string name="scene_relax">Пультті қойып, керіліп, алысқа қара.</string>
+    <string name="scene_wait">Үзіліс аяқталғанша</string>
+    <string name="scene_soon">Көп ұзамай көзді демалтамыз</string>
+    <string name="scene_pick">Жауап таңда    OK   Белгіле</string>
+    <string name="scene_count">%1$d таңдалды · Жіберу</string>
+</resources>

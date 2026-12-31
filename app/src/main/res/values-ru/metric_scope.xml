@@ -1,0 +1,5 @@
+<resources>
+    <string name="metric_everywhere">Во всех приложениях</string>
+    <string name="metric_scope_note">Для показа справа вверху требуется разрешение поверх других окон. Некоторые приложения и ТВ это блокируют.</string>
+    <string name="metric_need_overlay">Разрешите HaloTV показ поверх других приложений в настройках системы.</string>
+</resources>

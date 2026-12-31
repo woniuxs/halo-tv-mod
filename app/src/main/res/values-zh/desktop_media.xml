@@ -1,0 +1,9 @@
+<resources>
+    <string name="desktop_weight">信息栏字体粗细</string>
+    <string name="desktop_bold">粗体</string>
+    <string name="desktop_light">细体</string>
+    <string name="desktop_extra_large">加大</string>
+    <string name="saver_sound">屏保声音</string>
+    <string name="saver_sound_hint">仅播放视频自带的声音。后台音乐优先，电视音量保持不变。</string>
+    <string name="saver_resume_sound_hint">继续显示桌面壁纸。视频延续当前进度和壁纸声音设置。</string>
+</resources>

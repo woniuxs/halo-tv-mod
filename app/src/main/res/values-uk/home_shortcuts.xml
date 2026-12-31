@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_shortcut_title">Ярлики</string>
+    <string name="desktop_shortcut_hint">Вибрано %1$d з %2$d. Ярлики зʼявляться в порядку вибору. Натисніть ще раз, щоб прибрати.</string>
+    <string name="cc_shuffle_wallpaper">Змінити шпалери</string>
+    <string name="cc_wallpaper_unavailable">Інші шпалери цього типу зараз недоступні.</string>
+    <string name="cc_wallpaper_switching">Зміна шпалер…</string>
+    <string name="family_startup">Вхід при ввімкненні</string>
+    <string name="island_media_previous">Назад</string>
+    <string name="island_media_pause">Пауза</string>
+    <string name="island_media_play">Грати</string>
+    <string name="island_media_next">Далі</string>
+    <string name="island_media_collapse">Згорнути</string>
+    <string name="island_media_controls">Керування музикою</string>
+    <string name="island_media_hint">Натисніть ОК, щоб відкрити програвач. Утримуйте ОК для керування відтворенням. Назад закриває панель.</string>
+    <string name="cc_inputs_overview">Виберіть входи для списку, головного екрана та відкриття при ввімкненні.</string>
+</resources>

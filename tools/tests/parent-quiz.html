@@ -1,0 +1,101 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>HaloTV parent question editor checks</title>
+<div id="editor"></div>
+<pre id="result">Running</pre>
+<script src="../../app/src/main/assets/web/parent-quiz.js"></script>
+<script>
+'use strict';
+// Open this local page in a browser. It exercises the real editor with a mock TV and no network.
+(async function () {
+ const root=document.getElementById('editor');
+ const el=(tag,cls='',text='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=text;return node;};
+ const check=(condition, label)=>{if (!condition) throw Error(label);};
+ const one=s=>root.querySelector(s);
+ const find=label=>Array.from(root.querySelectorAll('button')).find(b=>b.textContent===label);
+ const tick=()=>new Promise(resolve=>setTimeout(resolve,0));
+ const click=async label=>{const b=find(label);check(b && !b.disabled,label);b.click();await tick();};
+ let revision=9, enabled=true, selected=0, disconnected=false, locked=false;
+ let banks=[{name:'旧题库',questions:[{prompt:'原题',options:['是','否'],answer:0}]}];
+ const requests=[], errors=[];
+ async function api(path, body) {
+  check(path==='api/kids/questions','Unexpected request');
+  requests.push(body.action);
+  if (disconnected) throw new Error('offline');
+  if (locked) return {kidsLocked:true};
+  if (body.action==='list') return {revision,enabled,selected,builtinQuestions:5400,
+   banks:banks.map(b=>({name:b.name,count:b.questions.length}))};
+  if (body.revision!==revision) return {error:'conflict'};
+  if (body.action==='bank') return {revision,...structuredClone(banks[body.index])};
+  check(!('banks' in body),'Whole collection sent');
+  if (body.action==='remove') banks.splice(body.index,1);
+  else if (body.action==='edit') {
+   banks[body.index]={name:body.name,questions:body.questions?JSON.parse(body.questions):banks[body.index].questions};
+  } else check(body.action==='select','Unexpected action');
+  selected=body.selected;enabled=body.enabled==='1';
+  return {revision:++revision};
+ }
+ const editor=window.haloParentQuestions({root,el,H:k=>k,t:k=>k,lang:'zh',api,
+  toast:msg=>errors.push(msg),hasPin:()=>true,pinSet:()=>true,authorize:async()=>true});
+ const preview=async text=>{
+  const input=one('textarea');input.value=text;input.dispatchEvent(new Event('input'));
+  await click('预览题目');
+ };
+ await editor.open();
+ check(requests.join(',')==='list,bank' && one('.pq-item').textContent==='1. 原题','Lazy read');
+ await click('导入题库');
+ const rows=Array.from({length:999},(_,i)=>'练习'+(i+1)+'\t甲\t乙\tB');
+ await preview([...rows,rows[0],'格式不对','最后\t甲\t乙\tA'].join('\n'));
+ check(root.textContent.includes('新增 999 题 · 重复 1 题 · 格式错误 1 题 · 超额 1 题') &&
+       !find('仅导入') && revision===9,'Overflow preview changed data');
+ await preview([...rows,rows[0],'格式不对'].join('\n'));
+ check(root.textContent.includes('超额 0 题'),'Preview');
+ disconnected=true;
+ await click('导入并启用');
+ check(errors.length===1 && revision===9 && find('导入并启用') && !root.inert,'Retry after connection loss');
+ disconnected=false;
+ await click('导入并启用');
+ check(revision===10 && selected===1 && banks[1].questions.length===999 &&
+       banks[1].questions[998].answer===1 && banks[0].questions[0].prompt==='原题','Import');
+ check(root.querySelectorAll('.pq-item').length===20 && find('添加题目').disabled,'Page size or limit');
+ await click('下一页');
+ check(one('.pq-item').textContent==='21. 练习21','Next page');
+ const jump=root.querySelectorAll('select')[1];jump.value='49';jump.dispatchEvent(new Event('change'));
+ check(root.querySelectorAll('.pq-item').length===19,'Last page');
+ await click('999. 练习999');
+ one('form .pq-input').value='新题干';
+ await click('保存');
+ check(banks[1].questions[998].prompt==='新题干' && find('999. 新题干'),'Edit on last page');
+ await click('导入题库');
+ one('select').value='append';
+ await preview('题目,选项A,选项B,答案\n新题干,甲,乙,A\n"逗号,题",是,否,A');
+ check(root.textContent.includes('重复 1 题 · 格式错误 0 题 · 超额 1 题'),'Quoted CSV with existing row');
+ await click('cancel');
+ let exported;
+ const real=URL.createObjectURL;
+ URL.createObjectURL=blob=>{exported=blob;return real.call(URL,blob);};
+ HTMLAnchorElement.prototype.click=function(){};
+ await click('导出题库');
+ const json=JSON.parse(await exported.text());
+ check(json.format==='halotv-parent-quiz-v1' && json.bank.questions.length===999,'JSON export');
+ window.confirm=()=>true;
+ await click('删除');
+ check(revision===12 && !enabled && banks.length===1 && one('.pq-item').textContent==='1. 原题','Delete and reload');
+ await click('导入题库');
+ await preview(JSON.stringify(json));
+ await click('仅导入');
+ check(banks[1].questions.length===999 && !enabled,'JSON import');
+ await editor.open();
+ const select=one('select');select.value='1';select.dispatchEvent(new Event('change'));await tick();
+ check(one('.pq-item').textContent==='1. 练习1','Switch');
+ revision++;
+ one('input[type=checkbox]').click();await tick();
+ check(root.textContent.includes('另一台手机已修改题库'),'Stale revision');
+ locked=true;
+ await click('重新载入');
+ check(root.textContent.includes('authorize') && !root.textContent.includes('练习1'),'PIN lock');
+ editor.close();
+ check(!root.textContent,'Close');
+ document.getElementById('result').textContent='PASS';
+})().catch(error=>document.getElementById('result').textContent='FAIL '+error.stack);
+</script>

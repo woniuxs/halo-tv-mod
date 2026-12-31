@@ -1,0 +1,245 @@
+<resources>
+    <string name="v5_edit">Змінити панель</string>
+    <string name="v5_done">Готово</string>
+    <string name="v5_reset">Скинути</string>
+    <string name="v5_cancel">Скасувати</string>
+    <string name="v5_before">Раніше</string>
+    <string name="v5_after">Пізніше</string>
+    <string name="v5_hide">Сховати</string>
+    <string name="v5_show">Додати</string>
+
+
+
+    <string name="v5_shuffle">Змінити шпалери</string>
+    <string name="v5_pin">Додати вхід на екран</string>
+    <string name="v5_unpin">Прибрати з екрана</string>
+    <string name="v5_port">Обрати вхід</string>
+
+
+    <string name="v5_failed">Не вдалося відкрити програвач.</string>
+    <string name="v5_replace">Змінити ціль запуску на %1$s?</string>
+    <string name="v5_replace_yes">Замінити</string>
+    <string name="v5_missing">Недоступно · %1$s</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <string name="ce_current">Вибрано</string>
+
+    <string name="ce_change">Замінити</string>
+
+
+
+    <string name="ce_hint">ОК для заміни, потім «Готово» для збереження.</string>
+    <string name="ce_restore">Відновити</string>
+
+
+
+
+
+
+
+
+    <string name="icon_shape">Форма значків</string>
+    <string name="icon_rectangle">Прямокутник</string>
+    <string name="icon_square">Заокруглений квадрат</string>
+    <string name="icon_circle">Коло</string>
+    <string name="icon_shape_hint">Змінює форму значків на панелі та в списку застосунків. Власні зображення зберігаються.</string>
+    <string name="cx_appearance">@string/cx_display</string>
+    <string name="cx_sm_appearance">Робочий стіл</string>
+    <string name="cx_help_appearance">@string/settings_summary_appearance</string>
+    <string name="cx_ink">Колір тексту</string>
+    <string name="cx_sm_ink">Колір тексту</string>
+    <string name="cx_help_ink">Доберіть колір за шпалерами або задайте його вручну.</string>
+    <string name="cx_settingsvisibility">Видимість налаштувань</string>
+    <string name="cx_sm_settingsvisibility">Видимість</string>
+    <string name="cx_help_settingsvisibility">Показувати, плавно прибирати або приховувати значок.</string>
+    <string name="cx_shortcuts">Швидкі дії</string>
+    <string name="cx_sm_shortcuts">Ярлики</string>
+    <string name="cx_help_shortcuts">Виберіть дії поруч зі значком налаштувань.</string>
+    <string name="cx_profile">Профіль</string>
+    <string name="cx_sm_profile">Профіль</string>
+    <string name="cx_help_profile">Змініть аватар і привітання з телефона.</string>
+    <string name="cx_avatar">Показати аватар</string>
+    <string name="cx_help_avatar">Показати або сховати аватар на головному екрані.</string>
+    <string name="cx_greeting">Привітання</string>
+    <string name="cx_sm_greeting">Привітання</string>
+    <string name="cx_help_greeting">Показати або сховати привітання.</string>
+    <string name="cx_apps">Програми й док</string>
+    <string name="cx_sm_apps">Програми</string>
+    <string name="cx_help_apps">Налаштуйте вигляд програм і дока.</string>
+    <string name="cx_layout">Макет</string>
+    <string name="cx_help_layout">Один ряд, перегляд або два ряди.</string>
+
+
+
+    <string name="cx_columns">Програм у ряду</string>
+    <string name="cx_sm_columns">У ряду</string>
+    <string name="cx_help_columns">Виберіть від 4 до 8 програм. Довжина дока не змінюється.</string>
+    <string name="cx_plate">Стиль дока</string>
+    <string name="cx_help_plate">Виберіть фон дока. Варіанти залежать від версії.</string>
+    <string name="cx_wave">Хвиля дока</string>
+    <string name="cx_help_wave">Коли ви вибираєте значок, хвиля з’являється на 3 секунди.</string>
+    <string name="cx_size">Розмір значків</string>
+    <string name="cx_sm_size">Розмір</string>
+    <string name="cx_help_size">Висота дока залежить від розміру значків, довжина стала.</string>
+    <string name="cx_info">@string/settings_category_clock</string>
+    <string name="cx_sm_info">Дані</string>
+    <string name="cx_help_info">Налаштуйте час, дату й погоду.</string>
+    <string name="cx_clockposition">Позиція годинника</string>
+    <string name="cx_help_clockposition">Годинник ліворуч, по центру або в рядку стану.</string>
+    <string name="cx_clock_size">Розмір годинника</string>
+    <string name="cx_help_clock_size">Виберіть розмір годинника, дати й погоди.</string>
+    <string name="cx_weight">Товщина шрифту</string>
+    <string name="cx_sm_weight">Шрифт</string>
+    <string name="cx_help_weight">Змініть товщину шрифту годинника, дати й погоди.</string>
+    <string name="cx_hours">Формат часу</string>
+    <string name="cx_help_hours">Використовувати системний, 12- або 24-годинний формат.</string>
+    <string name="cx_time">Час</string>
+    <string name="cx_help_time">Показувати поточний час.</string>
+    <string name="cx_date">Дата</string>
+    <string name="cx_help_date">Показувати дату й день тижня.</string>
+    <string name="cx_lunar">Місячний календар</string>
+    <string name="cx_help_lunar">Показувати поруч дату за місячним календарем.</string>
+    <string name="cx_weather">Погода</string>
+    <string name="cx_help_weather">Виберіть вигляд прогнозу погоди.</string>
+    <string name="cx_city">Місто</string>
+    <string name="cx_help_city">Щоб змінити місто, відскануйте код телефоном.</string>
+    <string name="cx_capacity">Пам’ять і сховище</string>
+    <string name="cx_sm_capacity">Пам’ять</string>
+    <string name="cx_help_capacity">Докладний вигляд також показує вільне місце у сховищі.</string>
+    <string name="cx_speed">Швидкість мережі</string>
+    <string name="cx_help_speed">Швидкість завантаження й надсилання даних.</string>
+    <string name="cx_island">Музичний острівець</string>
+    <string name="cx_sm_island">Музика</string>
+    <string name="cx_help_island">Натисніть для відкриття програвача, утримуйте для керування.</string>
+
+
+
+    <string name="cx_source">Джерело музики</string>
+    <string name="cx_help_source">Визначати програвач автоматично або вибрати програму.</string>
+    <string name="cx_playing">Про трек</string>
+    <string name="cx_help_playing">Показувати відомості про фонову музику.</string>
+    <string name="cx_savertype">Тип заставки</string>
+    <string name="cx_help_savertype">Виберіть одну з доступних заставок.</string>
+    <string name="cx_delay">Затримка заставки</string>
+    <string name="cx_sm_delay">Затримка</string>
+    <string name="cx_help_delay">Через який час бездіяльності вмикати заставку.</string>
+    <string name="cx_saver">Звук відеозаставки</string>
+    <string name="cx_sm_saver">Звук</string>
+    <string name="cx_help_saver">Увімкнути звук для сумісних відеозаставок.</string>
+    <string name="cx_savertime">Годинник на заставці</string>
+    <string name="cx_sm_savertime">Годинник</string>
+    <string name="cx_help_savertime">Показати годинник на сумісних заставках.</string>
+    <string name="cx_back">Кнопка «Назад»</string>
+    <string name="cx_sm_back">Назад</string>
+    <string name="cx_help_back">Вмикати заставку кнопкою «Назад» у першому ряду.</string>
+    <string name="cx_playback">Вибір для показу</string>
+    <string name="cx_sm_playback">Вибір</string>
+    <string name="cx_help_playback">Показувати все або лише вибране.</string>
+    <string name="cx_interval">Тривалість показу</string>
+    <string name="cx_sm_interval">Інтервал</string>
+    <string name="cx_help_interval">Налаштуйте тривалість показу кожного слайда.</string>
+    <string name="cx_flip">Перекидний годинник</string>
+    <string name="cx_sm_flip">Годинник</string>
+    <string name="cx_help_flip">Виберіть фон, формат часу, яскравість і показ секунд.</string>
+    <string name="cx_remote">Пульт</string>
+    <string name="cx_sm_remote">Пульт</string>
+    <string name="cx_help_remote">Налаштуйте відгук пульта й продуктивність.</string>
+    <string name="cx_focus">Виділення</string>
+    <string name="cx_help_focus">Виберіть ефект виділення програми.</string>
+    <string name="cx_sounds">Звуки кнопок</string>
+    <string name="cx_help_sounds">Виберіть або вимкніть звук натискань.</string>
+    <string name="cx_effects">Продуктивність</string>
+    <string name="cx_help_effects">Виберіть баланс плавності й ефектів.</string>
+    <string name="cx_names">Назви програм</string>
+    <string name="cx_sm_names">Назви</string>
+    <string name="cx_help_names">Виберіть спосіб показу назв програм.</string>
+    <string name="cx_hidden">Приховані програми</string>
+    <string name="cx_sm_hidden">Приховані</string>
+    <string name="cx_help_hidden">Перегляньте й поверніть приховані програми.</string>
+    <string name="cx_lock">Блокування макета</string>
+    <string name="cx_sm_lock">Блокування</string>
+    <string name="cx_help_lock">Захистіть програми від переміщення, приховування та видалення.</string>
+    <string name="cx_inputpin">Ярлик входу</string>
+    <string name="cx_sm_inputpin">Вхід</string>
+    <string name="cx_help_inputpin">Додайте ярлик доступного входу телевізора.</string>
+    <string name="cx_parent">Батьківський PIN</string>
+    <string name="cx_help_parent">Налаштуйте батьківський PIN.</string>
+    <string name="cx_kids">Дитячий режим</string>
+    <string name="cx_sm_kids">Діти</string>
+    <string name="cx_help_kids">Налаштуйте час перегляду, завдання й програми.</string>
+    <string name="cx_elders">Режим для літніх</string>
+    <string name="cx_sm_elders">Старшим</string>
+    <string name="cx_help_elders">Виберіть доступні програми для літніх людей.</string>
+    <string name="cx_local">Локальні фото</string>
+    <string name="cx_help_local">Керуйте шпалерами, завантаженими на телевізор.</string>
+    <string name="cx_online">Фото з мережі</string>
+    <string name="cx_help_online">Перегляньте шпалери й категорії з мережі.</string>
+    <string name="cx_about">Про HaloTV</string>
+    <string name="cx_sm_about">Про HaloTV</string>
+    <string name="cx_help_about">Відомості про програму й умови використання.</string>
+    <string name="cx_diagnostic">Діагностика</string>
+    <string name="cx_help_diagnostic">Увімкніть або очистьте локальні журнали діагностики.</string>
+    <string name="cx_group_0">Головна</string>
+    <string name="cx_group_1">Док</string>
+    <string name="cx_group_2">Годинник</string>
+    <string name="cx_group_3">Стан</string>
+    <string name="cx_group_4">Заставка</string>
+    <string name="cx_group_5">Кнопки</string>
+    <string name="cx_group_6">Ще</string>
+    <string name="cx_count">Ярликів: %1$d</string>
+    <string name="cx_family">Родина</string>
+
+    <string name="cx_arrange">Макет</string>
+    <string name="cx_dock">Док</string>
+    <string name="cx_manage">Керування програмами</string>
+    <string name="cx_clock_tab">Годинник і дата</string>
+    <string name="cx_weather_tab">Погода</string>
+    <string name="cx_personal">Профіль</string>
+    <string name="cx_display">Налаштування робочого столу</string>
+    <string name="cx_remote_tab">Пульт</string>
+    <string name="cx_phone">Телефон</string>
+
+    <string name="cx_version">Підтримка</string>
+    <string name="cx_credits">Подяки</string>
+    <string name="cx_music">Музика</string>
+
+
+
+
+
+    <string name="cx_saver_notice">Деякі параметри залежать від типу заставки.</string>
+    <string name="cx_lock_notice">Закріплені елементи не можна переміщати, приховувати або замінювати.</string>
+
+    <string name="cx_choose_music">Спочатку ввімкніть музичний острівець і дані про трек.</string>
+    <string name="cx_header">Налаштування HaloTV</string>
+    <string name="cx_tip">Вибирайте стрілками, для зміни натисніть OK.</string>
+
+
+    <string name="island_command_refused">Програвач не прийняв команду. Відкрийте музичний застосунок.</string>
+    <string name="look_date">Дата</string>
+    <string name="look_both">Дата й місячна дата</string>
+    <string name="look_dark">Темний</string>
+    <string name="look_white">Світлий</string>
+    <string name="look_diagnostics">Діагностика</string>
+    <string name="look_desktop">Як на екрані</string>
+    <string name="look_photos">Фото</string>
+    <string name="look_movies">Відео</string>
+    <string name="look_source">Джерело</string>
+    <string name="look_smart">Адаптивний</string>
+    <string name="look_video">Автовідтворення</string>
+    <string name="look_video_hint">Пауза під час швидкої навігації й автоматичне продовження.</string>
+    <string name="look_profile">Профіль</string>
+    <string name="look_system">Система та підтримка</string>
+    <string name="look_remote">Пульт та ефекти</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_shortcut_title">Таңбашалар</string>
+    <string name="desktop_shortcut_hint">%2$d таңбашаның %1$d таңдалды. Таңбашалар таңдалған ретпен орналасады. Алып тастау үшін қайта басыңыз.</string>
+    <string name="cc_shuffle_wallpaper">Тұсқағаз ауыстыру</string>
+    <string name="cc_wallpaper_unavailable">Бұл түрдегі басқа тұсқағаз қазір қолжетімсіз.</string>
+    <string name="cc_wallpaper_switching">Тұсқағаз ауысуда…</string>
+    <string name="family_startup">Қосылғанда осы режимге кіру</string>
+    <string name="island_media_previous">Алдыңғысы</string>
+    <string name="island_media_pause">Кідірту</string>
+    <string name="island_media_play">Ойнату</string>
+    <string name="island_media_next">Келесісі</string>
+    <string name="island_media_collapse">Жию</string>
+    <string name="island_media_controls">Музыканы басқару</string>
+    <string name="island_media_hint">Музыка қолданбасын ашу үшін OK түймесін басыңыз. Басқару тақтасын ашу үшін OK түймесін басып тұрыңыз.</string>
+    <string name="cc_inputs_overview">Тізімде және басты экранда көрсетілетін, сондай-ақ қосылғанда ашылатын кірістерді таңдаңыз.</string>
+</resources>

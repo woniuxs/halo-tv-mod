@@ -1,0 +1,19 @@
+<resources>
+    <string name="scene_parent">家长入口</string>
+    <string name="scene_score">已答对 %1$d 题   ·   答对 %2$d 题过关</string>
+    <string name="scene_single">单选题</string>
+    <string name="scene_multi">多选题 · 选出所有正确答案</string>
+    <string name="scene_answer">正确答案是 %1$s</string>
+    <string name="scene_yours">你的选择</string>
+    <string name="scene_right">正确答案</string>
+    <string name="scene_win">答对啦！</string>
+    <string name="scene_next">下一题</string>
+    <string name="scene_result">查看结果</string>
+    <string name="scene_continue">继续观看</string>
+    <string name="scene_eyes">让眼睛歇一歇</string>
+    <string name="scene_relax">放下遥控器，伸个懒腰，看看远处吧。</string>
+    <string name="scene_wait">休息倒计时</string>
+    <string name="scene_soon">准备好让眼睛放个小假吧</string>
+    <string name="scene_pick">方向键选择答案      OK   选中</string>
+    <string name="scene_count">已选 %1$d 项  ·  提交答案</string>
+</resources>

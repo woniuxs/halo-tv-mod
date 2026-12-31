@@ -1,0 +1,10 @@
+HaloTV 无线配对命令库 1.0
+HaloTV / Aerial · MIT · https://github.com/Null9797/halo-tv
+
+LibADB Android 3.1.1 · Apache License 2.0，含 BSD 和 MIT 许可的组件 · https://github.com/MuntashirAkon/libadb-android
+本助手为网络连接添加超时和失败清理，并修正传输结束处理。
+Conscrypt 2.5.3 · Apache License 2.0，另见 NOTICE · https://github.com/google/conscrypt
+Bouncy Castle 1.81 · Bouncy Castle License · https://www.bouncycastle.org/
+SPAKE2 Android 2.2.1 · LGPL 3.0 · https://github.com/MuntashirAkon/spake2-java
+AndroidX Annotation · Apache License 2.0 · https://developer.android.com/jetpack/androidx/releases/annotation
+SPAKE2 对应源码随组件提供，见 assets/source。可替换依赖并重新构建。

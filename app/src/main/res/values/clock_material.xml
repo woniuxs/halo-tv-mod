@@ -1,0 +1,11 @@
+<resources>
+    <string name="clock_material">Text finish</string>
+    <string name="clock_material_glass">Glass</string>
+    <string name="clock_material_frosted">Frosted</string>
+    <string name="clock_glass_hint">Fine highlights let the wallpaper show through the digits.</string>
+    <string name="clock_frosted_hint">Soft, solid digits are easier to read from a distance.</string>
+    <string name="clock_finish_back">Back</string>
+    <string name="clock_finish_apply">OK</string>
+    <string name="clock_glass_compact">Subtle highlights keep small text clear.</string>
+    <string name="clock_glass_static">A lighter, static finish for smooth navigation.</string>
+</resources>

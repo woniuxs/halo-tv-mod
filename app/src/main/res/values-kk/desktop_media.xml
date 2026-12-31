@@ -1,0 +1,9 @@
+<resources>
+    <string name="desktop_weight">Қаріп қалыңдығы</string>
+    <string name="desktop_bold">Қалың</string>
+    <string name="desktop_light">Жіңішке</string>
+    <string name="desktop_extra_large">Өте үлкен</string>
+    <string name="saver_sound">Экран сақтағыш дыбысы</string>
+    <string name="saver_sound_hint">Бейненің дыбысы болса, ол ойнатылады. Музыкаға басымдық беріледі. Теледидардың дыбыс деңгейі өзгермейді.</string>
+    <string name="saver_resume_sound_hint">Тұсқағаз қазіргі орнынан өз дыбыс баптауымен жалғасады.</string>
+</resources>

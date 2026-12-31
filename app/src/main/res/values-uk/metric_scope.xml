@@ -1,0 +1,5 @@
+<resources>
+    <string name="metric_everywhere">У всіх програмах</string>
+    <string name="metric_scope_note">Для показу вгорі праворуч потрібен дозвіл поверх вікон. Деякі програми та ТВ блокують це.</string>
+    <string name="metric_need_overlay">У налаштуваннях системи дозвольте HaloTV показ поверх інших програм.</string>
+</resources>

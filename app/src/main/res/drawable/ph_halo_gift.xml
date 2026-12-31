@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HaloTV gift. A single filled path also works on the legacy path reader. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="256" android:viewportHeight="256">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M21,91 Q21,78 34,78 H65 C39,34 87,1 119,39 L128,53 L137,39 C169,1 217,34 191,78 H222 Q235,78 235,91 V122 H140 V78 C189,78 179,19 151,56 L140,78 H116 L105,56 C77,19 67,78 116,78 V122 H21 Z M35,139 H116 V230 H56 Q35,230 35,209 Z M140,139 H221 V209 Q221,230 200,230 H140 Z"/>
+</vector>

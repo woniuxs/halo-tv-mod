@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_title">Остров на главном экране</string>
+    <string name="island_enabled">Включить остров</string>
+    <string name="island_cost">Следует за часами и показывает музыку и ход задач. Отключите для экономии памяти.</string>
+    <string name="island_playback_hint">При использовании острова отключите звук видеообоев. Если музыка останавливается на главном экране, включите фоновое воспроизведение в музыкальном приложении и проверьте источники музыки здесь.</string>
+    <string name="island_music">Музыка в фоне</string>
+    <string name="island_source">Музыкальное приложение</string>
+    <string name="island_no_source">Автоопределение</string>
+    <string name="island_empty_sources">Нет доступных приложений.</string>
+    <string name="island_access">Доступ к уведомлениям</string>
+    <string name="island_access_on">Разрешён</string>
+    <string name="island_access_off">Не разрешён</string>
+    <string name="island_access_hint">Разрешите HaloTV доступ к уведомлениям. Остров показывает состояние воспроизведения из выбранных приложений с поддержкой медиасессий.</string>
+    <string name="island_access_manual">В настройках телевизора найдите доступ к уведомлениям в разделе особого доступа. Если такого пункта нет, музыка останется скрытой.</string>
+    <string name="island_transfers">Фото и видео с телефона</string>
+    <string name="island_updates">Загрузка обновлений</string>
+    <string name="island_receiving_photos">Получение фото</string>
+    <string name="island_received_photos">Просмотр полученных фото</string>
+    <string name="island_receiving_video">Получение видео</string>
+    <string name="island_received_video">Просмотр полученных видео</string>
+    <string name="halo_download_in_background">При выходе загрузка продолжится. Подтвердите установку на телевизоре.</string>
+    <string name="island_downloading">Загрузка обновления</string>
+    <string name="island_update_ready">Просмотр загруженного обновления</string>
+    <string name="island_percent">%1$d%%</string>
+    <string name="island_position">Положение острова</string>
+    <string name="island_sources_selected">Выбрано приложений: %1$d</string>
+    <string name="island_sources_hint">Можно выбрать несколько приложений. Приоритет у играющей музыки.</string>
+    <string name="island_sources_done">Готово</string>
+    <string name="island_access_wait">Доступ есть · Ждём службу</string>
+    <string name="island_access_idle">Подключено · Нет музыки для управления</string>
+    <string name="island_access_missing">Раздел доступа к уведомлениям недоступен. Проверьте настройки ТВ.</string>
+</resources>

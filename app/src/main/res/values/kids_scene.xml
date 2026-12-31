@@ -1,0 +1,19 @@
+<resources>
+    <string name="scene_parent">Parent area</string>
+    <string name="scene_score">Correct %1$d  ·  Goal %2$d</string>
+    <string name="scene_single">Single choice</string>
+    <string name="scene_multi">Choose all that apply</string>
+    <string name="scene_answer">Correct answer: %1$s</string>
+    <string name="scene_yours">Your choice</string>
+    <string name="scene_right">Correct</string>
+    <string name="scene_win">Great job!</string>
+    <string name="scene_next">Next question</string>
+    <string name="scene_result">See results</string>
+    <string name="scene_continue">Continue watching</string>
+    <string name="scene_eyes">Rest your eyes</string>
+    <string name="scene_relax">Put the remote down, stretch and look into the distance.</string>
+    <string name="scene_wait">Time left in this break</string>
+    <string name="scene_soon">Time for a little eye break soon</string>
+    <string name="scene_pick">Choose an answer    OK   Select</string>
+    <string name="scene_count">Selected %1$d · Submit</string>
+</resources>

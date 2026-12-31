@@ -1,0 +1,11 @@
+<resources>
+    <string name="clock_material">文字质感</string>
+    <string name="clock_material_glass">玻璃</string>
+    <string name="clock_material_frosted">磨砂</string>
+    <string name="clock_glass_hint">数字边缘透亮，隐约透出壁纸</string>
+    <string name="clock_frosted_hint">字面柔和厚实，远看更清楚</string>
+    <string name="clock_finish_back">返回</string>
+    <string name="clock_finish_apply">确定</string>
+    <string name="clock_glass_compact">小字弱化高光，保留清晰度</string>
+    <string name="clock_glass_static">静态显示，轻透柔和</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="catalog_aerial">航拍</string>
+    <string name="catalog_video_rotation">我的视频 · 轮播</string>
+    <string name="catalog_delete_failed">删除失败，请重试</string>
+</resources>

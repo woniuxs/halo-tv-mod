@@ -1,0 +1,245 @@
+<resources>
+    <string name="v5_edit">Панельді өңдеу</string>
+    <string name="v5_done">Дайын</string>
+    <string name="v5_reset">Қалпына келтіру</string>
+    <string name="v5_cancel">Бас тарту</string>
+    <string name="v5_before">Алға</string>
+    <string name="v5_after">Артқа</string>
+    <string name="v5_hide">Жасыру</string>
+    <string name="v5_show">Қосу</string>
+
+
+
+    <string name="v5_shuffle">Тұсқағазды өзгерту</string>
+    <string name="v5_pin">Кірісті экранға қосу</string>
+    <string name="v5_unpin">Экраннан өшіру</string>
+    <string name="v5_port">Кірісті таңдау</string>
+
+
+    <string name="v5_failed">Музыка қолданбасы ашылмады.</string>
+    <string name="v5_replace">Іске қосу нысанын %1$s деп ауыстыру керек пе?</string>
+    <string name="v5_replace_yes">Ауыстыру</string>
+    <string name="v5_missing">Қолжетімсіз · %1$s</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <string name="ce_current">Таңдалған</string>
+
+    <string name="ce_change">Ауыстыру</string>
+
+
+
+    <string name="ce_hint">Ауыстыру үшін ОК, сақтау үшін «Дайын» түймесін басыңыз.</string>
+    <string name="ce_restore">Қалпына келтіру</string>
+
+
+
+
+
+
+
+
+    <string name="icon_shape">Белгіше пішіні</string>
+    <string name="icon_rectangle">Тіктөртбұрыш</string>
+    <string name="icon_square">Жұмыр бұрышты шаршы</string>
+    <string name="icon_circle">Шеңбер</string>
+    <string name="icon_shape_hint">Төменгі панель мен қолданбалар тізіміндегі белгішелердің пішінін өзгертеді. Өз суреттеріңіз сақталады.</string>
+    <string name="cx_appearance">@string/cx_display</string>
+    <string name="cx_sm_appearance">Жұмыс үстелі</string>
+    <string name="cx_help_appearance">@string/settings_summary_appearance</string>
+    <string name="cx_ink">Мәтін түсі</string>
+    <string name="cx_sm_ink">Мәтін түсі</string>
+    <string name="cx_help_ink">Түсті тұсқағазға сай автоматты түрде не қолмен таңдаңыз.</string>
+    <string name="cx_settingsvisibility">Баптау белгісін көрсету</string>
+    <string name="cx_sm_settingsvisibility">Көрсету</string>
+    <string name="cx_help_settingsvisibility">Белгішені көрсету, біртіндеп өшіру немесе жасыру.</string>
+    <string name="cx_shortcuts">Жылдам әрекеттер</string>
+    <string name="cx_sm_shortcuts">Әрекеттер</string>
+    <string name="cx_help_shortcuts">Баптау белгісі жанындағы әрекеттерді таңдаңыз.</string>
+    <string name="cx_profile">Профиль</string>
+    <string name="cx_sm_profile">Профиль</string>
+    <string name="cx_help_profile">Аватар мен сәлемдесуді телефоннан өзгертіңіз.</string>
+    <string name="cx_avatar">Аватарды көрсету</string>
+    <string name="cx_help_avatar">Басты экранда аватарды көрсету немесе жасыру.</string>
+    <string name="cx_greeting">Сәлемдесу</string>
+    <string name="cx_sm_greeting">Сәлемдесу</string>
+    <string name="cx_help_greeting">Сәлемдесуді көрсету немесе жасыру.</string>
+    <string name="cx_apps">Қолданбалар мен док</string>
+    <string name="cx_sm_apps">Қолданбалар</string>
+    <string name="cx_help_apps">Қолданбалар мен док көрінісін баптаңыз.</string>
+    <string name="cx_layout">Орналасу</string>
+    <string name="cx_help_layout">Бір қатар, алдын ала қарау немесе екі қатар.</string>
+
+
+
+    <string name="cx_columns">Қатардағы қолданбалар</string>
+    <string name="cx_sm_columns">Бір қатарда</string>
+    <string name="cx_help_columns">4–8 қолданба таңдаңыз. Док ұзындығы өзгермейді.</string>
+    <string name="cx_plate">Док стилі</string>
+    <string name="cx_help_plate">Док фонын таңдаңыз. Нұсқаға байланысты түрлері өзгереді.</string>
+    <string name="cx_wave">Док толқыны</string>
+    <string name="cx_help_wave">Белгішені таңдағанда толқын 3 секундқа көрінеді.</string>
+    <string name="cx_size">Белгіше өлшемі</string>
+    <string name="cx_sm_size">Өлшем</string>
+    <string name="cx_help_size">Док биіктігі белгіше өлшеміне сай өзгереді, ұзындығы тұрақты.</string>
+    <string name="cx_info">@string/settings_category_clock</string>
+    <string name="cx_sm_info">Ақпарат</string>
+    <string name="cx_help_info">Уақытты, күнді және ауа райын баптаңыз.</string>
+    <string name="cx_clockposition">Сағат орны</string>
+    <string name="cx_help_clockposition">Сағатты сол жақта, ортада не күй жолағында көрсету.</string>
+    <string name="cx_clock_size">Сағат өлшемі</string>
+    <string name="cx_help_clock_size">Сағат, күн және ауа райы мәтінінің өлшемін таңдаңыз.</string>
+    <string name="cx_weight">Қаріп қалыңдығы</string>
+    <string name="cx_sm_weight">Қаріп</string>
+    <string name="cx_help_weight">Сағат, күн және ауа райы қарпінің қалыңдығын өзгертіңіз.</string>
+    <string name="cx_hours">Уақыт пішімі</string>
+    <string name="cx_help_hours">Жүйелік, 12 немесе 24 сағаттық пішім.</string>
+    <string name="cx_time">Уақыт</string>
+    <string name="cx_help_time">Ағымдағы уақытты көрсету.</string>
+    <string name="cx_date">Күн</string>
+    <string name="cx_help_date">Күн мен апта күнін көрсету.</string>
+    <string name="cx_lunar">Ай күнтізбесі</string>
+    <string name="cx_help_lunar">Ай күнтізбесі бойынша күнді қатар көрсету.</string>
+    <string name="cx_weather">Ауа райы</string>
+    <string name="cx_help_weather">Ауа райының көрсетілу түрін таңдаңыз.</string>
+    <string name="cx_city">Қала</string>
+    <string name="cx_help_city">Қаланы өзгерту үшін кодты телефонмен сканерлеңіз.</string>
+    <string name="cx_capacity">Жад пен сақтау орны</string>
+    <string name="cx_sm_capacity">Жад</string>
+    <string name="cx_help_capacity">Толық көріністе бос сақтау орны да көрсетіледі.</string>
+    <string name="cx_speed">Желі жылдамдығы</string>
+    <string name="cx_help_speed">Деректерді жүктеу және жіберу жылдамдығы.</string>
+    <string name="cx_island">Музыка аралшасы</string>
+    <string name="cx_sm_island">Музыка</string>
+    <string name="cx_help_island">Ойнатқышты ашу үшін басыңыз, басқару үшін басып тұрыңыз.</string>
+
+
+
+    <string name="cx_source">Музыка көзі</string>
+    <string name="cx_help_source">Ойнатқышты автоматты анықтау не қолданбаны таңдау.</string>
+    <string name="cx_playing">Ән ақпараты</string>
+    <string name="cx_help_playing">Фонда ойнаған музыка туралы ақпаратты көрсету.</string>
+    <string name="cx_savertype">Экрансақтағыш түрі</string>
+    <string name="cx_help_savertype">Қолжетімді экрансақтағышты таңдаңыз.</string>
+    <string name="cx_delay">Іске қосу кідірісі</string>
+    <string name="cx_sm_delay">Кідіріс</string>
+    <string name="cx_help_delay">Әрекетсіз кезде экрансақтағышты қосу уақытын таңдаңыз.</string>
+    <string name="cx_saver">Бейне дыбысы</string>
+    <string name="cx_sm_saver">Дыбыс</string>
+    <string name="cx_help_saver">Қолдау көрсетілетін бейне экрансақтағышта дыбысты қосу.</string>
+    <string name="cx_savertime">Экрансақтағыш сағаты</string>
+    <string name="cx_sm_savertime">Сағат</string>
+    <string name="cx_help_savertime">Үйлесімді экрансақтағыштарда сағатты көрсету.</string>
+    <string name="cx_back">«Артқа» түймесі</string>
+    <string name="cx_sm_back">Артқа</string>
+    <string name="cx_help_back">Бірінші қатарда «Артқа» түймесімен экрансақтағышты қосу.</string>
+    <string name="cx_playback">Ойнатуды таңдау</string>
+    <string name="cx_sm_playback">Таңдау</string>
+    <string name="cx_help_playback">Барлығын немесе тек таңдалғанын көрсету.</string>
+    <string name="cx_interval">Көрсету ұзақтығы</string>
+    <string name="cx_sm_interval">Аралық</string>
+    <string name="cx_help_interval">Әр слайдты көрсету ұзақтығын орнатыңыз.</string>
+    <string name="cx_flip">Аударма сағат</string>
+    <string name="cx_sm_flip">Сағат</string>
+    <string name="cx_help_flip">Фонды, уақыт пішімін, жарықтықты және секундтарды реттеңіз.</string>
+    <string name="cx_remote">Пульт</string>
+    <string name="cx_sm_remote">Пульт</string>
+    <string name="cx_help_remote">Пульттің әрекеті мен өнімділігін баптаңыз.</string>
+    <string name="cx_focus">Бөлектеу</string>
+    <string name="cx_help_focus">Қолданбаны бөлектеу әсерін таңдаңыз.</string>
+    <string name="cx_sounds">Түйме дыбыстары</string>
+    <string name="cx_help_sounds">Түйме дыбысын таңдаңыз немесе өшіріңіз.</string>
+    <string name="cx_effects">Өнімділік</string>
+    <string name="cx_help_effects">Бірқалыпты жұмыс пен әсерлер арасындағы теңгерімді таңдаңыз.</string>
+    <string name="cx_names">Қолданба атаулары</string>
+    <string name="cx_sm_names">Атаулар</string>
+    <string name="cx_help_names">Қолданба атауларының көрсетілуін таңдаңыз.</string>
+    <string name="cx_hidden">Жасырын қолданбалар</string>
+    <string name="cx_sm_hidden">Жасырын</string>
+    <string name="cx_help_hidden">Жасырын қолданбаларды көру және қайтару.</string>
+    <string name="cx_lock">Орналасуды бекіту</string>
+    <string name="cx_sm_lock">Бекіту</string>
+    <string name="cx_help_lock">Қолданбаларды жылжытудан, жасырудан және жоюдан қорғаңыз.</string>
+    <string name="cx_inputpin">Кіріс таңбашасы</string>
+    <string name="cx_sm_inputpin">Кіріс</string>
+    <string name="cx_help_inputpin">Теледидар кірісінің таңбашасын қосыңыз.</string>
+    <string name="cx_parent">Ата-ана PIN коды</string>
+    <string name="cx_help_parent">Ата-ана PIN кодын баптаңыз.</string>
+    <string name="cx_kids">Балалар режимі</string>
+    <string name="cx_sm_kids">Балалар</string>
+    <string name="cx_help_kids">Көру уақытын, тапсырмаларды және қолданбаларды баптаңыз.</string>
+    <string name="cx_elders">Үлкендер режимі</string>
+    <string name="cx_sm_elders">Үлкендер</string>
+    <string name="cx_help_elders">Үлкендерге қолжетімді қолданбаларды таңдаңыз.</string>
+    <string name="cx_local">Жергілікті фото</string>
+    <string name="cx_help_local">Теледидарға жүктелген тұсқағаздарды басқару.</string>
+    <string name="cx_online">Онлайн фото</string>
+    <string name="cx_help_online">Онлайн тұсқағаздар мен санаттарды көру.</string>
+    <string name="cx_about">HaloTV туралы</string>
+    <string name="cx_sm_about">HaloTV</string>
+    <string name="cx_help_about">Бағдарлама және пайдалану шарттары туралы ақпарат.</string>
+    <string name="cx_diagnostic">Диагностика</string>
+    <string name="cx_help_diagnostic">Жергілікті диагностика журналын қосу немесе тазарту.</string>
+    <string name="cx_group_0">Басты</string>
+    <string name="cx_group_1">Док</string>
+    <string name="cx_group_2">Сағат</string>
+    <string name="cx_group_3">Күй</string>
+    <string name="cx_group_4">Экран</string>
+    <string name="cx_group_5">Түйме</string>
+    <string name="cx_group_6">Басқа</string>
+    <string name="cx_count">Таңбашалар: %1$d</string>
+    <string name="cx_family">Отбасы</string>
+
+    <string name="cx_arrange">Орналасу</string>
+    <string name="cx_dock">Док</string>
+    <string name="cx_manage">Қолданбаларды басқару</string>
+    <string name="cx_clock_tab">Сағат пен күн</string>
+    <string name="cx_weather_tab">Ауа райы</string>
+    <string name="cx_personal">Профиль</string>
+    <string name="cx_display">Жұмыс үстелі баптаулары</string>
+    <string name="cx_remote_tab">Пульт</string>
+    <string name="cx_phone">Телефон</string>
+
+    <string name="cx_version">Қолдау</string>
+    <string name="cx_credits">Алғыс</string>
+    <string name="cx_music">Музыка</string>
+
+
+
+
+
+    <string name="cx_saver_notice">Кейбір параметрлер экрансақтағыш түріне байланысты.</string>
+    <string name="cx_lock_notice">Бекітілген элементті жылжытуға, жасыруға немесе ауыстыруға болмайды.</string>
+
+    <string name="cx_choose_music">Алдымен музыка аралшасын және ән ақпаратын қосыңыз.</string>
+    <string name="cx_header">HaloTV баптаулары</string>
+    <string name="cx_tip">Бағыттау түймелерімен таңдаңыз, өзгерту үшін OK басыңыз.</string>
+
+
+    <string name="island_command_refused">Ойнатқыш пәрменді қабылдамады. Музыка қолданбасын ашыңыз.</string>
+    <string name="look_date">Күн</string>
+    <string name="look_both">Күн мен ай күнтізбесі</string>
+    <string name="look_dark">Қою</string>
+    <string name="look_white">Ашық</string>
+    <string name="look_diagnostics">Диагностика</string>
+    <string name="look_desktop">Экрандағыдай</string>
+    <string name="look_photos">Фотолар</string>
+    <string name="look_movies">Бейне</string>
+    <string name="look_source">Дереккөз</string>
+    <string name="look_smart">Бейімделгіш</string>
+    <string name="look_video">Автоматты ойнату</string>
+    <string name="look_video_hint">Жылдам ауысқанда кідіріп, кейін жалғасады.</string>
+    <string name="look_profile">Профиль</string>
+    <string name="look_system">Жүйе және қолдау</string>
+    <string name="look_remote">Пульт және әсерлер</string>
+</resources>

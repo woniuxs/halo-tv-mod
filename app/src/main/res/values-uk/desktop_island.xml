@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_title">Острів на головному екрані</string>
+    <string name="island_enabled">Увімкнути острів</string>
+    <string name="island_cost">Слідує за годинником і показує музику й перебіг завдань. Вимкніть для економії пам’яті.</string>
+    <string name="island_playback_hint">Під час використання острова вимкніть звук відеошпалер. Якщо музика зупиняється на головному екрані, увімкніть фонове відтворення в музичному застосунку й перевірте тут джерела музики.</string>
+    <string name="island_music">Музика у фоні</string>
+    <string name="island_source">Музичний застосунок</string>
+    <string name="island_no_source">Автовизначення</string>
+    <string name="island_empty_sources">Немає доступних застосунків.</string>
+    <string name="island_access">Доступ до сповіщень</string>
+    <string name="island_access_on">Дозволено</string>
+    <string name="island_access_off">Не дозволено</string>
+    <string name="island_access_hint">Дозвольте HaloTV доступ до сповіщень. Острів показує стан відтворення з вибраних застосунків із підтримкою медіасеансів.</string>
+    <string name="island_access_manual">У налаштуваннях телевізора знайдіть доступ до сповіщень у розділі спеціального доступу. Якщо такого пункту немає, музика залишиться прихованою.</string>
+    <string name="island_transfers">Фото й відео з телефона</string>
+    <string name="island_updates">Завантаження оновлень</string>
+    <string name="island_receiving_photos">Отримання фото</string>
+    <string name="island_received_photos">Переглянути отримані фото</string>
+    <string name="island_receiving_video">Отримання відео</string>
+    <string name="island_received_video">Переглянути отримані відео</string>
+    <string name="halo_download_in_background">Після повернення завантаження продовжиться. Підтвердьте встановлення на телевізорі.</string>
+    <string name="island_downloading">Завантаження оновлення</string>
+    <string name="island_update_ready">Переглянути завантажене оновлення</string>
+    <string name="island_percent">%1$d%%</string>
+    <string name="island_position">Положення острова</string>
+    <string name="island_sources_selected">Вибрано застосунків: %1$d</string>
+    <string name="island_sources_hint">Можна вибрати кілька застосунків. Пріоритет має музика, що відтворюється.</string>
+    <string name="island_sources_done">Готово</string>
+    <string name="island_access_wait">Доступ надано · Очікуємо службу</string>
+    <string name="island_access_idle">Підключено · Немає доступної музики</string>
+    <string name="island_access_missing">Доступ до сповіщень недоступний. Перевірте налаштування ТВ.</string>
+</resources>

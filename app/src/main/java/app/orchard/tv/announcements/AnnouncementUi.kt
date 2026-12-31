@@ -1,0 +1,117 @@
+package app.orchard.tv.announcements
+
+import android.view.KeyEvent
+import androidx.compose.foundation.focusable
+import androidx.compose.foundation.border
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import app.orchard.tv.R
+import app.orchard.tv.ui.components.settingsBackground
+import app.orchard.tv.ui.components.liquidGlass
+import app.orchard.tv.ui.home.MenuRow
+import app.orchard.tv.ui.theme.Glyph
+import app.orchard.tv.ui.theme.Type
+import app.orchard.tv.ui.theme.HaloText as BasicText
+
+/** An offline reader: remote notices are plain text, never an external-browser requirement. */
+@Composable
+internal fun AnnouncementReader(n: RemoteAnnouncement, onLater: () -> Unit, onAcknowledge: () -> Unit, settingsPage: Boolean = false) {
+    val bodyFocus = remember { FocusRequester() }
+    val actionsFocus = remember { FocusRequester() }
+    val scroll = rememberScrollState()
+    var expanded by remember { mutableStateOf(false) }
+    var bodyFocused by remember { mutableStateOf(false) }
+    var viewport by remember { mutableIntStateOf(1) }
+    // Track the complete navigation press so reaching the end on key-down cannot leak key-up.
+    var heldKey by remember { mutableIntStateOf(KeyEvent.KEYCODE_UNKNOWN) }
+    val percent = if (scroll.maxValue == 0) 100 else (scroll.value.toLong() * 100 / scroll.maxValue).toInt()
+    val ink = if (settingsPage) Color(0xFF152342) else Color.White
+    androidx.compose.runtime.CompositionLocalProvider(app.orchard.tv.ui.home.LocalLightMenu provides settingsPage) {
+    Column(Modifier.width(if (expanded) 900.dp else if (settingsPage) 852.dp else 760.dp).height(if (expanded) 488.dp else 448.dp)
+        .then(if (settingsPage) Modifier.background(Color(0xFFF1F4FF), RoundedCornerShape(39.dp)) else Modifier.liquidGlass(24.dp, translucent = true)).padding(22.dp)
+        .onPreviewKeyEvent { event ->
+            val e = event.nativeKeyEvent
+            if (!bodyFocused && e.keyCode == KeyEvent.KEYCODE_DPAD_UP) {
+                if (e.action == KeyEvent.ACTION_DOWN) bodyFocus.requestFocus()
+                true
+            } else false
+        }) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            BasicText(stringResource(R.string.halo_ann_entry), style = Type.Callout.copy(color = ink))
+            BasicText(stringResource(R.string.halo_ann_progress, percent), style = Type.Callout.copy(color = ink),
+                modifier = Modifier.testTag("announcement-progress"))
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            if (settingsPage) app.orchard.tv.ui.wallpaper.SettingsHeaderLogo(42.dp, 12.dp)
+            BasicText(n.title, style = Type.LargeTitle.copy(color = ink), maxLines = 2, overflow = TextOverflow.Ellipsis)
+        }
+        Spacer(Modifier.height(8.dp))
+        BasicText(stringResource(R.string.halo_ann_read_hint), style = Type.Callout.copy(color = ink))
+        Spacer(Modifier.height(10.dp))
+        Column(Modifier.fillMaxWidth().weight(1f).testTag("announcement-body")
+            .clip(RoundedCornerShape(14.dp))
+            .background(if (settingsPage) Color.White else Color.White.copy(alpha = 0.06f))
+            .border(if (bodyFocused) 2.dp else 1.dp,
+                if (settingsPage) Color(0xff2767c6).copy(alpha = if (bodyFocused) .85f else .12f) else Color.White.copy(alpha = if (bodyFocused) 0.85f else 0.18f), RoundedCornerShape(14.dp))
+            .onSizeChanged { viewport = it.height }
+            .focusRequester(bodyFocus).onFocusChanged { bodyFocused = it.isFocused }
+            .onPreviewKeyEvent { event ->
+                val e = event.nativeKeyEvent
+                val direction = when (e.keyCode) {
+                    KeyEvent.KEYCODE_DPAD_DOWN, KeyEvent.KEYCODE_PAGE_DOWN -> 1
+                    KeyEvent.KEYCODE_DPAD_UP, KeyEvent.KEYCODE_PAGE_UP -> -1
+                    else -> 0
+                }
+                if (e.action == KeyEvent.ACTION_UP && e.keyCode == heldKey) {
+                    heldKey = KeyEvent.KEYCODE_UNKNOWN
+                    true
+                } else if (e.action == KeyEvent.ACTION_DOWN && direction != 0) {
+                    heldKey = e.keyCode
+                    val canScroll = if (direction > 0) scroll.value < scroll.maxValue else scroll.value > 0
+                    if (canScroll) {
+                        // Keep overlap for screenshots and avoid an animation/job queue on held keys.
+                        scroll.dispatchRawDelta(direction * viewport * 0.75f)
+                    } else if (direction > 0 && e.repeatCount == 0) {
+                        actionsFocus.requestFocus()
+                    }
+                    true
+                } else if (e.keyCode == KeyEvent.KEYCODE_DPAD_RIGHT) {
+                    if (e.action == KeyEvent.ACTION_DOWN) { heldKey = e.keyCode; actionsFocus.requestFocus() }
+                    true
+                } else false
+            }.focusable().verticalScroll(scroll).padding(14.dp)) {
+            BasicText(n.body, style = Type.Body.copy(color = ink), modifier = Modifier.testTag("announcement-text"))
+        }
+        Spacer(Modifier.height(10.dp))
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Box(Modifier.weight(1f)) {
+                MenuRow(Glyph.Info, stringResource(if (expanded) R.string.halo_ann_compact else R.string.halo_ann_fullscreen),
+                    focusRequester = actionsFocus, onClick = { expanded = !expanded })
+            }
+            Box(Modifier.weight(1f)) { MenuRow(Glyph.Calendar, stringResource(R.string.halo_ann_later), onClick = onLater) }
+            Box(Modifier.weight(1f)) { MenuRow(Glyph.Check, stringResource(R.string.halo_ann_ack), onClick = onAcknowledge) }
+        }
+    }
+    }
+    LaunchedEffect(n.key, expanded) {
+        withFrameNanos { }
+        bodyFocus.requestFocus()
+    }
+}

@@ -1,0 +1,245 @@
+<resources>
+    <string name="v5_edit">Edit controls</string>
+    <string name="v5_done">Done</string>
+    <string name="v5_reset">Reset layout</string>
+    <string name="v5_cancel">Cancel</string>
+    <string name="v5_before">Earlier</string>
+    <string name="v5_after">Later</string>
+    <string name="v5_hide">Hide</string>
+    <string name="v5_show">Add</string>
+
+
+
+    <string name="v5_shuffle">Change wallpaper</string>
+    <string name="v5_pin">Add input to Home</string>
+    <string name="v5_unpin">Remove from Home</string>
+    <string name="v5_port">Choose input</string>
+
+
+    <string name="v5_failed">Music app unavailable. Try playing again.</string>
+    <string name="v5_replace">Replace the current startup target with %1$s?</string>
+    <string name="v5_replace_yes">Replace</string>
+    <string name="v5_missing">Unavailable · %1$s</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <string name="ce_current">Selected control</string>
+
+    <string name="ce_change">Replace with</string>
+
+
+
+    <string name="ce_hint">Press OK to replace, then Done to save.</string>
+    <string name="ce_restore">Restore control</string>
+
+
+
+
+
+
+
+
+    <string name="cx_appearance">@string/cx_display</string>
+    <string name="cx_sm_appearance">Desktop</string>
+    <string name="cx_help_appearance">@string/settings_summary_appearance</string>
+    <string name="cx_ink">Text colour</string>
+    <string name="cx_sm_ink">Text colour</string>
+    <string name="cx_help_ink">Text colour</string>
+    <string name="cx_settingsvisibility">Settings visibility</string>
+    <string name="cx_sm_settingsvisibility">Settings visibility</string>
+    <string name="cx_help_settingsvisibility">Settings visibility</string>
+    <string name="cx_shortcuts">Shortcuts</string>
+    <string name="cx_sm_shortcuts">Shortcuts</string>
+    <string name="cx_help_shortcuts">Shortcuts</string>
+    <string name="cx_profile">Profile</string>
+    <string name="cx_sm_profile">Profile</string>
+    <string name="cx_help_profile">Profile</string>
+    <string name="cx_avatar">Show avatar</string>
+    <string name="cx_help_avatar">Show avatar</string>
+    <string name="cx_greeting">Greeting</string>
+    <string name="cx_sm_greeting">Greeting</string>
+    <string name="cx_help_greeting">Greeting</string>
+    <string name="cx_apps">Apps and Dock</string>
+    <string name="cx_sm_apps">Apps and Dock</string>
+    <string name="cx_help_apps">Apps and Dock</string>
+    <string name="cx_layout">Layout</string>
+    <string name="cx_help_layout">Choose one row, a preview or two rows.</string>
+
+
+
+    <string name="cx_columns">Apps per row</string>
+    <string name="cx_sm_columns">Apps per row</string>
+    <string name="cx_help_columns">Apps per row</string>
+    <string name="cx_plate">Dock style</string>
+    <string name="cx_help_plate">Dock style</string>
+    <string name="cx_wave">Dock wave</string>
+    <string name="cx_help_wave">Dock wave</string>
+    <string name="cx_size">Icon size</string>
+    <string name="cx_sm_size">Icon size</string>
+    <string name="cx_help_size">Resize app icons. The Dock keeps its length and adjusts its height.</string>
+    <string name="cx_info">@string/settings_category_clock</string>
+    <string name="cx_sm_info">Time and weather</string>
+    <string name="cx_help_info">Clock and weather</string>
+    <string name="cx_clockposition">Clock position</string>
+    <string name="cx_help_clockposition">Show the clock on the left, in the center, or in the status bar.</string>
+    <string name="cx_clock_size">Clock size</string>
+    <string name="cx_help_clock_size">Clock size</string>
+    <string name="cx_weight">Text weight</string>
+    <string name="cx_sm_weight">Text weight</string>
+    <string name="cx_help_weight">Text weight</string>
+    <string name="cx_hours">Time format</string>
+    <string name="cx_help_hours">Time format</string>
+    <string name="cx_time">Time</string>
+    <string name="cx_help_time">Time</string>
+    <string name="cx_date">Date</string>
+    <string name="cx_help_date">Date</string>
+    <string name="cx_lunar">Lunar date</string>
+    <string name="cx_help_lunar">Lunar date</string>
+    <string name="cx_weather">Weather</string>
+    <string name="cx_help_weather">Weather</string>
+    <string name="cx_city">City</string>
+    <string name="cx_help_city">City</string>
+    <string name="cx_capacity">Memory and space</string>
+    <string name="cx_sm_capacity">Memory and space</string>
+    <string name="cx_help_capacity">Memory and space</string>
+    <string name="cx_speed">Network speed</string>
+    <string name="cx_help_speed">Network speed</string>
+    <string name="cx_island">Music island</string>
+    <string name="cx_sm_island">Music island</string>
+    <string name="cx_help_island">Music island</string>
+
+
+
+    <string name="cx_source">Music source</string>
+    <string name="cx_help_source">Music source</string>
+    <string name="cx_playing">Playback info</string>
+    <string name="cx_help_playing">Playback info</string>
+    <string name="cx_savertype">Screen saver</string>
+    <string name="cx_help_savertype">Screen saver</string>
+    <string name="cx_delay">Idle delay</string>
+    <string name="cx_sm_delay">Idle delay</string>
+    <string name="cx_help_delay">Idle delay</string>
+    <string name="cx_saver">Video sound</string>
+    <string name="cx_sm_saver">Video sound</string>
+    <string name="cx_help_saver">Video sound</string>
+    <string name="cx_savertime">Saver clock</string>
+    <string name="cx_sm_savertime">Saver clock</string>
+    <string name="cx_help_savertime">Saver clock</string>
+    <string name="cx_back">Back key</string>
+    <string name="cx_sm_back">Back key</string>
+    <string name="cx_help_back">Back key</string>
+    <string name="cx_playback">Play selection</string>
+    <string name="cx_sm_playback">Play selection</string>
+    <string name="cx_help_playback">Play selection</string>
+    <string name="cx_interval">Slide duration</string>
+    <string name="cx_sm_interval">Slide duration</string>
+    <string name="cx_help_interval">Slide duration</string>
+    <string name="cx_flip">Flip clock</string>
+    <string name="cx_sm_flip">Flip clock</string>
+    <string name="cx_help_flip">Set the background, time format, dimming and seconds.</string>
+    <string name="cx_remote">Remote</string>
+    <string name="cx_sm_remote">Remote</string>
+    <string name="cx_help_remote">Remote</string>
+    <string name="cx_focus">Highlight</string>
+    <string name="cx_help_focus">Highlight</string>
+    <string name="cx_sounds">Button sounds</string>
+    <string name="cx_help_sounds">Button sounds</string>
+    <string name="cx_effects">Performance</string>
+    <string name="cx_help_effects">Performance</string>
+    <string name="cx_names">App names</string>
+    <string name="cx_sm_names">App names</string>
+    <string name="cx_help_names">App names</string>
+    <string name="cx_hidden">Hidden apps</string>
+    <string name="cx_sm_hidden">Hidden apps</string>
+    <string name="cx_help_hidden">Hidden apps</string>
+    <string name="cx_lock">Layout lock</string>
+    <string name="cx_sm_lock">Layout lock</string>
+    <string name="cx_help_lock">Layout lock</string>
+    <string name="cx_inputpin">Input shortcut</string>
+    <string name="cx_sm_inputpin">Input shortcut</string>
+    <string name="cx_help_inputpin">Input shortcut</string>
+    <string name="cx_parent">Parental PIN</string>
+    <string name="cx_help_parent">Parental PIN</string>
+    <string name="cx_kids">Kids mode</string>
+    <string name="cx_sm_kids">Kids mode</string>
+    <string name="cx_help_kids">Kids mode</string>
+    <string name="cx_elders">Elder mode</string>
+    <string name="cx_sm_elders">Elder mode</string>
+    <string name="cx_help_elders">Elder mode</string>
+    <string name="cx_local">Local photos</string>
+    <string name="cx_help_local">Local photos</string>
+    <string name="cx_online">Online photos</string>
+    <string name="cx_help_online">Online photos</string>
+    <string name="cx_about">About HaloTV</string>
+    <string name="cx_sm_about">About HaloTV</string>
+    <string name="cx_help_about">About HaloTV</string>
+    <string name="cx_diagnostic">Diagnostics</string>
+    <string name="cx_help_diagnostic">Diagnostics</string>
+    <string name="cx_group_0">Home</string>
+    <string name="cx_group_1">Dock</string>
+    <string name="cx_group_2">Clock</string>
+    <string name="cx_group_3">Status</string>
+    <string name="cx_group_4">Saver</string>
+    <string name="cx_group_5">Keys</string>
+    <string name="cx_group_6">More</string>
+    <string name="cx_count">%1$d shortcuts</string>
+    <string name="cx_family">Family</string>
+
+    <string name="cx_arrange">Layout</string>
+    <string name="cx_dock">Dock</string>
+    <string name="cx_manage">Manage apps</string>
+    <string name="cx_clock_tab">Clock and date</string>
+    <string name="cx_weather_tab">Weather</string>
+    <string name="cx_personal">Profile</string>
+    <string name="cx_display">Desktop settings</string>
+    <string name="cx_remote_tab">Remote</string>
+    <string name="cx_phone">Phone</string>
+
+    <string name="cx_version">Support</string>
+    <string name="cx_credits">Credits</string>
+    <string name="cx_music">Music</string>
+
+
+
+
+
+    <string name="cx_saver_notice">Some options require a matching screen saver.</string>
+    <string name="cx_lock_notice">Fixed items cannot be moved, hidden or replaced.</string>
+
+    <string name="cx_choose_music">Enable the music island and playback information first.</string>
+    <string name="cx_header">HaloTV settings</string>
+    <string name="cx_tip">Use the arrows to navigate and OK to change an option.</string>
+
+
+    <string name="icon_shape">App icon shape</string>
+    <string name="icon_rectangle">Rectangle</string>
+    <string name="icon_square">Rounded square</string>
+    <string name="icon_circle">Circle</string>
+    <string name="icon_shape_hint">Change icons in the Dock and app grid without replacing custom images.</string>
+    <string name="island_command_refused">This player did not accept the command. Open the music app to control playback.</string>
+    <string name="look_date">Date</string>
+    <string name="look_both">Date and lunar date</string>
+    <string name="look_dark">Dark</string>
+    <string name="look_white">Light</string>
+    <string name="look_diagnostics">Advanced diagnostics</string>
+    <string name="look_desktop">Follow desktop</string>
+    <string name="look_photos">Photos</string>
+    <string name="look_movies">Videos</string>
+    <string name="look_source">Source</string>
+    <string name="look_smart">Adaptive</string>
+    <string name="look_video">Adaptive playback</string>
+    <string name="look_video_hint">Pause during rapid navigation and resume when focus settles.</string>
+    <string name="look_profile">Profile</string>
+    <string name="look_system">System and support</string>
+    <string name="look_remote">Remote and motion</string>
+</resources>

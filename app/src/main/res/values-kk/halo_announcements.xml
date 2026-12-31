@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_ann_entry">Хабарландырулар</string>
+    <string name="halo_ann_later">Ертең еске салу</string>
+    <string name="halo_ann_ack">Түсінікті</string>
+    <string name="halo_ann_fullscreen">Толық экранда оқу</string>
+    <string name="halo_ann_compact">Ықшам көрініс</string>
+    <string name="halo_ann_read_hint">↑↓ Бетті ауыстыру · → Батырмалар · Экранды суретке түсіріңіз</string>
+    <string name="halo_ann_progress">Оқу барысы: %1$d%%</string>
+    <string name="halo_update_compatible">Жүйе арқылы орнату</string>
+    <string name="halo_update_compatible_hint">Файл жүктелді, бірақ орнату ашылмады ма? Қайта жүктемей жүйелік орнатқышты қолданыңыз. Теледидарда растаңыз.</string>
+    <string name="holiday_gifts">Сыйлықтар</string>
+    <string name="holiday_toggle">Құттықтаулар алу</string>
+    <string name="holiday_heading">Мерекелік тосынсый</string>
+    <string name="holiday_intro">Автор кей мерекеде бейнеқұттықтау жібереді. Жарнама не маркетинг болмайды.</string>
+    <string name="holiday_how">Бір бейне алдын ала жүктеледі. Мереке кезінде басты экранның жоғарғы оң жағындағы сыйлықты таңдаңыз. Бейне толық үш рет көрілгенде не мереке аяқталғанда жойылады. Ерте шығу есептелмейді.</string>
+    <string name="holiday_privacy">Қаралым саны тек теледидарда сақталады. Жеке деректер жіберілмейді. Өшіргенде сыйлық пен кэш жойылып, жаңа құттықтау келмейді. HaloTV ашық коды GitHub сайтында.</string>
+    <string name="holiday_unavailable">Бейне қолжетімсіз. Кейінірек қайталаңыз.</string>
+</resources>

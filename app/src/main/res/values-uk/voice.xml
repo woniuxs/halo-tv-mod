@@ -1,0 +1,18 @@
+<resources>
+    <string name="voice_title">Голос лисеняти</string>
+    <string name="voice_brief">Китайською · Два молодших рівні</string>
+    <string name="voice_on">Підказки та читання · Увімк.</string>
+    <string name="voice_off">Підказки та читання · Вимк.</string>
+    <string name="voice_busy">Обробка пакета…</string>
+    <string name="voice_remove_hint">Видалити пакет? Вбудовані підказки залишаться.</string>
+    <string name="voice_get_hint">Лише для вбудованих запитань «%1$s». Виберіть цей вік у дитячому режимі. Після завантаження можна слухати без мережі. Натисніть «Меню» для повтору.</string>
+    <string name="voice_remove">Видалити</string>
+    <string name="voice_get">Завантажити</string>
+    <string name="voice_error">Перевірте мережу та вільне місце.</string>
+    <string name="voice_removed">Пакет видалено</string>
+    <string name="voice_ready">Пакет установлено. Увімкніть читання.</string>
+    <string name="voice_missing">Завантажте пакет «%1$s» у розділі «Голос лисеняти». Можна відповідати без звуку.</string>
+    <string name="voice_failed">Помилка звуку. Завантажте пакет «%1$s» ще раз.</string>
+    <string name="voice_preview">Прослухати приклад</string>
+    <string name="voice_confirm_remove">Видалити голосовий пакет «%1$s»?</string>
+</resources>

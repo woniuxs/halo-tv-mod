@@ -918,8 +918,8 @@ private fun HomeSceneState.RenderHome(
         // drawn cuts no hole in the window, so the paused film showed as the window's black
         // (Xiaomi MiTV-MFTR0, the aerial wallpaper under Control Center).
         val filmMoves = vm.filmFront && !vm.screenOff && (overlay == Overlay.None || controlOverlay ||
-            overlay is Overlay.AppMenu || overlay is Overlay.Pin) && !vm.screensaverVisible && !pastShelf &&
-            !inGrid && moving == null
+            overlay is Overlay.AppMenu || overlay is Overlay.Pin) && !vm.screensaverVisible &&
+            (AerialSettings.gridFrostClear || (!pastShelf && !inGrid)) && moving == null
         val sourceInput = if (Wallpapers.followsTile(wallpaper)) null else Wallpapers.sourceInput
         // Nothing over Home blurs it: a paused film stays (why: at LiveWallpaper below).
         val filmStandsIn = overlay == Overlay.None || controlOverlay || overlay is Overlay.Wallpaper ||
@@ -957,7 +957,7 @@ private fun HomeSceneState.RenderHome(
                     }
                 },
                 playing = vm.resumed && !vm.screenOff && (!vm.screensaverVisible || nativeResume) &&
-                    overlay == Overlay.None && !inGrid && atTop && moving == null,
+                    overlay == Overlay.None && (AerialSettings.gridFrostClear || (!inGrid && atTop)) && moving == null,
             )
             wallpaper == Wallpapers.LIVE -> LiveWallpaper(
                 behindApp = !vm.filmFront && !vm.wallpaperTransientPause && !vm.screensaverVisible && !vm.screenOff,

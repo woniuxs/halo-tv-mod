@@ -1,72 +1,107 @@
-# HaloTV 6.0 · Release
+<div align="center">
 
-HaloTV is a derivative of [Aerial](https://github.com/pengchujin/aerial-tv), not an official upstream release. Original copyright and MIT license are retained; see LICENSE-MIT.txt and NOTICE.md.
+# HaloTV 6.0 · 标准版修改版
 
-Standard and Guard are build 498 (`app.halotv.launcher`), and Lite is build 329 (`app.halotv.launcher.lite`). The app list uses Android launcher entries and the existing verified device shortcuts. The broader firmware activity scan has been removed. Home and folders display tiles from the current scan while keeping the user's saved arrangement.
+**为客厅大屏而生的电视桌面 · Liquid Glass 玻璃美学 · 轻量流畅**
 
-Standard and Guard offer Glass (default) and Frosted for the home clock and weather. Open the clock and date tab of Time & Weather. Use Left and Right to preview the finish on Home, OK to save and Back to cancel. Glass uses a single native text fill without a raster outline. Lite keeps its existing typography.
+[![Release](https://img.shields.io/github/v/release/woniuxs/halo-tv-mod?style=flat-square&label=Release&color=2f81f7)](https://github.com/woniuxs/halo-tv-mod/releases/latest)
+[![Based on](https://img.shields.io/badge/Based%20on-Null9797%2Fhalo--tv%206.0-8b5cf6?style=flat-square)](https://github.com/Null9797/halo-tv)
+[![Platform](https://img.shields.io/badge/Platform-Android%20TV-3ddc84?style=flat-square&logo=android&logoColor=white)](#-安装包信息)
+[![License](https://img.shields.io/badge/License-See%20LICENSE-orange?style=flat-square)](#-致谢与许可)
 
-The control center fades its backdrop and controls together. The power prompt starts on Cancel. On confirmation the existing accessibility service requests the TV’s own power menu, as in 5.0. The TV chooses the actions and may start a shutdown countdown. On unsupported devices use the remote’s power key.
+</div>
 
-Glass focus styles use narrow highlights and a small lift. The control center falls back to a static veil on older or constrained devices. Automatic text contrast treats the main header, status metrics and shortcuts separately when a wallpaper sample exists. Manual colors take precedence. Lite shares the settings palette and preview dimensions. Downloadable desktop fonts have been retired.
+---
 
-With the music island enabled, the flip clock in Standard and Guard shows a note, the title, an optional artist credit and five rounded bars on a single line. The bars indicate playback without sampling audio. They stay still under reduced motion or a lightweight rendering profile. The caption disappears on pause.
+## ✦ 写在前面
 
-Video wallpaper requires confirmation on the TV after 15 seconds. The 5.3 playback and upload rules apply. Lite supports local video screensavers only. Magic App shape matching defaults to off on fresh installs.
+HaloTV 是一款面向 Android TV 的现代电视桌面，以 Liquid Glass 玻璃质感、灵动的壁纸与克制的交互著称。
 
-Magic wallpapers are silent. Weather linkage and existing visuals are unchanged. Open the full-screen background app list by pressing Clean once in Control Center or the desktop shortcuts. Use Left or Right to select, OK to open, Up to request cleanup and Down to manage all eligible apps. Only visible launcher apps with a reported background process appear. Platform restrictions may hide processes or disallow cleanup. Try cleanup is a separate manual request. On supported systems, Standard and Guard can request cleanup for eligible third-party packages even if their processes are hidden. Lite only uses reported cached processes. Counts indicate requests, not confirmed terminations.
+本项目是 **HaloTV 6.0 标准版（Standard · build 498）的个人修改版**，基于原作者 [Null9797/halo-tv](https://github.com/Null9797/halo-tv) 的 6.0 源码定制，延续原版的视觉语言与交互骨架，并围绕日常使用补齐了几处细节体验。
 
-Chinese narration is available for Intro and Preschool. Import a matching pack from phone management after upgrading. Older packs can contain a different voice for the answer choices. Each of the eight built-in levels now has 300 questions. Parent-created questions are preserved. Downloads can continue when the settings window closes while the launcher process stays alive.
+> 修改版使用独立签名，与官方原版签名不同，非官方发行版本；所有原始版权与许可均归原作者及上游项目所有。
 
-Select Block Drift or Pet Motion under Magic wallpapers. Both use the existing weather switch and adapt to the clock layout. Standard and Guard use the desktop island’s current music session to highlight the player in Block Drift. Pausing playback returns the highlight to the focused app. Lite follows desktop focus without listening for media sessions.
+---
 
-Holiday greetings are opt-out and prefetched. Only selecting the gift on Home can start a video. Three completions, expiry or opting out clear the local copy. Use the holidayGift field for manual playback clients. See [delivery notes](docs/holiday-greetings.md). No greeting video ships with the APK.
+## ✦ 修改亮点
 
-Reusable disk caches have a 1 GB budget shared by aerial video, generated tiles and online image caches. Old aerial spans are removed at startup and as new spans are written. The cleanup works in the background, and preserves user media, custom icons, settings and pending installs.
+| 特性 | 说明 |
+| :--- | :--- |
+| **信号源按钮开关** | 设置 → 桌面设置 → 「信号源按钮」。关闭后，应用列表底部的信号源按钮与操作提示一并隐藏，画面更干净。 |
+| **右上角联网状态** | 主屏右上角显示 Wi‑Fi、有线网络、VPN 状态标签，连接时出现，断开时隐藏；进入下拉应用列表时自动让位。 |
+| **下拉列表去描边框** | 下拉应用列表后，顶部应用行外面的半透明玻璃描边框不再绘制，列表与壁纸自然融为一体。 |
+| **壁纸全透明** | 设置 → 桌面设置 → 「壁纸全透明」。开启后，下拉应用列表时磨砂层完全透明，直接呈现原图壁纸。 |
+| **动态壁纸继续播放** | 开启「壁纸全透明」后，下拉进入应用列表期间动态壁纸不再暂停，动态航拍与视频壁纸继续流畅播放。 |
+| **精简显示选项** | 移除壁纸页的「模糊显示」开关，壁纸画面更纯粹。 |
 
-The phone settings app-icon chooser offers the bundled app icon, locally available library art or an uploaded image. The same sheet lets users rename apps.
+---
 
-The Control Center main panel has larger round shortcut icons and aligned icons across the button rows. The main panel's navigation chevrons have been removed.
+## ✦ 下载
 
-Standard and Lite offer a separate default Home action through the TV system. HaloTV reads back the resolved Home after you return. The ADB confirmation lists each edition’s permissions, including accessibility where permitted. The same page reports each permission’s actual state and offers revocation. On older systems without local ADB permission management, the page shows the default Home option and the setup guide.
+前往 [Releases](https://github.com/woniuxs/halo-tv-mod/releases/latest) 获取最新安装包：
 
-On supported Android versions the TV-side ADB page defaults to port 5555 for traditional debugging. Set the current port manually or choose Auto to look for a local _adb._tcp. service. Discovery falls back to 5555 if no service is found. Only local addresses are accepted. Wireless TLS debugging and six-digit pairing are not included.
+**HaloTV电视桌面-6.0-标准版-信号源开关-通知栏显示联网状态-壁纸全透明-下拉动态壁纸继续播放.apk**
 
-Up to five optional app shortcuts are available under remote settings on the regular Home screen. The default keys are 1 through 5. Choose another digit or a color key, assign a visible app, or clear a shortcut. Choosing an occupied key swaps the two key assignments. Other apps, restricted modes, the screensaver and dialogs do not use these bindings.
+- 也可以直接下载仓库内保留完整中文文件名的版本：[点击下载](./release/HaloTV电视桌面-6.0-标准版-信号源开关-通知栏显示联网状态-壁纸全透明-下拉动态壁纸继续播放.apk)
+- GitHub Release 附件会自动将中文文件名替换为点号，内容与仓库内文件完全一致。
 
-Each permission row explains how HaloTV uses that access. The TV-side ADB flow includes a manufacturer startup permission only when the supported firmware operation is available and HaloTV can open the matching original system page. Other startup permissions can be checked manually in the TV settings.
+---
 
-The Coocaa K3 startup switch is an experimental adapter for model 7T634_P3H, Android 13, build `eng.www-da.20260902.162554`. After local ADB confirmation it checks and updates only this edition’s startup status. See the [K3 device report](https://github.com/pengchujin/aerial-tv/issues/864) for the firmware evidence. The HaloTV in-app flow still requires testing on the matching television.
+## ✦ 安装包信息
 
-Standard and Guard settings pickers display in their parent window and handle D-pad navigation independently of Compose focus. In Apps and Dock, Dock animation defaults to Focus wave. Select No animation to keep the Dock plate flat while navigating apps.
+| 项目 | 内容 |
+| :--- | :--- |
+| 应用名称 | HaloTV 电视桌面 |
+| 包名 | `app.halotv.launcher` |
+| 版本 | 6.0（versionCode 498） |
+| 构建类型 | Standard 标准版 Release |
+| 签名证书 SHA‑256 | `700dbc1b58293f389d503c02b553a84737f5d54e9e4a57fb77b82d0b153a14bb` |
+| APK SHA‑256 | `B520D6E7F38A9E3573995552A0C9C893764F6372088B63D76AF1755EA6A57ABD` |
 
-The TV interface defaults to the bundled Inter variable font, with a system fallback for older Android versions and missing characters. Chinese labels use a slightly heavier fallback weight by default. See [notices](NOTICE.md) and [maintenance notes](BUILD-NOTES.md).
+**安装提示**
 
-The flip clock fits all hour and minute digits to a shared visible height, including the bitmap fallback on older devices.
+- 如果电视上装的是官方原版，由于签名不同，请先卸载官方版再安装本包。
+- 如果之前装过本修改版（V1～V7 / R1），签名相同，可直接覆盖安装。
 
-## 6.0 release
+---
 
-- Standard and Guard 498, Lite 329. Keep the same edition when upgrading. See [build notes](BUILD-NOTES.md).
-- The desktop, app grid, menus, settings, media panels and family screens use the revised TV layout. Time and weather can be placed on the left, in the center, on the right or in the status bar.
-- Experimental canvas, refresh trials and the performance probe have been retired. Video resolution caps and playback error handling still apply.
-- See [license guide](LICENSE), [scope](LICENSE-SCOPE.md), [original MIT terms](LICENSE-MIT.txt) and [third-party notices](NOTICE.md).
+## ✦ 从源码构建
 
-## Build
+环境要求：JDK 17、Android SDK 36（platform 36、build-tools 35.0.0）。
 
-Use JDK 17 and Android SDK 36. Set the local Android SDK location through `local.properties` or your environment. Release signing is private and excluded. For your own builds, create `local/independent-signing.properties` with `storeFile`, `storePassword`, `keyAlias`, and `keyPassword` pointing to your own keystore; never commit it. A build signed with another key cannot replace an official installation.
+1. 在项目根目录创建 `local.properties`，写入 Android SDK 路径：
+   ```properties
+   sdk.dir=D\:\\Android\\SDK
+   ```
+2. 在 `local/` 下配置自己的签名文件 `independent-signing.properties`，包含 `storeFile`、`storePassword`、`keyAlias`、`keyPassword` 四项。该目录已被 `.gitignore` 忽略，不会提交到仓库。
+3. 执行构建：
+   ```bat
+   gradlew.bat :app:assembleStandardRelease
+   ```
+4. 产物位于 `app/build/outputs/apk/standard/release/app-standard-release.apk`。
 
-```
-./gradlew :app:assembleStandardRelease :app:assembleGuardRelease :lite:assembleRelease
-# Only for distribution builds signed with the original HaloTV key
-python3 tools/verify-halo-signature.py app/build/outputs/apk/standard/release/app-standard-release.apk app/build/outputs/apk/guard/release/app-guard-release.apk lite/build/outputs/apk/release/lite-release.apk
-./gradlew :app:testStandardReleaseUnitTest :app:testGuardReleaseUnitTest :lite:testReleaseUnitTest
-```
+> 使用其他密钥签名的安装包无法覆盖当前版本，请妥善保管自己的 keystore。
 
-Use the existing independent signing configuration for an upgrade with the same certificate. Without a key use Debug, or pass `-PunsignedCheck=true` to check an unsigned Release build locally. The Lite `-Pnohome` build has its own .nohome application ID and keeps the launcher entry. The old 3.2.x release notes are historical. See docs/ARCHITECTURE.md for source navigation and docs/HALOTV-PERMISSIONS.md for feature permissions. Upstream Aerial installer scripts require an explicit opt-in. Use tools/halo-guard.sh for the independent HaloTV desktop guard.
+---
 
-[Website](https://halo-tv.pages.dev/) · [Releases](https://github.com/Null9797/halo-tv/releases)
+## ✦ 版本沿革
 
-The TV-hosted phone page places four shortcuts below the preview. Wallpapers & Screensaver groups photo and video uploads, online libraries, local media, and screensaver settings. The information button opens About and language selection. Send APK opens the existing same-edition HaloTV update form and still requires TV confirmation. Tap an application to edit its name, artwork and visibility. Changes in this editor are submitted on Done. No separate mobile app update is required.
+- **R2**：修复开启「壁纸全透明」后下拉应用列表动态壁纸暂停的问题，动态壁纸持续播放；更新安装包名称与说明。
+- **R1**：首个公开发布版，包含信号源按钮开关、右上角联网状态显示、下拉列表去描边框、壁纸全透明开关，并移除「模糊显示」。
+- **V1 – V7**：功能逐步打磨与验证版本。
 
+---
 
-**HaloTV 6.0 正式版**　请先查阅 [适用范围](LICENSE-SCOPE.md) 与 [个人使用与非商业许可](LICENSE-HaloTV.md)。历史 MIT 及第三方授权继续适用。
+## ✦ 致谢与许可
+
+- **HaloTV**：感谢原作者 [Null9797](https://github.com/Null9797/halo-tv) 带来的优秀作品与完整源码。
+- **Aerial**：HaloTV 衍生自 [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)，原始版权与 MIT 许可继续保留。
+- 上游官网：[halo-tv.pages.dev](https://halo-tv.pages.dev/)
+- 上游发布页：[Null9797/halo-tv/releases](https://github.com/Null9797/halo-tv/releases)
+- 许可说明请查阅仓库内的 [LICENSE](./LICENSE)、[LICENSE-SCOPE.md](./LICENSE-SCOPE.md)、[LICENSE-HaloTV.md](./LICENSE-HaloTV.md)、[LICENSE-MIT.txt](./LICENSE-MIT.txt) 与 [NOTICE.md](./NOTICE.md)。
+
+<div align="center">
+
+**致敬原版 · 为更好的客厅体验而修改**
+
+</div>

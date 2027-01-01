@@ -171,7 +171,7 @@ fun Screensaver(
                 return@AnimatedVisibility
             }
             is SaverCarry.Video -> {
-                Labels(carried.film.title, now, showTime = showClock, shade = false)
+                Labels(null, now, showTime = showClock, shade = false)
                 LaunchedEffect(skips.steps, carried.film) { skips.steps.collect { carried.film.skip(it) } }
                 return@AnimatedVisibility
             }
@@ -208,8 +208,8 @@ fun Screensaver(
                     } else {
                         VideoSaver(skips.steps, startingPicture, leaving = !visible, onDecoderHandoff = onDecoderHandoff,
                             canStart = { visibleNow() && Wallpapers.screensaver == mode },
-                            onUnavailable = { videosFailed = true }, resumeDesktop = resumeDesktop) { title ->
-                            Labels(title, now, showTime = showClock)
+                            onUnavailable = { videosFailed = true }, resumeDesktop = resumeDesktop) {
+                            Labels(null, now, showTime = showClock)
                         }
                     }
                 }

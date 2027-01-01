@@ -266,7 +266,7 @@ private fun LocalFilms(
         if (poster != null && initialCover > 0f) {
             Box(Modifier.fillMaxSize().graphicsLayer { alpha = initialCover }) { SaverPoster(poster) }
         }
-        if (shownAny) labels(remember(films, playingId) { films?.firstOrNull { it.id == playingId }?.name })
+        if (shownAny) labels(null)
     }
 }
 
